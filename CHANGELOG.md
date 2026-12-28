@@ -4,6 +4,46 @@ Was sich zwischen den Versionen von ABW Arcade geändert hat, die neueste oben.
 Installation und Update stehen in der
 [README](README.md).
 
+## [1.2.1] – 28.12.2026
+
+Die Installer nennen nur noch Adressen und Freigaben, die stimmen. Spiele,
+Datenbank und Verhalten der Seite bleiben unverändert.
+
+### Geändert
+
+- Am Ende nennen alle Installer zuerst die Adresse auf dem eigenen Rechner und
+  darunter die im lokalen Netz. Die zweite entfällt, wenn die Seite nur auf dem
+  eigenen Rechner lauscht oder keine Netzadresse bekannt ist, unter Linux und
+  macOS auch, wenn die Firewall sie sperrt.
+- `install.sh` findet unter macOS auch Versionen von Python, die neuer sind als
+  3.14.
+
+### Behoben
+
+- **macOS:** Blockiert die Firewall alle eingehenden Verbindungen, sagt
+  `install.sh` das jetzt und trägt nichts mehr ein. Bisher meldete es eine
+  Freigabe, die nicht wirkte, und eine Adresse, die nicht erreichbar war.
+- **macOS:** Eine Freigabe in der Firewall meldet `install.sh` erst, wenn sie
+  dort wirklich steht.
+- **macOS:** Führt die Standardroute in ein VPN, nennt `install.sh` die Adresse
+  der Netzwerkkarte statt des Platzhalters `<server-ip>`.
+- **Linux:** Ist `ufw` an und der Port nicht freigegeben, sagt `install.sh` das am
+  Ende und nennt den Befehl zum Freigeben.
+- **Windows:** `install.cmd` nennt keinen Platzhalter mehr und keine Netzadresse,
+  wenn `HOST` in `arcade.conf` eine lokale Adresse ist.
+- `run.py check` unterscheidet eine fehlende Datenbank von einem Datenordner, den
+  das Konto nicht lesen darf, und nennt einen Port nicht mehr frei, wenn auf
+  127.0.0.1 schon ein anderes Programm lauscht.
+- Die Startzeile im Log nennt eine Adresse, die auf dem Rechner funktioniert.
+
+### Betrieb und Umstieg
+
+- Das Update geht wie bisher: neues Paket entpacken und `sudo ./install.sh`
+  oder `install.cmd` starten. Wer mit 1.2 keine Schwierigkeiten hat, braucht es
+  nicht.
+- **macOS:** Einträge in der Firewall, die 1.2 angelegt hat, bleiben stehen. Wie
+  man sie entfernt, steht in der README unter „Deinstallieren“.
+
 ## [1.2] – 28.12.2026
 
 Krillion kommt als weiteres Spiel dazu, und `install.sh` kann die Seite auf den

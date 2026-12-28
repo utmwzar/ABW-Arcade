@@ -246,11 +246,18 @@ mehr schreiben; `run.py` warnt in diesem Fall.
 
 ### Firewall
 
+Lauscht die Seite nur auf diesem Rechner (`--host 127.0.0.1`), spielt die
+Firewall keine Rolle.
+
 - **Linux:** Ist `ufw` aktiv, den Port freigeben: `sudo ufw allow 5000/tcp`.
+  `install.sh` ändert an `ufw` nichts. Fehlt die Freigabe, sagt das Skript es am
+  Ende und nennt den Befehl mit dem richtigen Port.
 - **macOS:** Ist die Firewall eingeschaltet, trägt `install.sh` Python als
-  erlaubtes Programm ein, außer die Seite lauscht nur auf diesem Rechner
-  (`--host 127.0.0.1`). Steht sie auf *Alle eingehenden Verbindungen
-  blockieren*, hilft das nicht.
+  erlaubtes Programm ein und meldet, ob das gelungen ist. Steht sie auf *Alle
+  eingehenden Verbindungen blockieren*, trägt es nichts ein, denn andere Geräte
+  erreichen die Seite dann in keinem Fall. Das Skript nennt in dem Fall nur
+  `http://127.0.0.1:5050`. Ändern lässt sich das unter *Systemeinstellungen >
+  Netzwerk > Firewall > Optionen*, danach `sudo ./install.sh` erneut starten.
 - **Windows:** `install.cmd` legt die Regel `ABW-Arcade-HTTP` für den Port an,
   gültig in privaten und Domänen-Netzwerken. Ist das Netzwerk als
   *Öffentlich* eingestuft, bleibt die Seite von außen gesperrt. Dann das
@@ -336,6 +343,17 @@ sudo rm -rf /opt/arcade
 sudo dscl . -delete /Users/_arcade
 sudo dscl . -delete /Groups/_arcade
 ```
+
+In der Firewall von macOS bleiben die Einträge für Python stehen, die
+`install.sh` angelegt hat. Der erste Befehl zeigt sie mit ihrem Pfad, der zweite
+entfernt einen davon:
+
+```bash
+/usr/libexec/ApplicationFirewall/socketfilterfw --listapps | grep -i python
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --remove /pfad/aus/der/liste
+```
+
+Benutzt ein anderes Programm dasselbe Python, gilt der Eintrag auch dafür.
 
 ---
 
@@ -573,7 +591,7 @@ node --test "tests/js/**/*.test.mjs"
 
 Der erste Befehl prüft jede Seite, die Spiel-APIs, die Schachregeln (Perft),
 Krillion samt seiner Fragenliste, die Content-Types der statischen Dateien und die Installer-Bausteine
-(`installer/sync.py`, `run.py`, die Adresse in `install.sh`). Der zweite prüft die Browser-Module ohne
+(`installer/sync.py`, `run.py`, Adresse und Meldungen in `install.sh`). Der zweite prüft die Browser-Module ohne
 Browser: Einstellungen, Bewegung, Gesten, Effekte, die Beobachter gegen die
 Engines, das Nachspielen von Schachpartien und das Spielfeld von Krillion. Die CI installiert das Paket
 außerdem als echten Dienst unter Linux, macOS und Windows.
