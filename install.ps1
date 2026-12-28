@@ -695,9 +695,10 @@ function Invoke-Install {
         Write-Step 'Installierter Stand: ohne PAKET-INFO (Installation aus einem git-Klon?)'
     }
     Write-Host ''
-    $addresses = @(Get-LanAddresses)
-    if ($addresses.Count -eq 0) { $addresses = @('<dieser-rechner>') }
-    foreach ($ip in $addresses) { Write-Step ('Fertig! ABW Arcade:  http://{0}:{1}' -f $ip, $effPort) }
+    Write-Step ('Fertig! ABW Arcade auf diesem Rechner:  http://127.0.0.1:{0}' -f $effPort)
+    if ([string]$conf['HOST'] -notmatch '^(127\.|localhost$|::1$)') {
+        foreach ($ip in @(Get-LanAddresses)) { Write-Step ('Im lokalen Netz:  http://{0}:{1}' -f $ip, $effPort) }
+    }
     Write-Step 'Ersten Admin ernennen (nach der Registrierung im Browser), in einer PowerShell als Administrator:'
     Write-Host ('     & "{0}" "{1}" make-admin BENUTZERNAME' -f $venvPython, (Join-Path $Root 'run.py'))
 }

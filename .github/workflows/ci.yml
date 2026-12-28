@@ -7,7 +7,9 @@
 # package:         baut abw-arcade.tar.gz und abw-arcade.zip und prüft ihren Inhalt.
 # install-linux:   echter systemd-Dienst mit eigenem Port, dann dasselbe Paket noch
 #                  einmal ohne Schalter: Port, Adresse und Accounts müssen bleiben.
-# install-macos:   echter LaunchDaemon mit dem bash 3.2 von macOS, dazu ein Update.
+#                  Dazu die Meldung am Ende mit echtem ufw.
+# install-macos:   echter LaunchDaemon mit dem bash 3.2 von macOS, dazu ein Update
+#                  und die Meldung am Ende mit der echten Firewall.
 # install-windows: echter Windows-Dienst (WinSW), Port-Konflikt, Update, Deinstallation.
 name: CI
 
@@ -205,6 +207,26 @@ jobs:
           sudo grep -qx 'PORT=5077' /opt/arcade/arcade.conf
           curl -fsS http://127.0.0.1:5077/healthz
 
+      - name: Meldung am Ende mit echtem ufw
+        run: |
+          set -euxo pipefail
+          command -v ufw || sudo apt-get install -y -qq ufw
+          cd neu/abw-arcade
+          sudo ./install.sh --host 0.0.0.0 | tee aus.txt
+          grep -q 'auf diesem Rechner:  http://127.0.0.1:5077$' aus.txt
+          grep -Eq 'Im lokalen Netz:  http://[0-9.]+:5077$' aus.txt
+          sudo ufw allow 22/tcp
+          sudo ufw --force enable
+          sudo ./install.sh | tee gesperrt.txt
+          sudo ufw allow 5077/tcp
+          sudo ufw status verbose
+          sudo ./install.sh | tee frei.txt
+          sudo ufw --force disable
+          grep -q 'Freigeben:  sudo ufw allow 5077/tcp$' gesperrt.txt
+          if grep -q 'Im lokalen Netz' gesperrt.txt; then echo "Netzadresse trotz Sperre"; exit 1; fi
+          grep -q 'Im lokalen Netz' frei.txt
+          if grep -q 'ufw' frei.txt; then echo "Hinweis trotz Freigabe"; exit 1; fi
+
       - name: Logs bei Fehler
         if: failure()
         run: |
@@ -262,6 +284,27 @@ jobs:
           read -r code url < <(curl -s -o /dev/null -w '%{http_code} %{redirect_url}\n' -d 'username=ciuser&password=geheim123' http://127.0.0.1:5051/login)
           test "$code" = 302
           test "$url" = "http://127.0.0.1:5051/"
+
+      - name: Meldung am Ende mit der echten Firewall
+        run: |
+          set -euxo pipefail
+          fw=/usr/libexec/ApplicationFirewall/socketfilterfw
+          cd neu/abw-arcade
+          sudo "$fw" --setglobalstate on
+          grep -q 'State = 1' <<< "$("$fw" --getglobalstate)"
+          sudo /bin/bash ./install.sh --host 0.0.0.0 | tee an.txt
+          "$fw" --listapps
+          grep -q 'Firewall: eingehende Verbindungen fuer .* erlaubt' an.txt
+          if grep -q 'nicht freigeben' an.txt; then echo "Freigabe nicht erkannt"; exit 1; fi
+          grep -Eq 'Im lokalen Netz:  http://[0-9.]+:5051$' an.txt
+          sudo "$fw" --setblockall on
+          grep -q 'State = 2' <<< "$("$fw" --getglobalstate)"
+          sudo /bin/bash ./install.sh | tee blockiert.txt
+          grep -q 'macOS blockiert alle eingehenden Verbindungen' blockiert.txt
+          grep -q 'auf diesem Rechner:  http://127.0.0.1:5051$' blockiert.txt
+          if grep -Eq 'Im lokalen Netz|erlaubt' blockiert.txt; then echo "Falsche Meldung"; exit 1; fi
+          sudo "$fw" --setblockall off
+          sudo "$fw" --setglobalstate off
 
       - name: Logs sichern
         if: failure()
@@ -354,6 +397,21 @@ jobs:
           if ($login -ne '302') { throw "Login: $login" }
           & 'C:\ProgramData\ABW-Arcade\.venv\Scripts\python.exe' 'C:\ProgramData\ABW-Arcade\run.py' make-admin ciuser
           if ($LASTEXITCODE -ne 0) { throw "make-admin: $LASTEXITCODE" }
+
+      - name: Meldung am Ende, auch mit lokaler Adresse
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          function Install {
+            $out = (& 'neu\abw-arcade\install.cmd' -NonInteractive -Python '${{ steps.py.outputs.python-path }}' | Out-String)
+            if ($LASTEXITCODE -ne 0) { throw "install.cmd: $LASTEXITCODE`n$out" }
+            if ($out -notmatch 'auf diesem Rechner:  http://127\.0\.0\.1:5052') { throw "Adresse fehlt:`n$out" }
+            if ($out -match 'http://<') { throw "Platzhalter:`n$out" }
+            return $out
+          }
+          if ((Install) -notmatch 'Im lokalen Netz:  http://[0-9.]+:5052') { throw 'Netzadresse fehlt' }
+          Add-Content -Path 'C:\ProgramData\ABW-Arcade\arcade.conf' -Value 'HOST=127.0.0.1'
+          if ((Install) -match 'Im lokalen Netz') { throw 'Netzadresse trotz HOST=127.0.0.1' }
 
       - name: Deinstallieren, Daten bleiben
         shell: cmd

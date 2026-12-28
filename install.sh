@@ -30,6 +30,8 @@ APP_DIR="/opt/arcade"
 LABEL="local.abw-arcade"
 LINUX_UNIT="/etc/systemd/system/arcade.service"
 MAC_PLIST="/Library/LaunchDaemons/${LABEL}.plist"
+MAC_FIREWALL="/usr/libexec/ApplicationFirewall/socketfilterfw"
+MAC_PYTHON_ORG="/Library/Frameworks/Python.framework/Versions"
 
 # Quellen der Werte (auch in der Zusammenfassung zu sehen)
 Q_AUFRUF="angegeben"
@@ -256,13 +258,26 @@ probe_host() {
   esac
 }
 
-# Adresse fuer die Meldung am Ende: die des Rechners im Netz, ausser HOST
-# bindet an eine bestimmte.
-seiten_host() {  # IP-IM-NETZ
-  case "$HOST_WERT" in
-    0.0.0.0|::|"[::]") echo "${1:-<server-ip>}" ;;
-    *) probe_host ;;
-  esac
+# Lauscht der Dienst auf allen Adressen?
+host_ist_ueberall() {
+  case "$1" in 0.0.0.0|::|"[::]") return 0 ;; esac
+  return 1
+}
+
+# Adressen fuer die Meldung am Ende. Die im lokalen Netz nur, wenn sie bekannt
+# ist und die Firewall sie nicht sperrt; der Aufrufer laesst sie sonst leer.
+adressen_melden() {  # IP-IM-NETZ
+  if ! host_ist_ueberall "$HOST_WERT"; then
+    info "Fertig! ABW Arcade:  http://$(probe_host):$PORT_WERT"
+  else
+    info "Fertig! ABW Arcade auf diesem Rechner:  http://$(probe_host):$PORT_WERT"
+    if [ -n "$1" ]; then
+      info "Im lokalen Netz:  http://$1:$PORT_WERT"
+    fi
+  fi
+  if host_ist_lokal "$HOST_WERT"; then
+    info "Erreichbar nur von diesem Rechner (HOST=$HOST_WERT in arcade.conf)."
+  fi
 }
 
 # ---------------------------------------------------------------------------
@@ -445,10 +460,7 @@ abschluss() {  # IP-IM-NETZ MAKE-ADMIN-BEFEHL
     info "Installierter Stand: ohne PAKET-INFO (Installation aus einem git-Klon?)"
   fi
   echo ""
-  info "Fertig! ABW Arcade:  http://$(seiten_host "$1"):$PORT_WERT"
-  if host_ist_lokal "$HOST_WERT"; then
-    info "Erreichbar nur von diesem Rechner (HOST=$HOST_WERT in arcade.conf)."
-  fi
+  adressen_melden "$1"
   info "Ersten Admin ernennen (nach der Registrierung im Browser):"
   echo "     $2"
 }
@@ -458,8 +470,49 @@ abschluss() {  # IP-IM-NETZ MAKE-ADMIN-BEFEHL
 # ---------------------------------------------------------------------------
 systemd_laeuft() { [ -d /run/systemd/system ]; }
 
+# Ist ufw an, ohne dass eine Regel den Port freigibt? Eine Regel gilt auch,
+# wenn sie nur fuer manche Absender ist. "verbose" loest Anwendungsprofile in
+# Ports auf. Zeilen sehen so aus:
+#     80,443/tcp (Nginx Full)    ALLOW IN    Anywhere
+#     192.168.1.5 5000:5010/tcp on eth0 LIMIT IN    192.168.1.0/24
+ufw_sperrt() {  # PORT
+  local stand
+  command -v ufw >/dev/null 2>&1 || return 1
+  stand="$(LC_ALL=C ufw status verbose 2>/dev/null || true)"
+  grep -q '^Status: active' <<< "$stand" || return 1
+  if LC_ALL=C awk -v port="$1" '
+    /^Default:/ && /allow \(incoming\)/ { frei = 1 }
+    / (ALLOW|LIMIT) IN / && !/\(v6\)/ {
+      ziel = $0
+      sub(/ +(ALLOW|LIMIT) IN .*/, "", ziel)
+      if (ziel ~ / on lo$/) next
+      sub(/ on [^ ]+$/, "", ziel)
+      sub(/ \([^)]*\)$/, "", ziel)
+      n = split(ziel, wort, " "); ziel = wort[n]
+      proto = ""
+      if ((i = index(ziel, "/")) > 0) { proto = substr(ziel, i + 1); ziel = substr(ziel, 1, i - 1) }
+      if (proto != "" && proto != "tcp" && proto !~ /^[0-9]+$/) next
+      if (ziel == "Anywhere" || ziel ~ /[.]/) { frei = 1; next }
+      n = split(ziel, teil, ",")
+      for (i = 1; i <= n; i++) {
+        if (split(teil[i], bereich, ":") < 2) bereich[2] = bereich[1]
+        if (port + 0 >= bereich[1] + 0 && port + 0 <= bereich[2] + 0) frei = 1
+      }
+    }
+    END { exit !frei }
+  ' <<< "$stand"; then
+    return 1
+  fi
+  return 0
+}
+
+# Erste IPv4-Adresse des Rechners (nichts, wenn es keine gibt).
+linux_ip() {
+  hostname -I 2>/dev/null | awk '{ for (i = 1; i <= NF; i++) if ($i !~ /:/) { print $i; exit } }' || true
+}
+
 linux_installieren() {
-  local ip
+  local ip gesperrt=0
 
   wert_ermitteln Port "$ARG_PORT" "$APP_DIR/arcade.conf" PORT "$LINUX_UNIT" port 5000 port_gueltig
   PORT_WERT="$ERG_WERT"; PORT_QUELLE="$ERG_QUELLE"
@@ -554,8 +607,16 @@ EOF
     echo "     sudo -u arcade ${APP_DIR}/.venv/bin/python ${APP_DIR}/run.py"
   fi
 
-  ip="$(hostname -I 2>/dev/null | awk '{print $1}' || true)"
+  if ! host_ist_lokal "$HOST_WERT" && ufw_sperrt "$PORT_WERT"; then
+    gesperrt=1
+  fi
+  ip="$(linux_ip)"
+  [ "$gesperrt" = 0 ] || ip=""
   abschluss "$ip" "cd ${APP_DIR} && sudo -u arcade .venv/bin/python run.py make-admin BENUTZERNAME"
+  if [ "$gesperrt" = 1 ]; then
+    hinweis "Firewall: ufw ist an und Port $PORT_WERT nicht freigegeben. Andere Geraete erreichen die Seite"
+    hinweis "deshalb nicht. Freigeben:  sudo ufw allow $PORT_WERT/tcp"
+  fi
 }
 
 # ---------------------------------------------------------------------------
@@ -630,29 +691,43 @@ python_stabil() {  # PFAD
   printf '%s\n' "$1"
 }
 
+# Versionen 3.x unter einem Pfadanfang, die neueste zuerst: aus
+# .../Versions/3.9 und .../Versions/3.15 wird "15 9". So muss die Suche nicht
+# jede neue Version kennen.
+python_versionen() {  # PFADANFANG
+  local p
+  for p in "$1"*; do
+    if ganzzahl "${p#"$1"}"; then
+      printf '%s\n' "${p#"$1"}"
+    fi
+  done | sort -rn
+}
+
 python_finden_macos() {
-  local kandidat v
+  local kandidat prefix v
   if [ -n "$ARG_PYTHON" ]; then
     python_pruefen_macos "$ARG_PYTHON" || fehler "$PY_GRUND"
     PY="$ARG_PYTHON"
     return 0
   fi
   # Absolute Pfade: sudo setzt einen eigenen PATH ohne /opt/homebrew/bin.
-  for kandidat in \
-    /Library/Frameworks/Python.framework/Versions/3.14/bin/python3 \
-    /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 \
-    /Library/Frameworks/Python.framework/Versions/3.12/bin/python3 \
-    /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 \
-    /Library/Frameworks/Python.framework/Versions/3.10/bin/python3 \
-    /opt/homebrew/bin/python3 \
-    /usr/local/bin/python3; do
+  # python_pruefen_macos sortiert aus, was aelter als 3.10 ist.
+  for v in $(python_versionen "$MAC_PYTHON_ORG/3."); do
+    kandidat="$MAC_PYTHON_ORG/3.$v/bin/python3"
+    if python_pruefen_macos "$kandidat"; then
+      PY="$kandidat"
+      return 0
+    fi
+  done
+  for kandidat in /opt/homebrew/bin/python3 /usr/local/bin/python3; do
     if python_pruefen_macos "$kandidat"; then
       PY="$(python_stabil "$kandidat")"
       return 0
     fi
   done
-  for v in 3.14 3.13 3.12 3.11 3.10; do
-    for kandidat in "/opt/homebrew/opt/python@$v/bin/python$v" "/usr/local/opt/python@$v/bin/python$v"; do
+  for prefix in /opt/homebrew /usr/local; do
+    for v in $(python_versionen "$prefix/opt/python@3."); do
+      kandidat="$prefix/opt/python@3.$v/bin/python3.$v"
       if python_pruefen_macos "$kandidat"; then
         PY="$kandidat"
         return 0
@@ -728,38 +803,85 @@ konto_macos() {
   id _arcade >/dev/null 2>&1 || fehler "Das Konto _arcade laesst sich nicht aufloesen."
 }
 
+# Stand der Firewall: "aus", "an" oder "blockiert" (alle eingehenden
+# Verbindungen; dann wirken auch Eintraege fuer einzelne Programme nicht).
+macos_firewall_stand() {
+  local zustand=""
+  if [ -x "$MAC_FIREWALL" ]; then
+    zustand="$("$MAC_FIREWALL" --getglobalstate 2>/dev/null || true)"
+  fi
+  case "$zustand" in
+    *"State = 1"*) echo an ;;
+    *"State = 2"*) echo blockiert ;;
+    *) echo aus ;;
+  esac
+}
+
+# Steht das Programm als erlaubt in der Firewall? --getappblocked taugt dafuer
+# nicht, es nennt auch unbekannte Programme erlaubt. Liegt das Programm in
+# einer .app, kann die Liste auch nur diese nennen.
+macos_ist_freigegeben() {  # PFAD
+  "$MAC_FIREWALL" --listapps 2>/dev/null | awk -v pfad="$1" '
+    BEGIN { app = pfad; sub(/\/Contents\/MacOS\/[^\/]*$/, "", app) }
+    / : \// {
+      eintrag = substr($0, index($0, " : ") + 3)
+      sub(/[ \t]+$/, "", eintrag)
+      treffer = (eintrag == pfad || eintrag == app)
+      next
+    }
+    treffer && /Allow incoming connections/ { erlaubt = 1 }
+    END { exit !erlaubt }
+  '
+}
+
 macos_firewall() {
-  local fw=/usr/libexec/ApplicationFirewall/socketfilterfw basis bin zustand
-  [ -x "$fw" ] || return 0
+  local basis bin
   # Von aussen kommt dann ohnehin nichts an, also auch nichts freigeben.
   if host_ist_lokal "$HOST_WERT"; then
     return 0
   fi
-  zustand="$("$fw" --getglobalstate 2>/dev/null || true)"
-  if ! grep -q 'State = [12]' <<< "$zustand"; then
-    return 0
-  fi
+  case "$(macos_firewall_stand)" in
+    aus) return 0 ;;
+    blockiert)
+      hinweis "Firewall: macOS blockiert alle eingehenden Verbindungen. Andere Geraete erreichen die Seite deshalb nicht."
+      if ! host_ist_ueberall "$HOST_WERT"; then
+        hinweis "Ueber $HOST_WERT erreicht sie auch dieser Rechner nicht. Nur fuer ihn:  sudo ./install.sh --host 127.0.0.1"
+      fi
+      hinweis "Aendern: Systemeinstellungen > Netzwerk > Firewall > Optionen. Danach sudo ./install.sh erneut starten."
+      return 0 ;;
+  esac
   # Freigegeben wird die Python-Datei, die tatsaechlich lauscht. Bei Python
   # aus python.org und Homebrew ist das die Python.app im Framework.
   basis="$("$VENV_PY" -c 'import sys; print(sys.base_prefix)' 2>/dev/null || true)"
   for bin in "$(pfad_aufloesen "$VENV_PY")" "$basis/Resources/Python.app/Contents/MacOS/Python"; do
     [ -x "$bin" ] || continue
-    "$fw" --add "$bin" >/dev/null 2>&1 || true
-    "$fw" --unblockapp "$bin" >/dev/null 2>&1 || true
-    info "Firewall: eingehende Verbindungen fuer $bin erlaubt."
+    "$MAC_FIREWALL" --add "$bin" >/dev/null 2>&1 || true
+    "$MAC_FIREWALL" --unblockapp "$bin" >/dev/null 2>&1 || true
+    if macos_ist_freigegeben "$bin"; then
+      info "Firewall: eingehende Verbindungen fuer $bin erlaubt."
+    else
+      hinweis "Firewall: $bin liess sich nicht freigeben. Andere Geraete erreichen die Seite vielleicht nicht."
+    fi
   done
 }
 
+# Adresse im lokalen Netz (nichts, wenn es keine gibt). Sie kommt von einer
+# Netzwerkkarte (en0, en1 ...): zuerst von der mit der Standardroute, sonst,
+# etwa wenn die Route in den Tunnel eines VPN fuehrt, von der ersten mit Adresse.
 macos_ip() {
-  local schnittstelle
-  schnittstelle="$(route -n get default 2>/dev/null | awk '/interface:/ { print $2; exit }' || true)"
-  if [ -n "$schnittstelle" ]; then
-    ipconfig getifaddr "$schnittstelle" 2>/dev/null || true
-  fi
+  local karte standard ip
+  standard="$(route -n get default 2>/dev/null | awk '/interface:/ { print $2; exit }' || true)"
+  for karte in $standard $(ifconfig -l 2>/dev/null || true); do
+    case "$karte" in en[0-9]*) ;; *) continue ;; esac
+    ip="$(ipconfig getifaddr "$karte" 2>/dev/null || true)"
+    case "$ip" in ''|169.254.*) continue ;; esac   # 169.254: kein Netz gefunden
+    printf '%s\n' "$ip"
+    return 0
+  done
 }
 
 macos_installieren() {
-  local daten="$APP_DIR/data" logs="$APP_DIR/logs" i
+  local daten="$APP_DIR/data" logs="$APP_DIR/logs" i ip
 
   python_finden_macos
   info "Python fuer den Dienst: $PY"
@@ -778,8 +900,10 @@ macos_installieren() {
   konto_macos
   port_vorab_pruefen "$PORT_WERT"
 
-  info "Dienst anhalten ..."
-  launchctl bootout "system/$LABEL" >/dev/null 2>&1 || true
+  if launchctl print "system/$LABEL" >/dev/null 2>&1; then
+    info "Dienst anhalten ..."
+    launchctl bootout "system/$LABEL" >/dev/null 2>&1 || true
+  fi
   i=0
   while launchctl print "system/$LABEL" >/dev/null 2>&1; do
     [ "$i" -lt 15 ] || fehler "Der Dienst $LABEL laesst sich nicht anhalten."
@@ -863,7 +987,9 @@ EOF
   fi
   js_pruefen
 
-  abschluss "$(macos_ip)" "sudo -u _arcade ${APP_DIR}/.venv/bin/python ${APP_DIR}/run.py make-admin BENUTZERNAME"
+  ip="$(macos_ip)"
+  [ "$(macos_firewall_stand)" != blockiert ] || ip=""
+  abschluss "$ip" "sudo -u _arcade ${APP_DIR}/.venv/bin/python ${APP_DIR}/run.py make-admin BENUTZERNAME"
 }
 
 # ---------------------------------------------------------------------------
