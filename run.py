@@ -256,6 +256,21 @@ def port_hint(port, cause):
     return " ".join(hints)
 
 
+def loopback_busy(host, port):
+    """Lauscht schon ein Programm auf 127.0.0.1, obwohl das Binden gelaenge?
+
+    Unter macOS darf 0.0.0.0 neben 127.0.0.1 auf demselben Port binden (und
+    umgekehrt). Der Browser auf diesem Rechner landete dann beim anderen
+    Programm. Nur fuer Adressen, zu denen 127.0.0.1 gehoert."""
+    if host.lower() not in ("0.0.0.0", "::", "127.0.0.1", "localhost"):
+        return False
+    try:
+        socket.create_connection(("127.0.0.1", port), timeout=1).close()
+    except OSError:
+        return False
+    return True
+
+
 # --------------------------------------------------------------------------
 # Befehle
 # --------------------------------------------------------------------------
@@ -293,6 +308,18 @@ def load_app():
     return arcade
 
 
+def database_state(path):
+    """Fuer check: Gibt es die Datenbank, und darf dieses Konto nachsehen?"""
+    try:
+        os.stat(path)
+    except PermissionError:
+        return ("Ordner fuer dieses Konto gesperrt; genauer mit %s"
+                % ("Administratorrechten" if os.name == "nt" else "sudo"))
+    except OSError:
+        return "entsteht beim ersten Start"
+    return "vorhanden"
+
+
 def cmd_check(cfg):
     out = sys.stdout
     out.write("ABW Arcade - wirksame Einstellungen\n")
@@ -306,12 +333,13 @@ def cmd_check(cfg):
     else:
         out.write("  %-9s= %s (Standard: Programmordner)\n" % ("DATA_DIR", APP_DIR))
     db = os.path.join(cfg.effective_data_dir, "arcade.db")
-    out.write("  Datenbank:      %s (%s)\n"
-              % (db, "vorhanden" if os.path.exists(db) else "entsteht beim ersten Start"))
+    out.write("  Datenbank:      %s (%s)\n" % (db, database_state(db)))
     out.write("  Python:         %s (%s)\n" % (sys.version.split()[0], sys.executable))
     for warning in cfg.warnings:
         out.write("WARNUNG: %s\n" % warning)
     try:
+        if loopback_busy(cfg.host, cfg.port):
+            raise PortError(cfg.port, OSError(errno.EADDRINUSE, os.strerror(errno.EADDRINUSE)))
         sock = bind_socket(cfg.host, cfg.port)
     except PortError as exc:
         out.write("%s.\n%s\n" % (exc, port_hint(cfg.port, exc.cause)))
@@ -387,7 +415,7 @@ def cmd_serve(cfg):
         return 1
 
     _stop_on_sigterm()
-    shown_host = "<diese-maschine>" if cfg.host in ("0.0.0.0", "::") else cfg.host
+    shown_host = "127.0.0.1" if cfg.host in ("0.0.0.0", "::") else cfg.host
     log.info("ABW Arcade startet: http://%s:%d  (Threads: %d, Daten: %s)",
              shown_host, cfg.port, cfg.threads, cfg.effective_data_dir)
     waitress.serve(arcade.app, sockets=[sock], threads=cfg.threads, ident="ABW-Arcade")

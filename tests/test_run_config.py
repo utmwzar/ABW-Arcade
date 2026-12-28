@@ -20,6 +20,7 @@ import tempfile
 import time
 import unittest
 import urllib.request
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RUN_PY = os.path.join(ROOT, "run.py")
@@ -176,6 +177,32 @@ class CommandLineTest(unittest.TestCase):
         self.assertEqual(result.returncode, 78, result.stdout)
         self.assertIn("Port %d ist belegt oder reserviert" % port, result.stdout)
 
+    def test_check_sees_a_program_on_the_loopback_address(self):
+        """macOS lässt 0.0.0.0 neben 127.0.0.1 auf demselben Port binden."""
+        port = self.busy_port()
+        self.write_conf("HOST=0.0.0.0\nPORT=%d\n" % port)
+        result = self.run_cli("check")
+        self.assertEqual(result.returncode, 78, result.stdout)
+        self.assertIn("Port %d ist belegt oder reserviert" % port, result.stdout)
+        self.assertNotIn("ist frei", result.stdout)
+
+    def test_check_tells_locked_from_missing(self):
+        data = os.path.join(self.dir, "daten")
+        os.mkdir(data)
+        self.write_conf("HOST=127.0.0.1\nPORT=%d\nDATA_DIR=%s\n" % (free_port(), data))
+        self.assertIn("(entsteht beim ersten Start)", self.run_cli("check").stdout)
+        with open(os.path.join(data, "arcade.db"), "wb"):
+            pass
+        self.assertIn("arcade.db (vorhanden)", self.run_cli("check").stdout)
+        if os.name != "posix" or os.geteuid() == 0:
+            self.skipTest("root und Windows dürfen den Ordner trotzdem lesen")
+        os.chmod(data, 0)
+        self.addCleanup(os.chmod, data, 0o700)
+        result = self.run_cli("check")
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assertIn("arcade.db (Ordner fuer dieses Konto gesperrt; genauer mit sudo)", result.stdout)
+        self.assertNotIn("entsteht beim ersten Start", result.stdout)
+
     def test_missing_address_is_not_blamed_on_the_port(self):
         self.write_conf("HOST=192.0.2.1\nPORT=%d\n" % free_port())   # TEST-NET-1
         for args in (("check",), ("serve",)):
@@ -208,6 +235,19 @@ class CommandLineTest(unittest.TestCase):
         self.assertEqual(result.returncode, 78, result.stdout)
         self.assertIn("Port %d ist belegt oder reserviert" % port, result.stdout)
         self.assertFalse(os.path.exists(os.path.join(self.dir, "secret_key")))
+
+
+class StartLineTest(unittest.TestCase):
+    def test_log_names_an_address_that_works(self):
+        for host, shown in (("0.0.0.0", "127.0.0.1"), ("::", "127.0.0.1"), ("192.0.2.7", "192.0.2.7")):
+            with self.subTest(host=host):
+                cfg = run.load_config(environ={"ARCADE_HOST": host, "ARCADE_PORT": "5077"}, app_dir=ROOT)
+                with mock.patch.object(run, "bind_socket"), mock.patch.object(run, "load_app"), \
+                        mock.patch.object(run, "_stop_on_sigterm"), mock.patch.dict(os.environ), \
+                        mock.patch.dict(sys.modules, waitress=mock.Mock()), \
+                        self.assertLogs("abw-arcade", "INFO") as log:
+                    self.assertEqual(run.cmd_serve(cfg), 0)
+                self.assertIn("startet: http://%s:5077 " % shown, log.output[0])
 
 
 class ServeTest(unittest.TestCase):
