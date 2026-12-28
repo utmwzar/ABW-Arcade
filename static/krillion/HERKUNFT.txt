@@ -1,0 +1,16 @@
+Spielfeld von Krillion
+
+Aus OpenKrillion (https://github.com/VulcanEon/openkrillion.com-service)
+Lizenz: MIT, siehe LICENSE-OpenKrillion.txt in diesem Ordner
+
+Von dort stammen
+  - die Figuren in diesem Ordner (*.svg)
+  - Meer, Kulisse und Töne: static/js/krillion/ocean.js, seascape.js, sound.js
+  - das Aussehen des Spielfelds: static/css/krillion.css, static/js/krillion/look.js
+    und die Abläufe beim Tauchen in static/krillion.js
+Sie sind für ABW Arcade angepasst. Server und alle Fragen sind neu.
+
+Mit dem Spiel auf krillion.io haben weder OpenKrillion noch ABW Arcade etwas zu
+tun. Von dort ist nichts übernommen.
+
+Die Schrift VT323 liegt mit ihrer Lizenz in static/fonts/.

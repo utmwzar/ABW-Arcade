@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block title %}Krillion · ABW Arcade{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/games.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/krillion.css') }}">
+{% endblock %}
+{% block main_class %}page game-page{% endblock %}
+
+{% block content %}
+<div class="game-head">
+  <a class="back-link" href="{{ url_for('index') }}"><svg class="icon icon-back" aria-hidden="true"><use href="#i-chevron"/></svg>Alle Spiele</a>
+  <h1 class="page-title">Krillion</h1>
+</div>
+
+<div class="krillion-layout" style="--game: var(--game-krillion)">
+  {# Das Spielfeld: Alles darin trägt das Präfix kr- und gehört static/krillion.js. #}
+  <section class="board-wrap krillion" aria-label="Spielfeld">
+    <div class="kr-stage" id="kr-stage" data-phase="loading">
+      <canvas class="kr-ocean" id="kr-ocean" aria-hidden="true"></canvas>
+      <div class="kr-vignette" aria-hidden="true"></div>
+      <div class="kr-crt" aria-hidden="true"></div>
+      <div class="kr-flash" id="kr-flash" aria-hidden="true"></div>
+      <button class="kr-mute" id="kr-mute" type="button"></button>
+
+      <div class="kr-hero" id="kr-hero">
+        <p class="kr-logo" id="kr-logo" aria-hidden="true"></p>
+        <p class="kr-subline">{{ rules.rounds }} Fragen · seltene Antworten zählen mehr</p>
+      </div>
+
+      <div class="kr-hud" id="kr-hud" role="group" aria-label="Spielstand">
+        <div class="kr-pod kr-frame" id="kr-pod-0"><span></span><strong></strong></div>
+        <div class="kr-progress"><div class="kr-dots" id="kr-dots"></div><span id="kr-round"></span></div>
+        <div class="kr-pod kr-frame" id="kr-pod-1"><span></span><strong></strong></div>
+      </div>
+
+      <button class="kr-mascot" id="kr-mascot" type="button" aria-label="Begleiter anstupsen"><img src="{{ url_for('static', filename='krillion/krill.svg') }}" width="64" height="64" alt=""><span>blub!</span></button>
+
+      <div class="kr-card kr-frame" id="kr-card" aria-live="polite" hidden>
+        <p class="kr-turn" id="kr-turn"></p>
+        <h2 id="kr-question"></h2>
+        <p class="kr-hint" id="kr-hint"></p>
+      </div>
+
+      <div class="kr-falling" id="kr-falling" hidden></div>
+      <div class="kr-ladder" id="kr-ladder" aria-hidden="true" hidden></div>
+      <div class="kr-landing kr-frame" id="kr-landing" aria-live="polite" hidden></div>
+
+      <form class="kr-intro" id="kr-intro" autocomplete="off" hidden>
+        <div class="kr-mode" role="group" aria-label="Spielart">
+          <button type="button" data-mode="solo" aria-pressed="true">Allein</button>
+          <button type="button" data-mode="duo" aria-pressed="false">Zu zweit</button>
+        </div>
+        <div class="kr-players">
+          <div class="kr-player" data-player="0">
+            <button type="button" class="kr-buddy" data-buddy="0"><img src="{{ url_for('static', filename='krillion/krill.svg') }}" alt=""></button>
+            <span class="kr-name">{{ username }}</span>
+          </div>
+          <div class="kr-player" data-player="1" hidden>
+            <button type="button" class="kr-buddy" data-buddy="1"><img src="{{ url_for('static', filename='krillion/schooler.svg') }}" alt=""></button>
+            <input class="kr-name" id="kr-name" maxlength="{{ rules.max_name }}" value="Spieler 2" spellcheck="false" aria-label="Name von Spieler 2">
+          </div>
+        </div>
+        <button class="kr-begin" type="submit">▼ ABTAUCHEN ▼</button>
+        <p class="kr-counted" id="kr-counted"></p>
+        <p class="kr-error" id="kr-error" role="alert" hidden></p>
+      </form>
+
+      <div class="kr-dock" id="kr-dock" hidden>
+        <div class="kr-status" id="kr-status" role="status"></div>
+        <form class="kr-form" id="kr-form" autocomplete="off">
+          <input id="kr-answer" maxlength="{{ rules.max_answer }}" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="Deine Antwort">
+          <button type="submit">TAUCHEN</button>
+        </form>
+        <button class="kr-skip" id="kr-skip" type="button">Keine Idee</button>
+      </div>
+
+      <div class="kr-next-wrap" id="kr-next-wrap" hidden><button class="kr-next" id="kr-next" type="button"></button></div>
+      <div class="kr-results" id="kr-results" role="group" aria-label="Ergebnis" tabindex="-1" hidden></div>
+      <noscript><p class="kr-noscript">Krillion braucht JavaScript.</p></noscript>
+    </div>
+  </section>
+
+  <aside class="krillion-side">
+    <section class="panel leaderboard" aria-labelledby="lb-title">
+      <h2 class="panel-title" id="lb-title">Leaderboard</h2>
+      <ol id="leaderboard" class="lb-list"><li class="lb-empty">Lädt …</li></ol>
+      <p id="personal" class="personal"></p>
+    </section>
+    <section class="panel krillion-rules" aria-labelledby="rules-title">
+      <h2 class="panel-title" id="rules-title">Punkte je Antwort</h2>
+      <dl class="krillion-tiers">
+        {% for tier in rules.tiers %}
+        <div><dt>{{ tier.name }}</dt><dd>{{ tier.score }}</dd></div>
+        {% endfor %}
+      </dl>
+      <p class="hint-text"><b>Ohne Zeitdruck:</b> Steht eine Antwort nicht in der Liste, versuchst du es einfach noch einmal.</p>
+      <p class="hint-text"><b>Allein:</b> Dein Score kommt ins Leaderboard. Jeder Fragensatz zählt nur beim ersten Mal und gilt ab dem Start als gespielt.</p>
+      <p class="hint-text"><b>Zu zweit:</b> Ihr antwortet nacheinander, die erste Antwort bleibt verdeckt. Fehlt eine richtige Antwort in der Liste, bringt „Zählt trotzdem“ {{ rules.honor }} Punkte. Ein Leaderboard gibt es dafür nicht.</p>
+    </section>
+    <section class="panel" aria-labelledby="run-title">
+      <h2 class="panel-title" id="run-title">Partie und Ton</h2>
+      <div class="krillion-actions">
+        <button id="kr-quit" class="btn btn-danger btn-sm" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg>Partie beenden</button>
+        <button class="btn btn-ghost btn-sm" type="button" data-settings-open><svg class="icon" aria-hidden="true"><use href="#i-gear"/></svg>Ton und Farben</button>
+      </div>
+      <p class="hint-text">Der Stand liegt auf dem Server. Nach dem Neuladen geht es genau hier weiter.</p>
+    </section>
+  </aside>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script type="application/json" id="kr-rules">{{ rules|tojson }}</script>
+<script type="module" src="{{ url_for('static', filename='krillion.js') }}"></script>
+{% endblock %}

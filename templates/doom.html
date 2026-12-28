@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% from "_macros.html" import controls %}
+{% block title %}DOOM · ABW Arcade{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/games.css') }}">
+{% endblock %}
+{% block main_class %}page game-page{% endblock %}
+
+{% block content %}
+<div class="game-head">
+  <a class="back-link" href="{{ url_for('index') }}"><svg class="icon icon-back" aria-hidden="true"><use href="#i-chevron"/></svg>Alle Spiele</a>
+  <h1 class="page-title">DOOM</h1>
+</div>
+
+<div class="doom-layout" style="--game: var(--game-doom)">
+  <section class="board-wrap doom-screen" aria-label="Spielfeld">
+    <canvas id="canvas" class="doom-canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
+    <div id="doomOverlay" class="overlay">
+      <div class="overlay-card">
+        <h2 id="doomTitle" class="overlay-title">DOOM</h2>
+        <p id="doomText" class="overlay-text">Läuft komplett in deinem Browser. Beim ersten Start lädt er etwa 36&nbsp;MB.</p>
+        <div id="wadButtons" class="doom-wads">
+          <button class="btn btn-lg" type="button" data-wad="freedoom1.wad">Starten mit FreeDoom</button>
+          {% for w in wads %}
+          <button class="btn btn-secondary btn-lg" type="button" data-wad="{{ w.wad }}" data-file="{{ w.file }}">Starten mit {{ w.title }}</button>
+          {% endfor %}
+        </div>
+        <div id="doomProgressWrap" class="doom-progress-wrap" style="display:none">
+          <div id="doomProgress" class="doom-progress"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="doom-side">
+    <section class="panel controls-panel" aria-labelledby="controls-title">
+      <h2 class="panel-title" id="controls-title">Steuerung</h2>
+      {{ controls(game) }}
+    </section>
+    <section class="panel" aria-labelledby="display-title">
+      <h2 class="panel-title" id="display-title">Anzeige und Ton</h2>
+      <div class="doom-actions">
+        <button id="fsBtn" class="btn btn-secondary btn-sm" type="button" disabled>
+          <svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>Vollbild
+        </button>
+        <button class="btn btn-ghost btn-sm" type="button" data-settings-open>
+          <svg class="icon" aria-hidden="true"><use href="#i-gear"/></svg>Ton einstellen
+        </button>
+      </div>
+      <p class="hint-text">Spielstände gibt es nur in diesem Tab. Nach dem Neuladen beginnt die Kampagne von vorn.</p>
+    </section>
+    <section class="panel" aria-labelledby="about-title">
+      <h2 class="panel-title" id="about-title">Über dieses DOOM</h2>
+      <p class="hint-text">Engine: Chocolate Doom als WebAssembly (GPL). Spieldaten: FreeDoom Phase&nbsp;1 (BSD), frei und mitgeliefert.</p>
+      {% if is_admin %}
+      <p class="hint-text">Für Admins: Liegen die Original-Dateien <code>doom1.wad</code> oder <code>doom2.wad</code> auf dem Server, erscheinen sie hier als weitere Startknöpfe (README, Abschnitt „DOOM“).</p>
+      {% endif %}
+    </section>
+  </aside>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ url_for('static', filename='doom.js') }}"></script>
+{% endblock %}

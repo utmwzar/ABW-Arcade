@@ -1,0 +1,63 @@
+{% extends "admin/layout.html" %}
+{% block admin %}
+<dl class="kpis">
+  <div class="kpi"><dt>Spieler</dt><dd>{{ stats.users|num }}</dd></div>
+  <div class="kpi"><dt>Scores gesamt</dt><dd>{{ stats.scores|num }}</dd></div>
+  <div class="kpi"><dt>Scores in 24 Stunden</dt><dd>{{ stats.scores_today|num }}</dd></div>
+  <div class="kpi"><dt>Offene Spiele</dt><dd>{{ stats.games_open|num }} <span class="kpi-sub">von {{ (stats.games_open + stats.games_finished)|num }}</span></dd></div>
+</dl>
+
+<div class="admin-cols">
+  <section class="panel" aria-labelledby="by-game-title">
+    <h2 class="panel-title" id="by-game-title">Leaderboards</h2>
+    <div class="table-wrap" tabindex="0" role="group" aria-labelledby="by-game-title">
+      <table class="table">
+        <thead><tr><th>Spiel</th><th class="num">Scores</th><th class="num">Highscore</th><th>von</th></tr></thead>
+        <tbody>
+          {% for gm in by_game %}
+          <tr>
+            <td><a href="{{ url_for('admin_scores', game=gm.slug) }}">{{ gm.title }}</a></td>
+            <td class="num">{{ gm.runs|num }}</td>
+            <td class="num">{{ gm.best|num if gm.runs else '–' }}</td>
+            <td>{{ gm.holder or '–' }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="latest-title">
+    <h2 class="panel-title" id="latest-title">Letzte Scores</h2>
+    {% if latest %}
+    <div class="table-wrap" tabindex="0" role="group" aria-labelledby="latest-title">
+      <table class="table">
+        <thead><tr><th>Spieler</th><th>Spiel</th><th class="num">Score</th><th>Wann</th></tr></thead>
+        <tbody>
+          {% for r in latest %}
+          <tr>
+            <td>{{ r.username }}</td>
+            <td>{{ games_by_slug[r.game].title if r.game in games_by_slug else r.game }}</td>
+            <td class="num">{{ r.score|num }}</td>
+            <td class="muted"><time datetime="{{ r.created_at|replace(' ', 'T') }}Z" title="{{ r.created_at }} UTC">{{ r.created_at|ago }}</time></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}<p class="muted">Noch keine Scores.</p>{% endif %}
+  </section>
+</div>
+
+<section class="panel maint" aria-labelledby="maint-title">
+  <div>
+    <h2 class="panel-title" id="maint-title">Wartung</h2>
+    <p class="muted">Gestartete, aber nie beendete Spiele (etwa weil der Tab zuging) bleiben als offen in der
+      Datenbank. Einträge, die älter als 24 Stunden sind, kannst du gefahrlos entfernen.</p>
+  </div>
+  <form method="post" action="{{ url_for('admin_cleanup_games') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button class="btn btn-secondary btn-sm">Verwaiste Spiele aufräumen</button>
+  </form>
+</section>
+{% endblock %}

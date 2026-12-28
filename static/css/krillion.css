@@ -1,0 +1,361 @@
+/*
+ * Krillion: Seite und Spielfeld. Die Seite folgt den Tokens wie jede andere.
+ * Das Spielfeld hat eigene Farben (--kr-*) und eine eigene Schrift; alles darin
+ * trägt das Präfix kr- und steht unter .krillion, damit nichts nach außen wirkt.
+ * Aussehen des Spielfelds aus OpenKrillion (MIT), siehe static/krillion/HERKUNFT.txt.
+ */
+
+@font-face {
+  font-family: "VT323";
+  src: url("../fonts/vt323.woff2") format("woff2");
+  font-display: swap;
+}
+
+/* ---------- Seite ---------- */
+.krillion-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: var(--s-6); align-items: start; }
+.krillion-side { display: grid; gap: var(--s-5); }
+.krillion-tiers { display: grid; gap: var(--s-1); margin-bottom: var(--s-4); font-size: var(--fs-sm); }
+.krillion-tiers > div { display: flex; justify-content: space-between; }
+.krillion-tiers dd { font-weight: 700; }
+.krillion-rules .hint-text + .hint-text { margin-top: var(--s-2); }
+.krillion-rules b { color: var(--text); }
+.krillion-actions { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-3); }
+
+/* Das Feld füllt das Fenster unter der Titelzeile (dieselbe Rechnung wie
+   --board-reserve in games.css). Seine eigene Größe bestimmt den Aufbau darin. */
+.krillion {
+  container: krillion / size;
+  justify-self: stretch;
+  height: clamp(520px, calc(100dvh - 190px), 860px);
+  scroll-margin: var(--s-2);
+}
+
+@media (max-width: 1100px) {
+  .krillion-layout { grid-template-columns: minmax(0, 1fr); }
+  .krillion-side { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
+}
+@media (max-width: 760px) {
+  .krillion { height: clamp(500px, calc(100dvh - 170px), 760px); }
+}
+
+/* ---------- Spielfeld: Grundlagen ---------- */
+.kr-stage {
+  --kr-ink: #050a14; --kr-foam: #e8f1ff; --kr-muted: #7d93b8;
+  --kr-cyan: #4de3ff; --kr-pink: #ff5d8f; --kr-gold: #ffd166;
+  --kr-panel: #0b1526eb; --kr-line: #1b3050;
+  --kr-bottom: 90px;   /* Boden unter dem Wasser, wie layout() in ocean.js */
+  --kr-snap: cubic-bezier(.34, 1.56, .64, 1);
+  position: absolute; inset: 0; overflow: hidden; isolation: isolate;
+  background: var(--kr-ink); color: var(--kr-foam);
+  font: 400 20px/1.3 "VT323", ui-monospace, Menlo, monospace;
+}
+.kr-stage.is-vivid { --kr-muted: #a7bad6; --kr-cyan: #6de4ff; --kr-pink: #ffb15f; }
+.kr-stage [data-player="0"] { --player: var(--kr-cyan); }
+.kr-stage [data-player="1"] { --player: var(--kr-pink); }
+:where(.kr-stage) :is(h2, small, strong) { font-weight: 400; }
+:where(.kr-stage) :is(button, input) { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+:where(.kr-stage) button { padding: 0; border: 0; background: none; cursor: pointer; }
+:where(.kr-stage) button:disabled { cursor: default; opacity: .55; }
+:where(.kr-stage) img { image-rendering: pixelated; pointer-events: none; }
+.kr-stage :is(button, input):focus-visible { outline: 2px solid var(--kr-cyan); outline-offset: 4px; }
+.kr-frame {
+  clip-path: polygon(0 10px, 5px 10px, 5px 5px, 10px 5px, 10px 0,
+    calc(100% - 10px) 0, calc(100% - 10px) 5px, calc(100% - 5px) 5px, calc(100% - 5px) 10px, 100% 10px,
+    100% calc(100% - 10px), calc(100% - 5px) calc(100% - 10px), calc(100% - 5px) calc(100% - 5px),
+    calc(100% - 10px) calc(100% - 5px), calc(100% - 10px) 100%,
+    10px 100%, 10px calc(100% - 5px), 5px calc(100% - 5px), 5px calc(100% - 10px), 0 calc(100% - 10px));
+}
+/* .krillion davor: .board-wrap canvas in games.css setzt sonst height: auto. */
+.krillion .kr-ocean { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.kr-vignette, .kr-crt, .kr-flash { position: absolute; inset: 0; pointer-events: none; }
+.kr-vignette { z-index: 2; opacity: .25; background: radial-gradient(ellipse at 50% 45%, transparent 55%, #02040ad9 100%); }
+.kr-crt { z-index: 30; opacity: .45; background: repeating-linear-gradient(0deg, #0000002e 0 1px, transparent 1px 3px); }
+.is-vivid .kr-crt { opacity: .2; }
+.kr-flash { z-index: 24; opacity: 0; }
+.kr-flash.on { animation: kr-flash .6s ease-out; }
+.kr-stage .shake, .kr-stage.shake { animation: kr-shake .35s steps(4, end); }
+.kr-mute {
+  position: absolute; z-index: 35; top: 14px; right: 12px; width: 34px; height: 26px;
+  display: grid; place-items: center; background: #102239c7; color: var(--kr-muted);
+  box-shadow: 0 0 0 2px #060d1ae6, inset 0 0 0 1px #8194a33d;
+}
+.kr-mute:hover { color: var(--kr-cyan); background: #142e48; }
+.kr-mute svg { width: 20px; height: 16px; }
+.kr-rule {
+  display: flex; align-items: center; gap: 12px; margin: 32px 0 14px;
+  font-size: 15px; letter-spacing: .12em; color: var(--kr-muted);
+}
+.kr-rule::after { content: ""; flex: 1; border-top: 1px dashed #7d93b833; }
+.kr-honor { font-size: 15px; color: var(--kr-gold); }
+.kr-noscript { position: absolute; z-index: 40; bottom: 0; width: 100%; padding: 15px; text-align: center; background: #081322; }
+
+/* ---------- Startbildschirm ---------- */
+.kr-hero { position: absolute; z-index: 3; left: 16px; right: 16px; text-align: center; pointer-events: none; will-change: top; }
+.kr-stage[data-phase="loading"] .kr-hero { visibility: hidden; }
+.kr-logo {
+  font-size: clamp(64px, 17cqw, 132px); line-height: .9; letter-spacing: .04em; white-space: nowrap;
+  text-shadow: -4px 3px var(--kr-pink), 4px -3px #4de3ffd9, 0 0 30px #4de3ff59;
+}
+.kr-logo > span { display: inline-block; animation: kr-float 3.2s ease-in-out infinite; animation-delay: calc(var(--letter) * .18s); }
+.kr-subline { display: inline-block; margin-top: 18px; padding: 3px 12px 1px; letter-spacing: .06em; background: #050a14a6; }
+.kr-intro {
+  position: absolute; z-index: 10; left: 20px; right: 20px; bottom: 28px; max-width: 600px; margin: auto;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.kr-mode { display: flex; justify-content: center; gap: 8px; }
+.kr-mode button {
+  padding: 5px 14px 3px; font-size: 18px; letter-spacing: .06em; color: var(--kr-muted);
+  background: #0b1424c9; box-shadow: inset 0 0 0 1px #203755;
+}
+.kr-mode button[aria-pressed="true"] { color: var(--kr-ink); background: var(--kr-cyan); box-shadow: none; }
+.kr-mode button[aria-pressed="false"]:hover { color: var(--kr-cyan); box-shadow: inset 0 0 0 1px var(--kr-cyan); }
+.kr-players { display: flex; gap: 12px; }
+.kr-player {
+  flex: 1; min-width: 0; display: flex; align-items: center;
+  background: var(--kr-panel); box-shadow: inset 0 0 0 2px var(--kr-line); border-left: 4px solid var(--player);
+}
+.kr-player:focus-within { box-shadow: inset 0 0 0 2px var(--player); }
+.kr-name {
+  flex: 1; min-width: 0; padding: 4px 10px 0 2px; font-size: 24px; line-height: 46px; height: 50px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+input.kr-name { border: 0; background: none; outline: none; }
+.kr-buddy { flex: none; width: 54px; height: 50px; display: grid; place-items: center; }
+.kr-buddy img { width: 40px; height: 40px; }
+.kr-buddy:hover img { transform: scale(1.12); }
+.kr-begin, .kr-next {
+  color: var(--kr-foam); line-height: 1.5; letter-spacing: .14em;
+  box-shadow: 0 0 0 3px var(--kr-ink), 0 0 0 6px var(--kr-cyan), 0 6px 0 6px #123048, 0 0 26px #4de3ff4d;
+}
+:where(.kr-stage) :is(.kr-begin, .kr-next) { background: #101d33; }
+.kr-begin { margin: 6px; padding: 13px 20px 11px; font-size: 28px; animation: kr-bob 1.9s ease-in-out infinite; }
+.kr-next { padding: 10px 30px 8px; font-size: 22px; }
+:is(.kr-begin, .kr-next):hover { box-shadow: 0 0 0 3px var(--kr-ink), 0 0 0 6px var(--kr-pink), 0 6px 0 6px #123048, 0 0 34px #ff5d8f8c; }
+:is(.kr-begin, .kr-next):active { translate: 0 3px; }
+.kr-counted { margin-top: 4px; text-align: center; font-size: 18px; line-height: 1.2; color: var(--kr-muted); }
+.kr-error { text-align: center; color: var(--kr-gold); }
+
+/* ---------- Spielstand oben ---------- */
+.kr-hud {
+  position: absolute; z-index: 6; top: 0; left: 56px; right: 56px; max-width: 640px; margin: auto; padding-top: 8px;
+  display: flex; justify-content: space-between; gap: 8px; pointer-events: none;
+  opacity: 0; transform: translateY(-90px); transition: transform .6s var(--kr-snap), opacity .5s;
+}
+.kr-stage:is([data-phase="answering"], [data-phase="plunge"], [data-phase="landed"]) .kr-hud { opacity: 1; transform: none; }
+.kr-pod { flex: 0 1 200px; min-width: 0; padding: 6px 14px; background: linear-gradient(#101d33eb, #0b1526eb); color: var(--kr-cyan); transition: opacity .3s; }
+.kr-pod:last-child { text-align: right; color: var(--kr-pink); }
+.kr-pod span { display: block; font-size: 16px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--kr-foam); opacity: .75; }
+.kr-pod strong { display: block; font-size: 32px; line-height: .95; white-space: nowrap; }
+.kr-pod.waiting { opacity: .5; }
+.kr-pod.slam strong { animation: kr-slam .5s var(--kr-snap); }
+.kr-progress {
+  flex: none; align-self: flex-start; margin-top: 4px; padding: 8px 10px 3px; text-align: center;
+  font-size: 15px; line-height: 1.1; letter-spacing: .06em; background: #0b1526c9;
+}
+.kr-dots { display: flex; gap: 6px; justify-content: center; margin-bottom: 7px; }
+.kr-dots i { width: 10px; height: 10px; background: #26364b; box-shadow: 0 0 0 2px #060d1a; }
+.kr-dots i.active { background: var(--kr-foam); }
+.kr-dots i.done { background: var(--kr-gold); }
+
+/* ---------- Frage und Eingabe ---------- */
+.kr-card {
+  position: absolute; z-index: 5; left: calc(50% - 264px); width: 528px; padding: 20px 26px 18px;
+  background: #101d33ed; box-shadow: inset 0 0 34px #050a1499;
+  animation: kr-arrive .7s cubic-bezier(.2, 1.5, .4, 1) .2s backwards;
+}
+.kr-card.leaving { pointer-events: none; animation: kr-depart .65s ease-in forwards; }
+.kr-turn { letter-spacing: .04em; color: var(--player); }
+.kr-turn:empty, .kr-hint:empty, .kr-status:empty, .kr-saved:empty { display: none; }
+.kr-card h2 { margin: 8px 0 6px; font-size: 36px; line-height: 1.02; overflow-wrap: break-word; text-shadow: 0 0 16px #e8f1ff40, 2px 0 #ff5d8f2e, -2px 0 #4de3ff2e; }
+.kr-hint { font-size: 18px; color: var(--kr-muted); }
+.kr-dock { position: absolute; z-index: 10; left: 12px; right: 12px; bottom: calc(var(--kr-bottom) - 24px); max-width: 600px; margin: auto; animation: kr-rise .55s var(--kr-snap); }
+.kr-dock::before { content: ""; position: absolute; z-index: -1; inset: -25px -100cqw -120px; background: linear-gradient(transparent, #050a14eb 26%); pointer-events: none; }
+.kr-form { display: flex; align-items: center; gap: 10px; }
+.kr-form input {
+  flex: 1; min-width: 0; height: 56px; padding: 9px 12px 7px; font-size: 26px; letter-spacing: .02em;
+  border: 2px solid var(--kr-line); background: #0b1526e6; caret-color: var(--player);
+}
+.kr-form input:focus { outline: none; border-color: var(--player); }
+.kr-form input::placeholder { color: #7f95b3; }
+.kr-form button {
+  height: 52px; padding: 4px 16px 0; font-size: 21px; letter-spacing: .08em; color: #061120;
+  background: var(--kr-pink); box-shadow: 0 0 0 2px var(--kr-ink), 0 3px 0 2px #7d1d3c;
+}
+.kr-form button:hover { background: #ff7ba4; }
+.kr-skip { display: block; margin: 10px auto 0; padding: 4px 14px 2px; font-size: 18px; color: var(--kr-muted); }
+.kr-skip:hover { color: var(--kr-cyan); }
+.kr-status {
+  position: absolute; left: 0; right: 0; bottom: calc(100% + 14px); padding: 10px 16px 8px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px;
+  text-align: center; overflow-wrap: anywhere;
+  background: var(--kr-panel); box-shadow: 0 0 0 2px #060d1a, 0 0 0 4px var(--kr-line);
+}
+.kr-status.warn { color: #ff9f43; }
+.kr-status.fix { color: var(--kr-gold); }
+.kr-status button { padding: 4px 12px 2px; font-size: 18px; color: var(--kr-foam); box-shadow: inset 0 0 0 1px var(--kr-muted); }
+.kr-status button:hover { color: var(--kr-cyan); box-shadow: inset 0 0 0 1px var(--kr-cyan); }
+
+/* ---------- Aufdecken ---------- */
+.kr-falling {
+  position: absolute; z-index: 15; left: 50%; transform: translate(-50%, -50%); max-width: calc(100cqw - 80px);
+  padding: 8px 16px 6px; text-align: center; font-size: 28px; line-height: 1.2; background: #101d33f2;
+  box-shadow: 0 0 0 3px var(--tier), 0 0 26px var(--tier); text-shadow: 0 0 10px var(--tier);
+}
+.kr-falling small { display: block; font-size: 17px; color: var(--player); }
+.kr-ladder { position: absolute; z-index: 4; inset: 0; }
+.kr-line { position: absolute; left: 4%; right: 90px; border-top: 2px dashed #7d93b85c; }
+.kr-line > span { position: absolute; right: 0; top: -24px; display: flex; align-items: center; gap: 6px; font-size: 16px; letter-spacing: .06em; color: #7d93b8cc; }
+.kr-line img { width: 20px; height: 20px; opacity: .55; }
+.kr-line.active { border-color: var(--line-color); box-shadow: 0 0 16px var(--line-color); animation: kr-pass .6s ease-out; }
+.kr-line.active > span { color: var(--line-color); }
+.kr-line.active img { opacity: 1; }
+.kr-landing {
+  position: absolute; z-index: 5; left: calc(50% - 290px); width: 580px; max-height: calc(100cqh - var(--kr-bottom) - 130px); overflow: auto;
+  padding: 18px 20px 16px; text-align: center; background: #0b1526f0;
+  animation: kr-landing .6s cubic-bezier(.2, 1.5, .4, 1) backwards;
+}
+.kr-land-cards { display: flex; gap: 16px; }
+.kr-land-card { flex: 1; min-width: 0; }
+.kr-land-card + .kr-land-card { border-left: 1px dashed #7d93b833; padding-left: 16px; }
+.kr-land-name { color: var(--player); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kr-land-icon { height: 64px; display: grid; place-items: center; }
+.kr-land-icon img { width: 60px; height: 60px; filter: drop-shadow(0 0 14px var(--tier)); }
+.kr-land-card h2 { font-size: 26px; line-height: 1.1; overflow-wrap: anywhere; }
+.kr-land-tier { margin-top: 4px; font-size: 22px; color: var(--tier); }
+.kr-land-total { margin-top: 12px; padding-top: 10px; border-top: 1px dashed #7d93b833; font-size: 24px; }
+.kr-land-total b { font-weight: 400; color: var(--player); }
+.kr-land-missed { margin-top: 8px; color: var(--kr-muted); }
+.kr-land-missed li { display: inline-flex; align-items: center; gap: 5px; margin: 2px 8px; color: var(--tier); }
+.kr-land-missed img { width: 20px; height: 20px; }
+.kr-next-wrap { position: absolute; z-index: 10; left: 0; right: 0; bottom: calc(var(--kr-bottom) - 14px); text-align: center; pointer-events: none; animation: kr-rise .5s var(--kr-snap); }
+.kr-next { pointer-events: auto; }
+
+/* ---------- Ergebnis ---------- */
+.kr-results {
+  position: absolute; z-index: 12; inset: 0; overflow: auto; outline: none; scrollbar-width: thin;
+  padding: 56px max(20px, calc((100cqw - 520px) / 2)) 60px;
+  background: linear-gradient(#050a14db, #050a14c4 30%, #050a14d6);
+}
+.kr-winner { font-size: 44px; line-height: 1.05; text-align: center; color: var(--player, var(--kr-foam)); overflow-wrap: anywhere; }
+.kr-final { display: flex; gap: 12px; margin: 18px 0; }
+.kr-final > div { flex: 1; min-width: 0; padding: 12px 14px 10px; text-align: center; background: #0b1526c9; border-top: 3px solid var(--player); }
+.kr-final span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kr-final strong { display: block; font-size: 68px; line-height: 1; color: var(--player); }
+.kr-final small { font-size: 17px; color: var(--kr-muted); }
+.kr-saved { margin-bottom: 22px; text-align: center; color: var(--kr-muted); }
+.kr-saved .kr-best { font-size: 24px; color: var(--kr-gold); }
+.kr-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; margin-bottom: 18px; }
+.kr-quiet { padding: 9px 16px 7px; color: var(--kr-foam); box-shadow: inset 0 0 0 1px #2b425e; }
+.kr-quiet:hover { color: var(--kr-cyan); box-shadow: inset 0 0 0 1px var(--kr-cyan); }
+.kr-chart { position: relative; height: 220px; margin: 22px 0 40px; }
+.kr-chart-grid { position: absolute; left: 28px; right: 0; border-top: 1px dashed #7d93b833; }
+.kr-chart-grid > span { position: absolute; left: -28px; transform: translateY(-50%); font-size: 14px; color: #7d93b8cc; }
+.kr-columns { position: absolute; inset: 0 0 0 34px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.kr-column { position: relative; display: flex; justify-content: center; }
+.kr-column > span { position: absolute; bottom: -26px; font-size: 16px; color: var(--kr-muted); }
+.kr-lane { position: relative; flex: 0 1 26px; height: 100%; }
+.kr-stem { position: absolute; left: 50%; width: 2px; height: max(0px, calc(var(--drop) - 10px)); background: linear-gradient(transparent, var(--player)); opacity: .6; }
+.kr-dot { position: absolute; left: 50%; top: var(--drop); transform: translate(-50%, -50%); width: 22px; height: 22px; filter: drop-shadow(0 0 5px var(--dot)); animation: kr-sink .7s ease-out var(--delay, 0ms) backwards; }
+.kr-dot img { width: 100%; height: 100%; }
+.kr-miss { display: block; width: 12px; height: 12px; margin: 5px; border: 2px dotted #6c86a8; border-radius: 50%; }
+.kr-bands li { display: flex; align-items: center; gap: 12px; padding: 6px 0; color: var(--kr-muted); }
+.kr-bands li.current { color: var(--kr-foam); }
+.kr-bands img { width: 22px; height: 22px; }
+.kr-bands span:last-child { margin-left: auto; }
+.kr-review > li { border-bottom: 1px solid #1d2d43; }
+.kr-review-toggle { width: 100%; padding: 12px 0 10px; text-align: left; }
+.kr-review-question { display: flex; gap: 10px; font-size: 21px; line-height: 1.15; }
+.kr-review-question::after { content: "+"; margin-left: auto; color: var(--kr-muted); }
+.kr-review-toggle[aria-expanded="true"] .kr-review-question::after { content: "−"; }
+.kr-review-question b { font-weight: 400; color: var(--kr-muted); }
+.kr-review-answer { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 9px; margin-top: 5px; padding-left: 4px; }
+.kr-review-answer img { width: 22px; height: 22px; }
+.kr-review-answer em { font-style: normal; color: var(--player); }
+.kr-review-answer > span { overflow-wrap: anywhere; }
+.kr-review-box { padding: 4px 0 16px; }
+.kr-search { width: 100%; height: 42px; margin-bottom: 6px; padding: 4px 10px 0; border: 0; background: #0b1526; box-shadow: inset 0 0 0 1px var(--kr-line); }
+.kr-review-list { max-height: 300px; overflow: auto; scrollbar-width: thin; }
+.kr-review-list li { display: flex; justify-content: space-between; gap: 12px; padding: 3px 8px 3px 2px; color: var(--tier); }
+.kr-review-list b { margin-left: 8px; font-weight: 400; font-size: 16px; color: var(--player); }
+
+/* ---------- Begleiter ---------- */
+.kr-mascot { position: absolute; z-index: 8; left: 70%; top: 65%; width: 64px; height: 64px; will-change: left, top; filter: drop-shadow(0 0 10px #ff5d8f55); }
+.kr-mascot img { width: 100%; height: 100%; animation: kr-swim 2.6s cubic-bezier(.37, 0, .63, 1) infinite; }
+.kr-mascot span { position: absolute; left: 46px; top: -15px; padding: 3px 7px 1px; font-size: 17px; line-height: 1.3; color: var(--kr-pink); background: #0b1526e6; box-shadow: 0 0 0 1px #ff5d8f66; opacity: 0; transition: opacity .15s; }
+.kr-mascot.poked span { opacity: 1; }
+.kr-mascot.poked img { animation: kr-roll .9s cubic-bezier(.3, .1, .3, 1); }
+.kr-mascot.celebrate img { animation: kr-loop 1.2s ease-in-out; }
+.kr-mascot.gold { filter: drop-shadow(0 0 18px #ffd16688); }
+.kr-stage[data-phase="loading"] .kr-mascot { visibility: hidden; }
+.kr-stage[data-phase="done"] .kr-mascot { z-index: 15; }
+.kr-stage[data-tier="plankton"][data-phase="plunge"] .kr-mascot img { animation: kr-sad 2.8s ease-in-out infinite; }
+.kr-stage[data-tier="tooclever"][data-phase="plunge"] .kr-mascot img { animation: kr-faint 2.3s ease-out forwards; }
+
+/* ---------- Bewegung (Reduziert und Aus regelt app.css) ---------- */
+@keyframes kr-flash { 0% { opacity: .5; } 100% { opacity: 0; } }
+@keyframes kr-shake { 20% { translate: -4px 2px; } 40% { translate: 4px -2px; } 60% { translate: -3px 0; } 80% { translate: 2px 1px; } }
+@keyframes kr-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes kr-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+@keyframes kr-slam { 35% { color: var(--kr-gold); transform: scale(1.3); text-shadow: 0 0 26px var(--kr-gold); } }
+@keyframes kr-arrive { from { opacity: 0; transform: translateY(46px) scale(.92); } }
+@keyframes kr-depart { to { opacity: 0; transform: translateY(-22px) scale(.97); } }
+@keyframes kr-rise { from { transform: translateY(120px); opacity: 0; } }
+@keyframes kr-pass { from { filter: brightness(3); } to { filter: brightness(1); } }
+@keyframes kr-landing { from { opacity: 0; transform: scale(.7); } }
+@keyframes kr-sink { from { opacity: 0; translate: 0 -20px; } }
+@keyframes kr-swim { 0%, 100% { transform: translateY(0) rotate(-4deg); } 25% { transform: translateY(-7px) rotate(2deg) scaleX(.96); } 50% { transform: translateY(-2px) rotate(5deg); } 75% { transform: translateY(-9px) rotate(-2deg) scaleX(.97); } }
+@keyframes kr-roll { to { transform: rotate(720deg); } }
+@keyframes kr-loop { 0% { transform: rotate(0); } 30% { transform: rotate(-140deg) translateY(-36px) scale(1.15); } 60% { transform: rotate(-280deg) translateY(-16px) scale(1.2); } 100% { transform: rotate(-360deg); } }
+@keyframes kr-sad { 0%, 100% { transform: rotate(24deg) translateY(2px); } 50% { transform: rotate(30deg) translateY(9px); } }
+@keyframes kr-faint { 25% { transform: rotate(96deg) translateY(5px); } 100% { transform: rotate(178deg) translateY(90px); opacity: .65; } }
+
+/* ---------- Größe des Spielfelds (dieselbe Grenze wie layout() in ocean.js) ---------- */
+@container krillion (max-width: 699px) {
+  .kr-stage { --kr-bottom: 50px; }
+  .kr-hud { left: 12px; right: 54px; }
+  .kr-pod { padding: 5px 9px 4px; }
+  .kr-pod span { font-size: 14px; }
+  .kr-pod strong { font-size: 26px; }
+  .kr-progress { padding: 7px 6px 2px; font-size: 13px; }
+  .kr-dots { gap: 4px; }
+  .kr-dots i { width: 8px; height: 8px; }
+  .kr-subline { font-size: 17px; letter-spacing: .02em; }
+  .kr-intro { left: 14px; right: 14px; bottom: 18px; }
+  .kr-players { gap: 8px; }
+  .kr-buddy { width: 44px; }
+  .kr-buddy img { width: 34px; height: 34px; }
+  .kr-begin { font-size: 24px; }
+  .kr-card { left: 10px; width: calc(100% - 20px); padding: 16px 18px 14px; }
+  .kr-card h2 { font-size: clamp(26px, 7.4cqw, 36px); }
+  .kr-form input { height: 52px; font-size: 22px; }
+  .kr-form button { height: 48px; padding: 4px 12px 0; font-size: 19px; }
+  .kr-line { left: 8px; right: 54px; }
+  .kr-line > span { font-size: 14px; top: -20px; }
+  .kr-landing { left: 10px; width: calc(100% - 20px); padding: 14px 12px 12px; }
+  .kr-land-cards { gap: 10px; }
+  .kr-land-card + .kr-land-card { padding-left: 10px; }
+  .kr-land-card h2 { font-size: 22px; }
+  .kr-land-tier { font-size: 18px; }
+  .kr-dot { width: 18px; height: 18px; }
+  .kr-winner { font-size: 36px; }
+  .kr-final strong { font-size: 54px; }
+}
+@container krillion (max-height: 650px) {
+  .kr-logo { font-size: clamp(48px, 12cqw, 84px); }
+  .kr-subline { margin-top: 8px; }
+  .kr-intro { gap: 8px; }
+  .kr-begin { padding: 8px 12px 6px; }
+  .kr-card { max-height: calc(100cqh - var(--kr-bottom) - 170px); overflow-y: auto; }
+  .kr-landing { padding-block: 12px; }
+  .kr-land-total { margin-top: 8px; padding-top: 6px; font-size: 22px; }
+  .kr-land-missed { margin-top: 4px; }
+  .kr-land-icon { height: 44px; }
+  .kr-land-icon img { width: 40px; height: 40px; }
+}
+/* Mit offener Tastatur auf dem Handy bleibt nur Platz für Frage und Eingabe. */
+@container krillion (max-height: 440px) {
+  .kr-stage { --kr-bottom: 30px; }
+  .kr-card { padding-block: 8px; max-height: calc(100cqh - 180px); }
+  .kr-card h2 { margin: 2px 0; font-size: 24px; }
+  .kr-skip { margin-top: 2px; }
+}

@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% block title %}Spiele · ABW Arcade{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/hub.css') }}">
+{% endblock %}
+
+{# Kapsel eines Spiels: Grafik, Titel, Ziel, dein Stand und die Zahlentaste. #}
+{% macro capsule(gm, wide=false) %}
+{% set nr = games.index(gm) + 1 %}
+{% set mine = standing.get(gm.slug) %}
+<a class="capsule{{ ' capsule-wide' if wide }}" href="{{ url_for(gm.endpoint) }}"
+   style="--game: var(--game-{{ gm.slug }})" data-key="{{ nr }}"{% if wide %} data-featured{% endif %}>
+  <div class="capsule-art">{% include "thumbs/" ~ gm.slug ~ ".html" %}</div>
+  <div class="capsule-body">
+    <div class="capsule-head">
+      <h3 class="capsule-title">{{ gm.title }}</h3>
+      {% if gm.board == 'elo' and chess.your_turn %}<span class="tag tag-accent">Du bist am Zug</span>{% endif %}
+    </div>
+    <p class="capsule-goal">{{ gm.goal }}</p>
+    <div class="capsule-foot">
+      <p class="capsule-stat">
+        {% if gm.board == 'score' and mine %}
+        <span class="stat-label">Highscore</span>
+        <span class="stat-value stat-gold">{{ mine.best|num }}</span>
+        <span class="stat-note">Platz {{ mine.rank }} von {{ mine.players }}</span>
+        {% elif gm.board == 'score' %}
+        <span class="stat-note">Noch kein Score</span>
+        {% elif gm.board == 'elo' and chess.rated %}
+        <span class="stat-label">Elo</span>
+        <span class="stat-value">{{ chess.rating|num }}</span>
+        {% elif gm.board == 'elo' %}
+        <span class="stat-note">Noch keine gewertete Partie</span>
+        {% else %}
+        <span class="stat-note">Ohne Leaderboard</span>
+        {% endif %}
+      </p>
+      {% if wide %}<span class="btn capsule-cta">Spielen <span class="hint">Enter</span></span>{% endif %}
+      <kbd class="capsule-key"><span class="visually-hidden">Taste </span>{{ nr }}</kbd>
+    </div>
+  </div>
+</a>
+{% endmacro %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="page-title">Spiele</h1>
+  <p class="page-sub">Jeder Score wird vom Server berechnet.</p>
+  <p class="hub-keys"><kbd>1</kbd>–<kbd>{{ games|length }}</kbd> startet ein Spiel direkt</p>
+</div>
+
+<div class="hub">
+  <div class="hub-library">
+    <section class="hub-section" aria-labelledby="featured-title">
+      <h2 class="section-title" id="featured-title">{{ 'Weiterspielen' if returning else 'Zum Einstieg' }}</h2>
+      {{ capsule(featured, wide=true) }}
+    </section>
+
+    <section class="hub-section" aria-labelledby="library-title">
+      <h2 class="section-title" id="library-title">Weitere Spiele</h2>
+      <ul class="capsule-grid">
+        {% for gm in games if gm.slug != featured.slug %}
+        <li>{{ capsule(gm) }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+  </div>
+
+  <aside class="hub-side" aria-label="Dein Stand">
+    <section class="panel hub-panel" aria-labelledby="chess-title">
+      <div class="hub-panel-head">
+        <h2 class="panel-title" id="chess-title">Schach</h2>
+        {% if chess.rated %}<p class="hub-elo">Elo <b>{{ chess.rating|num }}</b></p>{% endif %}
+      </div>
+      {% if chess.your_turn or chess.challenges or chess.their_turn or chess.own_challenge %}
+      <ul class="hub-list">
+        {% for game in chess.your_turn[:3] %}
+        <li class="hub-row">
+          <span class="hub-row-text"><b>gegen {{ game.opponent }}</b><span class="tag tag-accent">Du bist am Zug</span></span>
+          <a class="btn btn-secondary btn-sm" href="{{ url_for('chess_game_page', game_id=game.id) }}">Zum Brett</a>
+        </li>
+        {% endfor %}
+        {% for c in chess.challenges %}
+        <li class="hub-row">
+          <span class="hub-row-text"><b>{{ c.creator }}</b><span class="muted">sucht einen Gegner</span></span>
+          <a class="btn btn-secondary btn-sm" href="{{ url_for('chess_lobby_page') }}">Zur Lobby</a>
+        </li>
+        {% endfor %}
+        {% if chess.their_turn %}
+        <li class="hub-row muted">{{ 'Bei einer Partie' if chess.their_turn == 1 else 'Bei ' ~ chess.their_turn ~ ' Partien' }} ist dein Gegner am Zug.</li>
+        {% endif %}
+        {% if chess.own_challenge %}
+        <li class="hub-row muted">Deine offene Partie wartet auf einen Gegner.</li>
+        {% endif %}
+      </ul>
+      {% else %}
+      <p class="muted">Gerade läuft keine Partie. Fordere jemanden heraus oder spiel gegen den Bot.</p>
+      <a class="btn btn-secondary btn-sm hub-panel-action" href="{{ url_for('chess_lobby_page') }}">Zur Lobby</a>
+      {% endif %}
+    </section>
+
+    <section class="panel hub-panel" aria-labelledby="recent-title">
+      <h2 class="panel-title" id="recent-title">Zuletzt gespielt</h2>
+      {% if recent %}
+      <ul class="hub-list">
+        {% for r in recent %}
+        <li class="hub-row">
+          <span class="hub-row-text">
+            <span class="hub-game" style="--game: var(--game-{{ r.game.slug }})">{{ r.game.title }}</span>
+            <time class="muted" datetime="{{ r.created_at|replace(' ', 'T') }}Z">{{ r.created_at|ago }}</time>
+          </span>
+          <span class="hub-score">
+            {% if r.is_best %}<span class="tag tag-gold">Highscore</span>{% endif %}
+            <b>{{ r.score|num }}</b>
+          </span>
+        </li>
+        {% endfor %}
+      </ul>
+      <p class="hint-text hub-panel-note"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Jeder Score ist vom Server berechnet.</p>
+      {% else %}
+      <p class="muted">Noch nichts gespielt. Dein erster Score erscheint hier, sobald der Server ihn berechnet hat.</p>
+      {% endif %}
+    </section>
+  </aside>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script type="module" src="{{ url_for('static', filename='js/hub.js') }}"></script>
+{% endblock %}

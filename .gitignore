@@ -1,0 +1,29 @@
+# Runtime data — created on first start, never commit
+arcade.db
+arcade.db-journal
+arcade.db-wal
+arcade.db-shm
+secret_key
+# Einstellungen der Installation (legen die Installer an)
+arcade.conf
+
+# Python virtualenv (created by install.sh)
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Lokale Testversion (werkzeuge/testversion/bauen.py)
+abw-arcade-lokal.html
+
+# OS / editor cruft
+.DS_Store
+*.swp
+
+# Lokale Editor-Ordner
+.vscode/
+.idea/
+
+# Gebaute Verteilpakete (entstehen durch paket-bauen.sh)
+abw-arcade.tar.gz
+abw-arcade.zip

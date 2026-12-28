@@ -1,0 +1,85 @@
+{% extends "admin/layout.html" %}
+{% set game_title = games_by_slug[filter_game].title if filter_game in games_by_slug else filter_game %}
+{% block admin %}
+<section class="panel" aria-labelledby="scores-title">
+  <div class="panel-head">
+    <h2 class="panel-title" id="scores-title">
+      Scores{% if filter_user %} von {{ filter_user.username }}{% endif %}{% if filter_game %} · {{ game_title }}{% endif %}
+    </h2>
+    <div class="panel-head-actions">
+      {% if filter_user or filter_game %}
+      <a class="btn btn-ghost btn-sm" href="{{ url_for('admin_scores') }}">Filter aufheben</a>
+      {% endif %}
+      <form method="post" action="{{ url_for('admin_clear_scores') }}"
+            {% if filter_game %}
+            data-confirm="Alle Scores von {{ game_title }} werden gelöscht; das Leaderboard dieses Spiels ist danach leer. Andere Spiele bleiben unberührt."
+            data-confirm-action="Leaderboard leeren"
+            {% else %}
+            data-confirm="Alle Scores aller Spiele werden gelöscht; sämtliche Leaderboards sind danach leer."
+            data-confirm-action="Alles löschen"
+            {% endif %}>
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        {% if filter_game %}<input type="hidden" name="game" value="{{ filter_game }}">{% endif %}
+        <button class="btn btn-danger btn-sm">{{ 'Leaderboard von ' ~ game_title ~ ' leeren' if filter_game else 'Alle Leaderboards leeren' }}</button>
+      </form>
+    </div>
+  </div>
+
+  <nav class="chips" aria-label="Nach Spiel filtern">
+    <a class="chip" href="{{ url_for('admin_scores', user_id=filter_user.id if filter_user else None) }}"
+       {% if not filter_game %}aria-current="true"{% endif %}>Alle</a>
+    {% for gm in games if gm.board == 'score' %}
+    <a class="chip" href="{{ url_for('admin_scores', game=gm.slug, user_id=filter_user.id if filter_user else None) }}"
+       {% if filter_game == gm.slug %}aria-current="true"{% endif %}>{{ gm.title }}</a>
+    {% endfor %}
+  </nav>
+
+  {% if scores %}
+  <div class="table-wrap" tabindex="0" role="group" aria-labelledby="scores-title">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Spieler</th><th>Spiel</th><th class="num">Score</th>
+          <th class="num">Lines</th><th class="num">Level</th>
+          <th>Wann</th><th class="actions-h">Aktion</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for s in scores %}
+        <tr>
+          <td>{{ s.username }}</td>
+          <td>{{ games_by_slug[s.game].title if s.game in games_by_slug else s.game }}</td>
+          <td class="num">{{ s.score|num }}</td>
+          <td class="num">{{ s.lines|num if s.game == 'tetris' else '–' }}</td>
+          <td class="num">{{ s.level|num if s.game == 'tetris' else '–' }}</td>
+          <td class="muted"><time datetime="{{ s.created_at|replace(' ', 'T') }}Z" title="{{ s.created_at }} UTC">{{ s.created_at|ago }}</time></td>
+          <td class="actions">
+            <form method="post" action="{{ url_for('admin_delete_score', score_id=s.id) }}"
+                  data-confirm="Der Score {{ s.score|num }} von {{ s.username }} wird gelöscht."
+                  data-confirm-action="Score löschen">
+              <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+              <button class="btn btn-danger btn-sm">Löschen</button>
+            </form>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="pager">
+    {% if page > 1 %}
+    <a class="btn btn-ghost btn-sm"
+       href="{{ url_for('admin_scores', page=page-1, user_id=filter_user.id if filter_user else None, game=filter_game) }}">Neuere</a>
+    {% endif %}
+    <span class="muted">Seite {{ page }}</span>
+    {% if has_next %}
+    <a class="btn btn-ghost btn-sm"
+       href="{{ url_for('admin_scores', page=page+1, user_id=filter_user.id if filter_user else None, game=filter_game) }}">Ältere</a>
+    {% endif %}
+  </div>
+  {% else %}
+  <p class="muted">Für diese Auswahl gibt es keine Scores.</p>
+  {% endif %}
+</section>
+{% endblock %}
