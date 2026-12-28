@@ -599,10 +599,19 @@ function Show-ServiceLogs {
     }
 }
 
+# Ohne die Adressen in oeffentlichen Netzwerken: Dort gilt die Firewall-Regel
+# nur mit -AllowPublic.
 function Get-LanAddresses {
+    $blocked = @()
+    if (-not $AllowPublic) {
+        $blocked = @(Get-NetConnectionProfile -ErrorAction SilentlyContinue | Where-Object {
+            [string]$_.NetworkCategory -eq 'Public'
+        } | ForEach-Object { $_.InterfaceIndex })
+    }
     return @(Get-NetIPAddress -AddressFamily IPv4 -ErrorAction SilentlyContinue | Where-Object {
         $_.IPAddress -notlike '127.*' -and $_.IPAddress -notlike '169.254.*' -and
-        $_.InterfaceAlias -notlike 'vEthernet*' -and $_.InterfaceAlias -notlike 'Loopback*'
+        $_.InterfaceAlias -notlike 'vEthernet*' -and $_.InterfaceAlias -notlike 'Loopback*' -and
+        $blocked -notcontains $_.InterfaceIndex
     } | ForEach-Object { $_.IPAddress })
 }
 

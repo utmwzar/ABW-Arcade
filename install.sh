@@ -33,6 +33,8 @@ MAC_PLIST="/Library/LaunchDaemons/${LABEL}.plist"
 MAC_FIREWALL="/usr/libexec/ApplicationFirewall/socketfilterfw"
 MAC_PYTHON_ORG="/Library/Frameworks/Python.framework/Versions"
 
+LAEUFT=1   # 0, wenn das Skript den Dienst nicht starten kann (Linux ohne systemd)
+
 # Quellen der Werte (auch in der Zusammenfassung zu sehen)
 Q_AUFRUF="angegeben"
 Q_CONF="aus arcade.conf"
@@ -267,10 +269,15 @@ host_ist_ueberall() {
 # Adressen fuer die Meldung am Ende. Die im lokalen Netz nur, wenn sie bekannt
 # ist und die Firewall sie nicht sperrt; der Aufrufer laesst sie sonst leer.
 adressen_melden() {  # IP-IM-NETZ
+  local kopf="Fertig! ABW Arcade"
+  if [ "$LAEUFT" = 0 ]; then
+    info "Installiert, aber noch nicht gestartet. Nach dem Start von Hand (Befehl oben) erreichbar:"
+    kopf="ABW Arcade"
+  fi
   if ! host_ist_ueberall "$HOST_WERT"; then
-    info "Fertig! ABW Arcade:  http://$(probe_host):$PORT_WERT"
+    info "$kopf:  http://$(probe_host):$PORT_WERT"
   else
-    info "Fertig! ABW Arcade auf diesem Rechner:  http://$(probe_host):$PORT_WERT"
+    info "$kopf auf diesem Rechner:  http://$(probe_host):$PORT_WERT"
     if [ -n "$1" ]; then
       info "Im lokalen Netz:  http://$1:$PORT_WERT"
     fi
@@ -601,6 +608,7 @@ EOF
     info "Status:"
     systemctl --no-pager --full status arcade.service | head -n 6 || true
   else
+    LAEUFT=0
     echo ""
     info "Kein systemd in dieser Umgebung - die Dienstdatei liegt trotzdem bereit."
     info "Manueller Start:"

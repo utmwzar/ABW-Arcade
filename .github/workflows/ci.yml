@@ -296,13 +296,19 @@ jobs:
           "$fw" --listapps
           grep -q 'Firewall: eingehende Verbindungen fuer .* erlaubt' an.txt
           if grep -q 'nicht freigeben' an.txt; then echo "Freigabe nicht erkannt"; exit 1; fi
-          grep -Eq 'Im lokalen Netz:  http://[0-9.]+:5051$' an.txt
+          # Die Firewall greift auch, wenn der Rechner sich über die eigene
+          # Netzadresse erreicht. So zeigt healthz, ob die Meldung stimmt.
+          netz=$(sed -n 's/^>> Im lokalen Netz:  //p' an.txt)
+          grep -Eq '^http://[0-9.]+:5051$' <<< "$netz"
+          curl -fsS --max-time 10 --retry 3 --retry-all-errors "$netz/healthz"
           sudo "$fw" --setblockall on
           grep -q 'State = 2' <<< "$("$fw" --getglobalstate)"
           sudo /bin/bash ./install.sh | tee blockiert.txt
           grep -q 'macOS blockiert alle eingehenden Verbindungen' blockiert.txt
           grep -q 'auf diesem Rechner:  http://127.0.0.1:5051$' blockiert.txt
           if grep -Eq 'Im lokalen Netz|erlaubt' blockiert.txt; then echo "Falsche Meldung"; exit 1; fi
+          curl -fsS --max-time 10 http://127.0.0.1:5051/healthz
+          if curl -fsS --max-time 10 "$netz/healthz"; then echo "Netzadresse antwortet trotz Sperre"; exit 1; fi
           sudo "$fw" --setblockall off
           sudo "$fw" --setglobalstate off
 
@@ -398,20 +404,26 @@ jobs:
           & 'C:\ProgramData\ABW-Arcade\.venv\Scripts\python.exe' 'C:\ProgramData\ABW-Arcade\run.py' make-admin ciuser
           if ($LASTEXITCODE -ne 0) { throw "make-admin: $LASTEXITCODE" }
 
-      - name: Meldung am Ende, auch mit lokaler Adresse
+      - name: Meldung am Ende je nach Netzwerk und Adresse
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          function Install {
-            $out = (& 'neu\abw-arcade\install.cmd' -NonInteractive -Python '${{ steps.py.outputs.python-path }}' | Out-String)
+          function Install([string[]]$Extra = @()) {
+            $out = (& 'neu\abw-arcade\install.cmd' -NonInteractive -Python '${{ steps.py.outputs.python-path }}' @Extra | Out-String)
             if ($LASTEXITCODE -ne 0) { throw "install.cmd: $LASTEXITCODE`n$out" }
             if ($out -notmatch 'auf diesem Rechner:  http://127\.0\.0\.1:5052') { throw "Adresse fehlt:`n$out" }
             if ($out -match 'http://<') { throw "Platzhalter:`n$out" }
             return $out
           }
-          if ((Install) -notmatch 'Im lokalen Netz:  http://[0-9.]+:5052') { throw 'Netzadresse fehlt' }
+          $netz = 'Im lokalen Netz:  http://[0-9.]+:5052'
+          Get-NetConnectionProfile | Set-NetConnectionProfile -NetworkCategory Public
+          if (@(Get-NetConnectionProfile | Where-Object { [string]$_.NetworkCategory -eq 'Public' }).Count -eq 0) { throw 'Kein Netzwerk ist Oeffentlich' }
+          if ((Install) -match $netz) { throw 'Netzadresse trotz Oeffentlich' }
+          if ((Install @('-AllowPublic')) -notmatch $netz) { throw 'Netzadresse fehlt mit -AllowPublic' }
+          Get-NetConnectionProfile | Set-NetConnectionProfile -NetworkCategory Private
+          if ((Install) -notmatch $netz) { throw 'Netzadresse fehlt trotz Privat' }
           Add-Content -Path 'C:\ProgramData\ABW-Arcade\arcade.conf' -Value 'HOST=127.0.0.1'
-          if ((Install) -match 'Im lokalen Netz') { throw 'Netzadresse trotz HOST=127.0.0.1' }
+          if ((Install) -match $netz) { throw 'Netzadresse trotz HOST=127.0.0.1' }
 
       - name: Deinstallieren, Daten bleiben
         shell: cmd

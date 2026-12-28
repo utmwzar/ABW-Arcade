@@ -45,6 +45,7 @@ for befehl in find plutil host_vorab_pruefen port_frei_vor_start seite_abwarten 
   eval "$befehl() { :; }"
 done
 systemctl() { :; }
+systemd_laeuft() { [ "${TEST_SYSTEMD:-1}" = 1 ]; }
 launchctl() {
   case "$1" in
     print) [ "${TEST_DIENST:-0}" = 1 ] && [ ! -e "$TEST_DIR/angehalten" ] ;;
@@ -270,12 +271,13 @@ class MessageTest(BashTestCase):
         source "$TEST_ROOT/install.sh"; ARG_PYTHON=""; MAC_PYTHON_ORG="$TEST_DIR/Versions"
         python_finden_macos; echo "${PY#"$MAC_PYTHON_ORG/"}"
         """
-        for version in ("3.9", "3.14", "3.27", "3.27t", "Current"):
+        # Statt eines echten Python: Endet die Prüfung mit 0, ist es neu genug.
+        for version, status in (("3.9", 1), ("3.14", 0), ("3.27", 0), ("3.28", 1), ("3.27t", 0), ("Current", 0)):
             folder = os.path.join(self.dir, "Versions", version, "bin")
             os.makedirs(folder)
             path = os.path.join(folder, "python3")
             with open(path, "w", encoding="utf-8") as fh:
-                fh.write('#!/bin/bash\nexec "$TEST_PYTHON" "$@"\n')
+                fh.write("#!/bin/bash\nexit %d\n" % status)
             os.chmod(path, 0o755)
         result = self.bash(script)
         self.assertEqual(result.stdout.strip(), "3.27/bin/python3", result.stdout)
@@ -325,6 +327,19 @@ class MessageTest(BashTestCase):
         lines = self.install("--host", "127.0.0.1", system="Linux", TEST_UFW=self.ufw())
         self.assertIn(">> Fertig! ABW Arcade:  http://127.0.0.1:5000", lines)
         self.assertNotIn("ufw", "\n".join(lines))
+
+    def test_linux_without_systemd_is_not_finished(self):
+        """Dort startet niemand den Dienst; die Adressen gelten erst nach dem Start von Hand."""
+        here, lan = ">> ABW Arcade auf diesem Rechner:  http://127.0.0.1:5000", self.LAN % 5000
+        for args, addresses in (((), [here, lan]),
+                                (("--host", "127.0.0.1"), [">> ABW Arcade:  http://127.0.0.1:5000"])):
+            with self.subTest(args=args):
+                lines = self.install(*args, system="Linux", TEST_SYSTEMD="0")
+                self.assertNotIn("Fertig!", "\n".join(lines))
+                start = lines.index(">> Installiert, aber noch nicht gestartet. "
+                                    "Nach dem Start von Hand (Befehl oben) erreichbar:")
+                self.assertEqual(lines[start + 1:start + 1 + len(addresses)], addresses)
+                self.assertIn(">> Manueller Start:", lines[:start])
 
     def test_linux_without_an_address(self):
         for addresses in ("", "2001:db8::7"):

@@ -13,8 +13,8 @@ Datenbank und Verhalten der Seite bleiben unverändert.
 
 - Am Ende nennen alle Installer zuerst die Adresse auf dem eigenen Rechner und
   darunter die im lokalen Netz. Die zweite entfällt, wenn die Seite nur auf dem
-  eigenen Rechner lauscht oder keine Netzadresse bekannt ist, unter Linux und
-  macOS auch, wenn die Firewall sie sperrt.
+  eigenen Rechner lauscht, keine Netzadresse bekannt ist oder die Firewall sie
+  sperrt.
 - `install.sh` findet unter macOS auch Versionen von Python, die neuer sind als
   3.14.
 
@@ -29,8 +29,11 @@ Datenbank und Verhalten der Seite bleiben unverändert.
   der Netzwerkkarte statt des Platzhalters `<server-ip>`.
 - **Linux:** Ist `ufw` an und der Port nicht freigegeben, sagt `install.sh` das am
   Ende und nennt den Befehl zum Freigeben.
-- **Windows:** `install.cmd` nennt keinen Platzhalter mehr und keine Netzadresse,
-  wenn `HOST` in `arcade.conf` eine lokale Adresse ist.
+- **Linux:** Gibt es kein systemd, meldet `install.sh` nicht mehr „Fertig!“,
+  sondern dass die Seite erst nach dem Start von Hand erreichbar ist.
+- **Windows:** `install.cmd` nennt keinen Platzhalter mehr, keine Netzadresse,
+  wenn `HOST` in `arcade.conf` eine lokale Adresse ist, und ohne `-AllowPublic`
+  keine Adresse aus einem Netzwerk, das als *Öffentlich* eingestuft ist.
 - `run.py check` unterscheidet eine fehlende Datenbank von einem Datenordner, den
   das Konto nicht lesen darf, und nennt einen Port nicht mehr frei, wenn auf
   127.0.0.1 schon ein anderes Programm lauscht.

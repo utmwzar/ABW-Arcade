@@ -260,9 +260,10 @@ Firewall keine Rolle.
   Netzwerk > Firewall > Optionen*, danach `sudo ./install.sh` erneut starten.
 - **Windows:** `install.cmd` legt die Regel `ABW-Arcade-HTTP` für den Port an,
   gültig in privaten und Domänen-Netzwerken. Ist das Netzwerk als
-  *Öffentlich* eingestuft, bleibt die Seite von außen gesperrt. Dann das
-  Netzwerk in den Windows-Einstellungen auf *Privat* stellen oder
-  `install.cmd -AllowPublic` verwenden.
+  *Öffentlich* eingestuft, bleibt die Seite von außen gesperrt, und das Skript
+  nennt am Ende keine Adresse daraus. Dann das Netzwerk in den
+  Windows-Einstellungen auf *Privat* stellen oder `install.cmd -AllowPublic`
+  verwenden.
 
 ---
 
