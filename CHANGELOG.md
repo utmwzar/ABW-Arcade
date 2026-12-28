@@ -34,6 +34,8 @@ Datenbank und Verhalten der Seite bleiben unverändert.
 - **Windows:** `install.cmd` nennt keinen Platzhalter mehr, keine Netzadresse,
   wenn `HOST` in `arcade.conf` eine lokale Adresse ist, und ohne `-AllowPublic`
   keine Adresse aus einem Netzwerk, das als *Öffentlich* eingestuft ist.
+- **Windows:** `install.cmd` läuft auch, wenn es aus PowerShell 7 gestartet wird.
+  Bisher brach es dort ab, nachdem der Dienst schon angehalten war.
 - `run.py check` unterscheidet eine fehlende Datenbank von einem Datenordner, den
   das Konto nicht lesen darf, und nennt einen Port nicht mehr frei, wenn auf
   127.0.0.1 schon ein anderes Programm lauscht.
