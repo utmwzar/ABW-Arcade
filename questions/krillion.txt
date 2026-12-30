@@ -1921,11 +1921,11 @@ Klinke = Klinkenstecker = 3,5-mm-Klinke = AUX = Kopfhörerstecker | Schuko = Sch
 Too Clever: DisplayPort | VGA | Lightning = Lightning-Stecker | Micro-USB = USB Micro-B | DVI = Digital Visual Interface | SCART
 Schooler: Mini-USB = USB Mini-B | USB-B = USB Typ B | Thunderbolt | SATA | Cinch = RCA = Chinch | XLR
 Koaxialstecker = Antennenstecker = Koax = Belling-Lee-Stecker = IEC-Stecker | Eurostecker = Euroflachstecker | PS/2 | TOSLINK = Optischer Stecker | Bananenstecker | RJ11
-BNC | TAE | FireWire = IEEE 1394 | PCIe = PCI Express | MagSafe | CEE-Stecker = Starkstromstecker = Drehstromstecker = IEC 60309 | Kaltgerätestecker = C13 = C14
+BNC | TAE | FireWire = IEEE 1394 | PCIe = PCI Express | MagSafe | CEE-Stecker = Starkstromstecker = Drehstromstecker = IEC 60309 = CEE 16 = CEE 32 | Kaltgerätestecker = C13 = C14
 Hohlstecker = DC-Stecker | M.2 | F-Stecker
 Rare: SFP = Small Form-factor Pluggable = SFP-Modul | LC = LC-Stecker | SC = SC-Stecker | ST = ST-Stecker | D-Sub | RS-232 = Serielle Schnittstelle = COM-Port
 Parallelport = LPT = Centronics = Parallele Schnittstelle | IDE = PATA = ATA | SCSI | SAS | Molex = Molex-Stecker | S-Video = Hosiden | DIN-Stecker = Diodenstecker
-Mini-DIN | Speakon | Kleingerätestecker = C7 = Eurobuchse = Doppelnutstecker | Kleeblattstecker = C5 = Mickey-Mouse-Stecker = Micky-Maus-Stecker | Mini-DisplayPort
+Mini-DIN | Speakon | Kleingerätestecker = C7 = C8 = Eurobuchse = Doppelnutstecker | Kleeblattstecker = C5 = C6 = Mickey-Mouse-Stecker = Micky-Maus-Stecker | Mini-DisplayPort
 Mini-HDMI = HDMI Typ C | Micro-HDMI = HDMI Typ D | QSFP | GG45 | TERA | Keystone = Keystone-Modul | RJ12 | RJ10 = RJ9 | MIDI | CCS = Combined Charging System = Combo-2
 Typ 2 = Typ-2-Stecker = Mennekes = Mennekes-Stecker | CHAdeMO | eSATA | 12VHPWR = 12V-2x6 | ATX-Stecker = 24-Pin-Stecker | EPS12V = EPS-Stecker | AGP | PCI | ISA | mSATA
 U.2 | SMA = SMA-Stecker | N-Stecker | PowerCon | Zigarettenanzünder = Bordspannungssteckdose | GPIO | Konturenstecker = CEE 7/17 | Dock Connector = 30-Pin-Stecker
@@ -1933,10 +1933,10 @@ OBD-2 = OBD-II = OBD | Britischer Stecker = Typ G = BS 1363 | M12 = M12-Stecker
 Deep Cut: FC = FC-Stecker | MPO = MTP = MPO-Stecker | E-2000 | MT-RJ | ESCON | AUI | GBIC | XFP | OSFP | TNC | RP-SMA | SMB | SMC | MCX | MMCX | U.FL
 UHF-Stecker = PL-259 | 7/16-DIN = DIN 7/16 | Perilex | MC4 | Anderson Powerpole = Powerpole | JST | JTAG | DMS-59 | ADC = Apple Display Connector | Mini-VGA
 UDI = Unified Display Interface | D-Terminal | SDI = Serial Digital Interface | AES/EBU | S/PDIF | DMX = DMX512 | Harting = Harting-Stecker | Tuchelstecker
-Heißgerätestecker = C15 | C19 = C20 | Amerikanischer Stecker = NEMA 5-15 = Typ B | Schweizer Stecker = Typ J | Italienischer Stecker = Typ L | Dänischer Stecker = Typ K
+Heißgerätestecker = C15 = C16 = C15A = C16A | C19 = C20 | C17 = C18 | Amerikanischer Stecker = NEMA 5-15 = Typ B | Schweizer Stecker = Typ J | Italienischer Stecker = Typ L | Dänischer Stecker = Typ K
 Französischer Stecker = Typ E | NACS = Tesla-Stecker | Typ 1 = SAE J1772 | IEC-Bus = GPIB = IEEE-488 | DE-9 = DB-9 | DB-25 | Walzenstecker
 Pfostenstecker = Wannenstecker | OCuLink | DIN 41612 | LSA = LSA-Plus = LSA-Leiste | ARJ45 | IAE = ISDN-Stecker = UAE
-One in a Krillion: VHDCI | 13W3 | EVC = Enhanced Video Connector | Plug and Display = P&D | HDI-45 | AAUI | GeoPort | ADAT | LEMO | DIN 56905 | SMP | F-SMA = SMA 905
+One in a Krillion: C1 = C2 | C9 = C10 | C21 = C22 | C23 = C24 | VHDCI | 13W3 | EVC = Enhanced Video Connector | Plug and Display = P&D | HDI-45 | AAUI | GeoPort | ADAT | LEMO | DIN 56905 | SMP | F-SMA = SMA 905
 LX.5 | VF-45 = Volition | MU-Stecker | ExpressCard | PC Card = PCMCIA | VESA Local Bus = VLB | Micro Channel = MCA | NuBus
 
 ## Nenne eine Hauptstadt außerhalb Europas
