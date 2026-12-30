@@ -4,6 +4,27 @@ Was sich zwischen den Versionen von ABW Arcade geändert hat, die neueste oben.
 Installation und Update stehen in der
 [README](README.md).
 
+## [1.2.2] – 30.12.2026
+
+Krillion fragt häufiger Allgemeinwissen ab. Die übrigen Spiele, die Datenbank
+und die Installer bleiben unverändert.
+
+### Geändert
+
+- **Krillion:** Ein Teil der Fragen zu Fan- und Fachthemen ist durch Fragen zum
+  Allgemeinwissen ersetzt, in jedem Fragensatz mindestens eine.
+
+### Behoben
+
+- **Krillion:** Bei einer Frage fehlten richtige Antworten in der Liste.
+
+### Betrieb und Umstieg
+
+- Das Update geht wie bisher: neues Paket entpacken und `sudo ./install.sh`
+  oder `install.cmd` starten.
+- Die Fragensätze behalten ihre Namen. Wer einen Satz schon gespielt hat, bekommt
+  für die neuen Fragen darin keine Wertung im Leaderboard.
+
 ## [1.2.1] – 28.12.2026
 
 Die Installer nennen nur noch Adressen und Freigaben, die stimmen. Spiele,
