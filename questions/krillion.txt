@@ -92,44 +92,16 @@ Andenkatze = Bergkatze | Kleinfleckkatze = Geoffroy-Katze = Salzkatze | Pampaska
 Sunda-Nebelparder = Borneo-Nebelparder
 One in a Krillion: Borneo-Goldkatze = Borneokatze | Nördliche Tigerkatze = Oncilla = Tigerkatze = Ozelotkatze | Südliche Tigerkatze | Sundakatze
 
-## Nenne eine Schacheröffnung
-Hinweis: Auch Gambits und Verteidigungen
-Plankton: Sizilianische Verteidigung = Sizilianisch = Sizilianer = Sicilian Defense | Spanische Partie = Spanisch = Ruy Lopez
-Italienische Partie = Italienisch = Italian Game | Damengambit = Queen's Gambit
-Too Clever: Französische Verteidigung = Französisch = French Defense | Königsindische Verteidigung = Königsindisch = King's Indian | Caro-Kann = Caro-Kann-Verteidigung
-Londoner System = London System
-Schooler: Königsgambit = King's Gambit | Englische Eröffnung = Englisch = English Opening | Skandinavische Verteidigung = Skandinavisch = Scandinavian Defense
-Wiener Partie = Wiener = Vienna Game = Vienna | Schottische Partie = Schottisch = Scotch Game = Scotch | Pirc-Verteidigung = Pirc = Pirc-Ufimzew-Verteidigung
-Nimzowitsch-Indische Verteidigung = Nimzoindisch = Nimzo-Indian | Holländische Verteidigung = Holländisch = Dutch Defense
-Slawische Verteidigung = Slawisch = Slav Defense | Russische Verteidigung = Russisch = Petrow = Petroff | Angenommenes Damengambit
-Grünfeld-Indische Verteidigung = Grünfeld = Grünfeldindisch = Grünfeld-Verteidigung | Katalanische Eröffnung = Katalanisch = Catalan | Réti-Eröffnung = Réti = Reti-System
-Vierspringerspiel = Four Knights Game
-Rare: Budapester Gambit = Budapest Gambit | Evans-Gambit | Benkö-Gambit = Wolga-Gambit | Moderne Verteidigung = Modern Defense = Robatsch-Verteidigung
-Damenindische Verteidigung = Damenindisch = Queen's Indian | Bird-Eröffnung = Bird | Philidor-Verteidigung = Philidor = Philidor Defense
-Aljechin-Verteidigung = Aljechin = Alekhine Defense | Trompowsky-Angriff = Trompowsky | Benoni-Verteidigung = Benoni = Moderne Benoni | Königsindischer Angriff
-Läuferspiel = Bishop's Opening | Zweispringerspiel im Nachzuge = Zweispringerspiel = Preußische Partie | Giuoco Piano | Englund-Gambit | Blackmar-Diemer-Gambit
-Orang-Utan-Eröffnung = Orang-Utan = Sokolski-Eröffnung = Polnische Eröffnung | Colle-System = Colle | Semi-Slawisch = Halbslawisch = Semi-Slawische Verteidigung
-Tarrasch-Verteidigung | Albins Gegengambit = Albin-Gegengambit | Drachenvariante = Sizilianischer Drache = Dragon | Najdorf-Variante = Najdorf
-Marshall-Angriff = Marshall-Gambit | Schottisches Gambit | Damenbauernspiel | Stonewall = Stonewall-Angriff | Lettisches Gambit | Morra-Gambit = Smith-Morra-Gambit
-Fried-Liver-Angriff = Fegatello-Angriff = Fried Liver Attack = Fried Liver | Bongcloud = Bongcloud Attack | Berliner Verteidigung = Berliner Mauer = Berlin Defense
-Scheveninger Variante = Scheveningen | Sweschnikow-Variante = Sweschnikow = Sveshnikov | Alapin-Variante = Alapin | Winawer-Variante = Winawer | Stafford-Gambit
-Wiener Gambit = Vienna Gambit | Beschleunigter Drache = Accelerated Dragon | Ponziani-Gambit | Damengambit abgelehnt = Abgelehntes Damengambit
-Grand-Prix-Angriff = Grand Prix Attack | Englischer Angriff = English Attack | Tschechische Verteidigung | Alt-Indische Verteidigung = Altindisch
-Deep Cut: Larsen-Eröffnung = Nimzowitsch-Larsen-Angriff | Grob-Angriff = Grob = Grobs Angriff | Nimzowitsch-Verteidigung | Owen-Verteidigung
-Bogoljubow-Indische Verteidigung = Bogoindisch = Bogo-Indian | Ponziani-Eröffnung = Ponziani | Elefantengambit = Mittelgambit im Nachzuge | Staunton-Gambit
-Cambridge-Springs-Variante | Torre-Angriff | Mittelgambit | Nordisches Gambit = Dänisches Gambit = Danish Gambit | Saragossa-Eröffnung
-Van-Geet-Eröffnung = Dunst-Eröffnung | Ungarische Verteidigung | Jänisch-Gambit = Schliemann-Verteidigung | Fajarowicz-Gambit | Blumenfeld-Gambit
-St.-Georgs-Verteidigung = Baker-Verteidigung | Cochrane-Gambit | Halloween-Gambit = Müller-Schulze-Gambit
-Traxler-Gegenangriff = Traxler-Variante = Wilkes-Barre-Variante | Tschigorin-Verteidigung = Tschigorin = Chigorin | Taimanow-Variante = Taimanow = Taimanov
-Paulsen-Variante = Paulsen | Rossolimo-Variante = Rossolimo | Meraner Variante = Meran | Lasker-Verteidigung | Baltische Verteidigung | Froms Gambit = From-Gambit
-Ware-Eröffnung | Mieses-Eröffnung | Ragosin-Verteidigung = Ragosin | Barry-Angriff | Richter-Weressow-Angriff = Weressow | Damiano-Verteidigung = Damiano
-Tennison-Gambit | Max-Lange-Angriff | Königsfianchetto = Benkö-Eröffnung | Archangelsk-Variante | Dreispringerspiel = Three Knights
-Leningrader Variante = Leningrad-System | Black Knights’ Tango = Mexikanische Verteidigung | Keres-Verteidigung | Alapin-Eröffnung | Maróczy-Aufbau = Maróczy-Bind
-Cordel-Gambit | Göring-Gambit
-One in a Krillion: Frankenstein-Dracula-Variante | Barnes-Eröffnung | Amar-Eröffnung = Pariser Eröffnung | Anderssen-Eröffnung | Clemenz-Eröffnung
-Desprez-Eröffnung = Kádas-Eröffnung | Durkin-Eröffnung = Sodium Attack | Jerome-Gambit | Rousseau-Gambit | Borg-Verteidigung = Borg | Boden-Kieseritzky-Gambit
-Kieseritzky-Gambit | Muzio-Gambit | Allgaier-Gambit | Salvio-Gambit | Falkbeer-Gegengambit = Falkbeer | Lisitsyn-Gambit | Diemer-Duhm-Gambit | Omega-Gambit | Monkey’s Bum
-Creepy-Crawly-Eröffnung = Creepy Crawly | Parham-Angriff = Danvers-Eröffnung = Wayward Queen Attack
+## Nenne ein Land in Asien
+Hinweis: Auch Länder, die nur zum Teil in Asien liegen
+Plankton: China | Japan | Indien = India | Thailand | Vietnam | Südkorea = South Korea = Korea
+Too Clever: Russland = Russia | Türkei = Turkey = Türkiye | Indonesien = Indonesia | Nordkorea = North Korea | Philippinen = Philippines
+Schooler: Iran | Irak = Iraq | Israel | Saudi-Arabien = Saudi Arabia | Pakistan | Afghanistan | Malaysia | Singapur = Singapore | Mongolei = Mongolia | Nepal | Syrien = Syria
+Taiwan | Vereinigte Arabische Emirate = VAE = Emirate = UAE = United Arab Emirates | Katar = Qatar | Sri Lanka | Kasachstan = Kazakhstan | Malediven = Maldives
+Rare: Bangladesch = Bangladesh | Kambodscha = Cambodia | Laos | Myanmar = Birma = Burma | Libanon = Lebanon | Jordanien = Jordan | Kuwait | Jemen = Yemen | Oman | Bahrain
+Zypern = Cyprus | Usbekistan = Uzbekistan | Georgien = Georgia | Armenien = Armenia | Aserbaidschan = Azerbaijan
+Deep Cut: Bhutan | Brunei = Brunei Darussalam | Turkmenistan | Tadschikistan = Tajikistan | Kirgisistan = Kirgistan = Kyrgyzstan = Kirgisien | Palästina = Palestine
+One in a Krillion: Osttimor = Timor-Leste = East Timor | Ägypten = Egypt
 
 ## Nenne eine Käsesorte
 Plankton: Gouda | Emmentaler = Emmental | Mozzarella | Camembert | Parmesan = Parmigiano Reggiano = Parmigiano | Feta | Cheddar
@@ -310,59 +282,33 @@ Mikroskop = Microscopium | Sextant = Sextans | Zirkel = Circinus | Bildhauer = S
 One in a Krillion: Luftpumpe = Antlia | Tafelberg = Mensa | Pendeluhr = Horologium | Chemischer Ofen = Fornax = Ofen | Grabstichel = Caelum | Netz = Reticulum
 Oktant = Octans | Winkelmaß = Norma = Lineal | Schiffskompass = Pyxis = Kompass
 
-## Nenne eine Anime-Serie
-Hinweis: Deutscher, englischer oder japanischer Titel
-Plankton: Naruto | One Piece | Dragon Ball | Dragon Ball Z | Pokémon = Pocket Monsters | Attack on Titan = Shingeki no Kyojin = AoT = SnK | Death Note
-Too Clever: Detektiv Conan = Case Closed = Detective Conan = Meitantei Conan | Sailor Moon | Demon Slayer = Kimetsu no Yaiba = KnY | Jujutsu Kaisen = JJK
-My Hero Academia = Boku no Hero Academia = MHA | Heidi
-Schooler: Bleach = Bleach: Thousand-Year Blood War | Hunter × Hunter = HxH = Hunter x Hunter | One Punch Man = OPM | Naruto Shippuden | Dragon Ball Super | Dragon Ball GT
-Yu-Gi-Oh! | Digimon = Digimon Adventure | Sword Art Online = SAO | Tokyo Ghoul | Fullmetal Alchemist | Fullmetal Alchemist: Brotherhood = FMAB | Chainsaw Man
-Spy × Family = Spy x Family | Haikyu!! = Haikyuu | Fairy Tail | Black Clover | Boruto = Boruto: Naruto Next Generations
-Frieren = Frieren – Nach dem Ende der Reise = Sousou no Frieren | Solo Leveling = Ore dake Level Up na Ken | Blue Lock | Biene Maja = Die Biene Maja
-Wickie = Wickie und die starken Männer | Cowboy Bebop | Neon Genesis Evangelion = Evangelion = NGE | JoJo’s Bizarre Adventure = JoJo = JoJo no Kimyou na Bouken
-Dragon Ball Daima | Dragon Ball Z Kai = Dragon Ball Kai | Doraemon | Yu-Gi-Oh! GX | Beyblade Burst | Nils Holgersson
-Rare: Code Geass | Steins;Gate | Inuyasha | Ranma ½ = Ranma | Captain Tsubasa = Die tollen Fußballstars | Beyblade | Mila Superstar
-Lady Oscar = Die Rosen von Versailles | Kickers | Soul Eater | Black Butler = Kuroshitsuji | Vampire Knight | No Game No Life
-Re:Zero = Re:Zero kara Hajimeru Isekai Seikatsu | KonoSuba | Overlord
-That Time I Got Reincarnated as a Slime = Tensei Shitara Slime Datta Ken = Meine Wiedergeburt als Schleim in einer anderen Welt | Mob Psycho 100 | Assassination Classroom
-Food Wars! = Shokugeki no Soma | Toradora! | Your Lie in April = Shigatsu wa Kimi no Uso | Kaguya-sama: Love Is War = Kaguya-sama | Gintama | Vinland Saga | Dr. Stone
-The Promised Neverland = Yakusoku no Neverland | Fire Force = Enen no Shouboutai | Oshi no Ko = Mein*Star | Dandadan | Tokyo Revengers
-The Seven Deadly Sins = Nanatsu no Taizai | Fate/Zero | Fate/stay night | Blue Exorcist = Ao no Exorcist | Akame ga Kill! | Noragami | Parasyte = Kiseijuu | Psycho-Pass
-Elfen Lied | Hellsing | Trigun | Samurai Champloo | Great Teacher Onizuka = GTO = Onizuka | Slam Dunk | Nana | Berserk | Monster | Violet Evergarden | Clannad
-Angel Beats! | Lupin III | City Hunter | Saint Seiya = Die Ritter des Zodiac | Astro Boy = Tetsuwan Atom | Captain Future | Card Captor Sakura | Wedding Peach
-Shaman King | Yu Yu Hakusho | Rurouni Kenshin = Kenshin | Magi | D.Gray-man | Fruits Basket | Horimiya | Bocchi the Rock! | K-On! | Made in Abyss
-Hell’s Paradise = Jigokuraku | Kaiju No. 8 | Mushoku Tensei = Mushoku Tensei: Jobless Reincarnation | The Rising of the Shield Hero = Tate no Yuusha no Nariagari
-Goblin Slayer | Dororo | Beastars | Devilman Crybaby | Cyberpunk: Edgerunners | Megalo Box | Wolf’s Rain | Aggretsuko | Bakuman | Banana Fish | Bungo Stray Dogs
-Classroom of the Elite | Danganronpa | Darling in the Franxx | Date A Live | Death Parade | Deadman Wonderland | Digimon Tamers | Erased = Boku dake ga Inai Machi | Free!
-Future Diary = Mirai Nikki | Guilty Crown | High School DxD | Highschool of the Dead | Inazuma Eleven | Kakegurui | Komi Can’t Communicate = Komi-san
-Kuroko’s Basketball = Kuroko no Basket | Lycoris Recoil | Mashle | Medabots | My Dress-Up Darling | Ouran High School Host Club | Plastic Memories
-Pokémon Horizonte = Pokémon Horizons | Rent-a-Girlfriend | Sakamoto Days | Sgt. Frog = Keroro | Shin Chan = Crayon Shin-chan | Teasing Master Takagi-san
-The Quintessential Quintuplets | Tokyo Ghoul:re | Wind Breaker | World Trigger | Zatch Bell! | Zombie Land Saga | Black Lagoon | Black Rock Shooter | Ajin
-Call of the Night | Summer Time Rendering | Heavenly Delusion | Undead Unluck | Zom 100 | Gachiakuta | The Summer Hikaru Died | Ao Haru Ride = Blue Spring Ride
-Kamisama Kiss | Maid Sama! | Skip Beat! | Lovely Complex | School Rumble | Bobobo-bo Bo-bobo | Bakugan | Duel Masters | Die Kinder vom Berghof
-Marco | Tom Sawyers Abenteuer | DoReMi = Ojamajo Doremi = Magical Doremi | Pretty Cure | Hamtaro | Dr. Slump | Captain Harlock
-Deep Cut: Mushishi | Serial Experiments Lain | Ergo Proxy | Texhnolyze | FLCL = Fooly Cooly | Gurren Lagann = Tengen Toppa Gurren Lagann | Kill la Kill | Paranoia Agent
-Haibane Renmei | Revolutionary Girl Utena = Utena | Mobile Suit Gundam = Gundam | Ghost in the Shell: Stand Alone Complex = Ghost in the Shell
-Puella Magi Madoka Magica = Madoka Magica | Barakamon | Nichijou | Lucky Star | Azumanga Daioh | Excel Saga | Baccano! | Durarara!! | Golden Kamui | Kingdom | Initial D
-Hajime no Ippo | Ashita no Joe | Chihayafuru | March Comes in Like a Lion = Sangatsu no Lion | Ping Pong the Animation = Ping Pong | Space Dandy
-Space Brothers = Uchuu Kyoudai | Planetes | Outlaw Star | The Vision of Escaflowne = Escaflowne | Magic Knight Rayearth | Slayers | Love Hina | Chobits | xxxHolic
-Tsubasa Chronicle = Tsubasa: Reservoir Chronicle | Kimba, der weiße Löwe = Kimba | Speed Racer | Saber Rider und die Starsheriffs = Saber Rider
-Niklaas, ein Junge aus Flandern = Niklaas | Perrine | Nadia: The Secret of Blue Water = Die Macht des Zaubersteins | Alfred J. Kwak
-Mermaid Melody Pichi Pichi Pitch = Mermaid Melody | Tokyo Mew Mew | Jeanne, die Kamikaze-Diebin = Kamikaze Kaito Jeanne
-The Apothecary Diaries = Die Tagebücher der Apothekerin = Kusuriya no Hitorigoto | Delicious in Dungeon = Dungeon Meshi | Odd Taxi | Ranking of Kings = Ousama Ranking
-To Your Eternity = Fumetsu no Anata e | 86 = Eighty-Six | .hack//SIGN | A Place Further Than the Universe | Aria the Animation = Aria | Bartender | Bubblegum Crisis
-Cat’s Eye = Ein Supertrio | Cromartie High School | Den-noh Coil | Kaiba | Dirty Pair | Eureka Seven | Full Metal Panic! | Galaxy Express 999 | Ghost Stories
-Hidamari Sketch | Higurashi = Higurashi no Naku Koro ni = When They Cry | Hikaru no Go | Jormungand | Katanagatari | Keep Your Hands Off Eizouken! | Kids on the Slope
-Land of the Lustrous = Houseki no Kuni | Last Exile | Maison Ikkoku | Mazinger Z | Michiko & Hatchin | Mobile Suit Gundam Wing = Gundam Wing
-Mobile Suit Gundam: The Witch from Mercury | Monogatari = Bakemonogatari | Moribito | Natsume Yuujinchou = Natsume’s Book of Friends | Non Non Biyori
-Now and Then, Here and There | Princess Tutu | Record of Lodoss War | Rideback | Scrapped Princess | Shiki | Shirobako | Silver Spoon | Space Battleship Yamato
-Spice and Wolf | Digimon Adventure 02 | Terror in Resonance | The Big O | The Eminence in Shadow | The Melancholy of Haruhi Suzumiya = Haruhi Suzumiya | Urusei Yatsura
-Usagi Drop | Trinity Blood | Witch Hunter Robin | Yurikuma Arashi | Yuru Camp = Laid-Back Camp | Zetman | Akagi | Kaiji | Aoashi | Nodame Cantabile | Honey and Clover
-Aoi Hana | Bloom Into You | Hibike! Euphonium = Sound! Euphonium | Tamako Market | Pluto | Shoukoku no Altair | Arslan Senki = The Heroic Legend of Arslan
-One in a Krillion: Legend of the Galactic Heroes = Ginga Eiyuu Densetsu | The Tatami Galaxy = Yojouhan Shinwa Taikei | Kino’s Journey = Kino no Tabi | Mononoke | Hyouka
-Shouwa Genroku Rakugo Shinjuu | Polar Bear Café = Shirokuma Cafe | Orb: On the Movements of the Earth = Chi: Chikyuu no Undou ni Tsuite | Sazae-san | Gankutsuou
-Ginga Nagareboshi Gin | Bosco Adventure | Kemonozume | House of Five Leaves | Sarazanmai | Mawaru Penguindrum = Penguindrum
-Kyousougiga | Aoi Bungaku | Boogiepop Phantom | The Gokusen | Tsuritama | Aim for the Ace! | Dear Brother = Oniisama e
+## Nenne einen Baum
+Hinweis: Gattungen und Arten aus aller Welt, auch Obstbäume
+Plankton: Eiche | Buche | Birke | Tanne = Tannenbaum = Weihnachtsbaum | Kastanie = Rosskastanie | Ahorn | Apfelbaum = Apfel | Fichte
+Too Clever: Kiefer = Föhre | Linde | Weide | Kirschbaum = Kirsche | Palme
+Schooler: Esche | Ulme = Rüster | Pappel | Erle | Lärche | Walnussbaum = Walnuss = Nussbaum | Birnbaum = Birne | Pflaumenbaum = Pflaume | Trauerweide
+Mammutbaum = Riesenmammutbaum = Sequoia | Rotbuche | Eibe | Olivenbaum = Ölbaum = Olive | Zitronenbaum = Zitrone | Orangenbaum = Orange | Kokospalme | Zeder | Zypresse
+Rare: Hasel = Haselnuss = Haselnussbaum | Platane | Hainbuche = Weißbuche | Eberesche = Vogelbeere = Vogelbeerbaum | Stieleiche = Deutsche Eiche | Traubeneiche | Roteiche | Bergahorn | Spitzahorn | Feldahorn
+Fächerahorn = Japanischer Ahorn | Hängebirke = Sandbirke = Weißbirke | Silberweide | Zitterpappel = Espe = Aspe | Schwarzerle | Waldkiefer | Weißtanne | Nordmanntanne
+Douglasie | Blaufichte = Stechfichte = Blautanne | Robinie = Scheinakazie | Akazie | Ginkgo = Ginko | Magnolie | Edelkastanie = Esskastanie = Marone = Maronenbaum
+Sommerlinde | Winterlinde | Wacholder | Stechpalme = Ilex | Holunder | Eukalyptus = Eukalyptusbaum | Affenbrotbaum = Baobab | Mangobaum = Mango | Avocadobaum = Avocado
+Feigenbaum = Feige | Pfirsichbaum = Pfirsich | Aprikosenbaum = Marillenbaum = Aprikose | Quittenbaum = Quitte | Mandelbaum = Mandel | Kakaobaum = Kakao
+Kautschukbaum = Gummibaum | Dattelpalme | Mahagoni = Mahagonibaum | Teak = Teakbaum | Ebenholz = Ebenholzbaum = Ebenbaum | Lorbeer = Lorbeerbaum
+Zwetschgenbaum = Zwetschge | Mirabellenbaum = Mirabelle | Thuja = Lebensbaum | Mangrove = Mangrovenbaum | Buchsbaum | Blutbuche
+Deep Cut: Moorbirke | Korkeiche | Steineiche | Zerreiche | Flaumeiche | Sumpfeiche | Bergulme | Feldulme | Flatterulme | Schwarzpappel | Silberpappel
+Pyramidenpappel = Säulenpappel | Grauerle | Grünerle | Salweide | Bruchweide | Korbweide | Elsbeere | Speierling | Mehlbeere | Vogelkirsche | Traubenkirsche | Kornelkirsche
+Schwarzkiefer | Bergkiefer = Latsche = Latschenkiefer | Zirbelkiefer = Zirbe = Arve | Pinie | Weymouth-Kiefer = Strobe | Japanische Lärche | Libanonzeder | Atlaszeder
+Himalayazeder | Küstenmammutbaum | Urweltmammutbaum = Metasequoia | Küstentanne | Koloradotanne = Colorado-Tanne | Koreatanne | Serbische Fichte = Omorika-Fichte = Omorika
+Sitkafichte | Hemlocktanne = Tsuga | Scheinzypresse | Sumpfzypresse | Tulpenbaum | Amberbaum | Götterbaum | Trompetenbaum = Catalpa
+Blauglockenbaum = Paulownie = Kiribaum | Judasbaum | Gleditschie = Lederhülsenbaum | Schnurbaum | Zürgelbaum | Blasenesche | Eschenahorn | Silberahorn | Zuckerahorn
+Goldregen | Weißdorn | Maulbeerbaum | Taschentuchbaum | Araukarie = Andentanne = Affenschwanzbaum | Hickory | Pekannussbaum = Pekannuss | Schwarznuss
+Baumhasel | Kampferbaum | Zimtbaum | Johannisbrotbaum | Granatapfelbaum | Jacaranda = Palisanderbaum | Flammenbaum = Flamboyant | Niembaum = Neem = Neembaum
+Kapokbaum = Kapok | Drachenbaum | Banyan = Banyanbaum | Birkenfeige = Ficus | Brotfruchtbaum | Teebaum | Balsa = Balsabaum | Gewöhnliche Esche = Hohe Esche
+One in a Krillion: Grannenkiefer = Langlebige Kiefer | Wollemie = Wollemi-Kiefer | Kauri = Kauribaum | Parrotie = Eisenholzbaum | Katsurabaum = Kuchenbaum = Lebkuchenbaum
+Zelkove | Flügelnuss = Kaukasische Flügelnuss | Hopfenbuche | Südbuche = Scheinbuche | Schirmtanne | Sicheltanne | Spießtanne | Nusseibe | Geweihbaum | Gelbholz
+Amur-Korkbaum = Korkbaum | Schneeglöckchenbaum | Tupelobaum | Sassafras | Manna-Esche = Blumenesche | Tamariske | Regenbogeneukalyptus | Riesen-Eukalyptus = Königseukalyptus
+Mopane | Marulabaum = Marula | Meerrettichbaum = Moringa | Leberwurstbaum | Kanonenkugelbaum | Paranussbaum | Weihrauchbaum | Arganbaum | Sandelholzbaum = Sandelholz
+Pockholz = Guajak | Quebracho
 
 ## Nenne eine Nudelsorte
 Hinweis: Pastaformen und Nudeln aus aller Welt
@@ -412,31 +358,32 @@ One in a Krillion: Teumessischer Fuchs | Hippalektryon | Ichthyokentaur = Ichthy
 Eurynomos | Kaukasischer Adler = Ethon = Aithon | Ketos Aithiopias = Ketos = Cetus | Catoblepas = Katoblepas | Myrmekes = Goldgrabende Ameisen | Arimaspen = Arimaspi | Karkinos
 Taraxippos = Taraxippoi | Kobaloi = Kobalos | Skolopendra
 
-## Nenne ein Mitglied der X-Men
-Hinweis: Comics, Filme oder Serien, Codename oder richtiger Name
-Plankton: Wolverine = Logan = James Howlett | Professor X = Charles Xavier = Professor Xavier | Storm = Ororo Munroe | Cyclops = Scott Summers
-Jean Grey = Phoenix = Marvel Girl
-Too Clever: Rogue = Anna Marie | Nightcrawler = Kurt Wagner | Beast = Hank McCoy = Henry McCoy | Magneto = Erik Lehnsherr = Max Eisenhardt
-Schooler: Iceman = Bobby Drake | Gambit = Remy LeBeau | Colossus = Piotr Rasputin = Peter Rasputin | Kitty Pryde = Shadowcat = Kate Pryde | Jubilee = Jubilation Lee
-Mystique = Raven Darkholme | Angel = Archangel = Warren Worthington = Warren Worthington III | Psylocke = Betsy Braddock | Emma Frost = White Queen | Havok = Alex Summers
-Bishop = Lucas Bishop | Cable = Nathan Summers | X-23 = Laura Kinney = Laura Howlett
-Rare: Banshee = Sean Cassidy | Polaris = Lorna Dane | Dazzler = Alison Blaire | Longshot | Forge | Sabretooth = Victor Creed | Namor = Sub-Mariner = Namor McKenzie
-Sunfire = Shiro Yoshida | Thunderbird = John Proudstar | Magik = Illyana Rasputina = Illyana Rasputin = Magick | Cannonball = Sam Guthrie | Sunspot = Roberto da Costa
-Wolfsbane = Rahne Sinclair | Mirage = Danielle Moonstar = Dani Moonstar | Warpath = James Proudstar | Domino = Neena Thurman | Northstar = Jean-Paul Beaubier
-Hope Summers = Hope | Juggernaut = Cain Marko | Rachel Summers = Rachel Grey = Prestige | Firestar = Angelica Jones | Husk = Paige Guthrie | Chamber = Jono Starsmore
-Multiple Man = Jamie Madrox = Madrox | Pyro = Simon Lasker | Blink = Clarice Ferguson
-Deep Cut: Mimic = Calvin Rankin | Karma = Xi’an Coy Manh | Sage = Tessa | M = Monet St. Croix = Monet = Penance | Pixie = Megan Gwynn | Armor = Hisako Ichiki = Hisako
-Rockslide = Santo Vaccarro | Anole = Victor Borkowski | Doctor Nemesis | Fantomex | Danger | Cecilia Reyes | Marrow | Vulcan = Gabriel Summers | Darwin = Armando Muñoz
-Quentin Quire = Kid Omega | Cypher = Doug Ramsey | Warlock | Magma = Amara Aquilla | Nate Grey = X-Man | Old Man Logan | Synch = Everett Thomas | Moira MacTaggert
-Hellion = Julian Keller | Dust = Sooraya Qadir | Mercury = Cessily Kincaid | Surge = Noriko Ashida | Elixir = Josh Foley | Lockheed | Aurora = Jeanne-Marie Beaubier
-Omega Sentinel = Karima Shapandar | Boom-Boom = Tabitha Smith | Prodigy = David Alleyne | Velocidad | Transonic | Oya = Idie Okonkwo = Temper | Primal | Zero
-Skin = Angelo Espinosa | Blindfold = Ruth Aldine | Match = Ben Hamill | Gentle = Nezhno Abidemi | Frenzy = Joanna Cargill | Lady Mastermind = Regan Wyngarde
-Genesis = Evan Sabahnur | Trance = Hope Abbott | Sprite = Jia Jing | Graymalkin = Jonas Graymalkin | Ink = Eric Gitter | Legion = David Haller
-Siryn = Theresa Cassidy | Stepford Cuckoos = Three-in-One | Talon | Wolf Cub = Nicholas Gleason | Rasputin IV | Ms. Marvel = Kamala Khan
-One in a Krillion: Maggott = Japheth | Joseph | Stacy X | Slipstream = Davis Cameron | Lifeguard = Heather Cameron | Changeling = Kevin Sydney | Petra = Petra Kristensen
-Sway = Suzanne Chan | Xorn | Revanche = Kwannon | Morph | Cloak = Tyrone Johnson | Dagger = Tandy Bowen | Thunderbird III = Neal Shaara | Omerta = Paulie Provenzano
-Wraith = Hector Rendoza | Cipher = Alisa Tager | Bei the Blood Moon = Bei | Loa = Alani Ryan | Martha Johansson = No-Girl | Beak = Barnell Bohusk
-Glob Herman = Robert Herman
+## Nenne ein Werkzeug
+Hinweis: Von Hand oder mit Motor, auch für den Garten
+Plankton: Hammer | Säge | Schraubendreher = Schraubenzieher | Zange | Bohrmaschine = Bohrer | Schraubenschlüssel = Maulschlüssel = Gabelschlüssel
+Too Clever: Akkuschrauber | Feile | Axt | Meißel | Wasserwaage | Zollstock = Meterstab = Gliedermaßstab
+Schooler: Kettensäge = Motorsäge | Kreissäge | Stichsäge | Schaufel = Schippe | Spaten | Beil | Hobel | Inbusschlüssel = Innensechskantschlüssel = Inbus | Rohrzange
+Kneifzange = Beißzange | Kombizange | Seitenschneider | Cuttermesser = Teppichmesser = Cutter | Schere | Schleifmaschine | Schraubstock | Schraubzwinge = Zwinge
+Maßband | Pinsel | Harke = Rechen | Lötkolben | Abisolierzange | Messschieber = Schieblehre | Ratsche = Knarre | Winkelschleifer = Flex = Trennschleifer
+Rare: Messer = Taschenmesser | Besen | Dremel = Multischleifer | Hochdruckreiniger | Crimpzange | Spitzzange | Wasserpumpenzange | Gripzange | Fuchsschwanz | Bügelsäge | Metallsäge = Eisensäge | Laubsäge | Handsäge | Bandsäge | Tischkreissäge
+Kappsäge | Drehmomentschlüssel | Ringschlüssel | Steckschlüssel | Torxschlüssel = Torx | Kreuzschlitzschraubendreher = Kreuzschlitz = Kreuzschlitzschraubenzieher
+Schlitzschraubendreher = Schlitz = Schlitzschraubenzieher | Spannungsprüfer = Phasenprüfer | Multimeter | Vorschlaghammer | Gummihammer | Presslufthammer
+Bohrhammer | Schlagbohrmaschine = Schlagbohrer | Schlagschrauber | Exzenterschleifer | Bandschleifer | Schwingschleifer | Oberfräse = Fräse
+Heißluftpistole = Heißluftföhn | Heißklebepistole | Tacker | Nietzange | Nagelpistole = Nagler | Spachtel | Kelle = Maurerkelle | Farbroller = Farbrolle
+Brecheisen = Brechstange = Kuhfuß = Nageleisen | Spitzhacke = Pickel | Hacke | Heckenschere | Gartenschere = Rosenschere | Astschere | Sense | Sichel
+Mistgabel = Heugabel = Forke | Stechbeitel = Stemmeisen = Beitel | Raspel | Körner | Schleifpapier = Schmirgelpapier | Drahtbürste | Zirkel | Winkel = Anschlagwinkel
+Lot = Senklot | Blechschere | Bolzenschneider | Pinzette | Lötstation | Kartuschenpistole = Silikonspritze | Ständerbohrmaschine = Standbohrmaschine
+Drehbank = Drehmaschine | Laubbläser | Rasenmäher | Rollgabelschlüssel = Engländer | Amboss | Schweißgerät
+Deep Cut: Auflegewerkzeug = LSA-Auflegewerkzeug = LSA-Werkzeug | Mikrometerschraube = Bügelmessschraube | Reibahle | Gewindebohrer | Gewindeschneider | Schneideisen
+Senker = Kegelsenker | Durchtreiber = Splinttreiber | Reißnadel = Anreißnadel | Ziehklinge | Simshobel | Raubank | Gehrungssäge | Feinsäge | Lochsäge
+Säbelsäge | Tauchsäge | Multitool = Multifunktionswerkzeug | Flachdübelfräse = Lamellendübelfräse | Sicherungsringzange = Seegeringzange | Telefonzange | Aderendhülsenzange
+Kabelmesser | Kabelschere | Entlötpumpe = Entlötsaugpumpe | Lochzange | Eckrohrzange | Rohrschneider | Rohrbieger = Rohrbiegezange | Abzieher | Fühlerlehre
+Schlosserhammer | Zimmermannshammer = Latthammer | Klauenhammer | Fäustel | Maurerhammer | Schonhammer | Lötlampe | Glasschneider | Fliesenschneider
+Glättkelle = Traufel | Reibebrett | Kreuzhacke | Wiedehopfhacke | Spalthammer | Spaltaxt | Unkrautstecher | Grubber | Vertikutierer | Motorsense = Freischneider
+Bohrkrone | Ahle | Locheisen | Handbohrer | Bit = Schrauberbit
+One in a Krillion: Klüpfel | Geißfuß | Dechsel | Zugmesser | Schabhobel = Schweifhobel | Schropphobel | Grundhobel | Nuthobel | Japansäge = Zugsäge = Ryoba | Schrotsäge
+Gestellsäge | Drillbohrer | Bohrwinde = Brustleier | Nagelbohrer | Schweifsäge | Schränkeisen = Schränkzange | Feilkloben | Streichmaß | Stechzirkel | Schmiege = Stellschmiege
+Sappie = Sapie = Sapin | Schäleisen | Punze | Drillschraubendreher | Falzbein | Pfriem | Dengelhammer | Wendehaken | Breitbeil
 
 ## Nenne eine Hunderasse
 Plankton: Deutscher Schäferhund = Schäferhund = German Shepherd | Labrador = Labrador Retriever | Golden Retriever = Goldie | Pudel = Poodle | Dackel = Dachshund = Teckel
@@ -686,51 +633,41 @@ Athena = IM-2
 One in a Krillion: Sakigake | Suisei | ICE = ISEE-3 = International Cometary Explorer | CONTOUR | Nozomi | CAPSTONE | LICIACube | IKAROS | Phobos 2 | LCROSS | Hiten
 Zond 5 | Pioneer Venus = Pioneer Venus Orbiter | Mars 3
 
-## Nenne einen Schurken oder eine Schurkin aus dem Marvel-Universum
-Hinweis: Comics, Filme und Serien
-Plankton: Thanos | Loki | Green Goblin = Grüner Kobold = Norman Osborn = Harry Osborn | Venom = Eddie Brock | Doctor Octopus = Doc Ock = Otto Octavius
-Magneto = Erik Lehnsherr = Max Eisenhardt
-Too Clever: Ultron | Red Skull = Johann Schmidt | Kingpin = Wilson Fisk | Doctor Doom = Victor von Doom = Dr. Doom
-Schooler: Galactus = Galan | Sandman = Flint Marko | Electro = Max Dillon | Lizard = Echse = The Lizard = Curt Connors = Curtis Connors | Mysterio = Quentin Beck
-Vulture = Geier = Adrian Toomes | Rhino = Aleksei Sytsevich | Carnage = Cletus Kasady | Hela | Mystique = Raven Darkholme | Sabretooth = Victor Creed
-Apocalypse = En Sabah Nur | Juggernaut = Cain Marko | Bullseye = Benjamin Poindexter | Kang the Conqueror = Kang = Kang der Eroberer = Nathaniel Richards
-Abomination = Emil Blonsky | Dormammu | Hobgoblin | Scorpion = Skorpion = Mac Gargan | Shocker = Herman Schultz
-Kraven the Hunter = Kraven = Kraven der Jäger = Sergei Kravinoff | Killmonger = Erik Killmonger | Crossbones = Brock Rumlow | Ronan the Accuser = Ronan
-Winter Soldier = Bucky Barnes | Whiplash = Ivan Vanko = Blacklash
-Rare: M.O.D.O.K. | Baron Zemo = Zemo = Helmut Zemo | Taskmaster = Tony Masters | Mandarin | Klaw = Ulysses Klaue | Leader = The Leader = Samuel Sterns | Mephisto
-Ego = Ego the Living Planet | Grandmaster | Collector | High Evolutionary = Herbert Wyndham | Viper = Madame Hydra | Arnim Zola | Absorbing Man = Carl Creel
-Titania = Mary MacPherran | Enchantress = Amora | Executioner = Skurge | Surtur | Malekith | Annihilus | Super-Skrull = Kl’rt | Mole Man = Maulwurfmann | Puppet Master
-Mister Sinister = Mr. Sinister = Nathaniel Essex | Lady Deathstrike | Omega Red | Toad | Pyro | Blob | Onslaught | Justin Hammer | Iron Monger = Obadiah Stane
-Crimson Dynamo | Ghost = Ava Starr | Yellowjacket = Darren Cross | Chameleon = Dmitri Smerdyakov | Morbius = Michael Morbius | Jackal = Miles Warren | Tombstone
-Hammerhead | Purple Man = Kilgrave = Killgrave | Typhoid Mary | Nightmare | Baron Mordo = Mordo | Knull | Sebastian Shaw | William Stryker | Agatha Harkness = Agatha
-Gorr = Gorr the God Butcher | Red Hulk = Thunderbolt Ross | Mister Negative = Mr. Negative = Martin Li | Hydro-Man | Molten Man | Black Cat = Felicia Hardy | Taserface
-Proxima Midnight | Corvus Glaive | Ebony Maw | Cull Obsidian | Dreykov | Xu Wenwu = Wenwu | Dar-Benn | He Who Remains = Der, der bleibt | Alexander Pierce
-Aldrich Killian = Killian | Kaecilius | Gorgon | Silver Samurai | Riot | Dark Phoenix | Barracuda | Jigsaw = Billy Russo = Beaut | Cottonmouth = Cornell Stokes
-Diamondback = Willis Stryker | Black Mariah = Mariah Dillard | Madame Gao | Nuke = Frank Simpson | Supreme Intelligence = Oberste Intelligenz | Sentinel = Sentinels
-Nimrod | Spiral | Lady Octopus | Olivia Octavius | Spot = The Spot = Jonathan Ohnn | Doppelganger | Shriek | Demogoblin | Richard Fisk | Kindred | Maestro | Dracula
-Lilith | Blackheart | Zarathos | Scarecrow | Zodiac | Baron Blood | Doctor Faustus | Sin = Mother Superior
-Deep Cut: Living Laser | Titanium Man | Silvermane | Morlun | Swarm | Shuma-Gorath | Cassandra Nova | Proteus | Arcade | Mojo | Selene = Selene Gallio | Graviton | Count Nefaria
-Grim Reaper | Immortus | Korvac | Terrax | Attuma | Batroc the Leaper = Batroc | Trapster = Paste-Pot Pete | Wizard | Sauron | Red Ghost | Blastaar | Diablo | Psycho-Man | Maximus | Owl
-The Hood | Nekra | Moonstone | Constrictor | Flag-Smasher | Baron Strucker = Wolfgang von Strucker = Strucker | Stilt-Man = Wilbur Day | Mastermind | Avalanche
-Stryfe | Bastion | Exodus | Unus the Untouchable = Unus | Vanisher | Destiny | Beetle | Boomerang | Speed Demon | Black Swan | Radioactive Man | Whirlwind = Human Top | Blizzard
-Madame Masque | Morgan le Fay | Melter | Mad Thinker | Spymaster | Terminus | Thundra | Tinkerer | Egghead | Screwball | Umar | Vermin
-Mister Hyde = Mr. Hyde = Calvin Zabo | Cobra | Princess Python | Ringmaster | Wrecker | Piledriver | Thunderball | Ulik | Karnilla | Lorelei | Ymir | Fenris
-Midgard Serpent = Jörmungandr | Mangog | Perrikus | Desak | Seth | Pluto | Zzzax | Wendigo | Tyrannus | Xemnu | Half-Life | Madman | Ravage | Ironclad | Speedfreek
-Metal Master | Crimson Cowl | Klaatu | Tiboro | Aggamon | Satannish | Zom | D’Spayre | Varnae | Belasco | S’ym | N’astirh | Goblin Queen = Madelyne Pryor
-Shadow King = Amahl Farouk | Mesmero | Living Monolith = Living Pharaoh | Bolivar Trask | Henry Gyrich | Cameron Hodge | Graydon Creed | Donald Pierce
-Emma Frost = White Queen | Harry Leland | Shinobi Shaw | Trevor Fitzroy | Fabian Cortez | Nemesis | Mikhail Rasputin | Dark Beast | Sugar Man
-Abyss | Azazel | Scalphunter | Arclight | Scrambler | Vertigo | Blockbuster | Cyber | Romulus | Daken | Ogun | Bloodscream | Roughouse | Zaladane | Phantazia | Nanny
-Orphan-Maker | Fin Fang Foom | Ezekiel Stane | Firepower | Gargantus | Firebrand | Doctor Spectrum | Dreadknight | Shathra | Carrion | Spidercide | Judas Traveller
-Scrier | Gaunt | Stunner | Man-Mountain Marko | Slyde | Overdrive | Menace | Massacre | Lightmaster | Foreigner | Sin-Eater | Tarantula | Ox | Montana | Fancy Dan
-Crime Master | Looter | Scorpia | Mister Fear = Mr. Fear | Death-Stalker | Bushwacker | Ikari | Lady Bullseye | Matador | Kirigi | Nobu | Roscoe Sweeney | Super-Adaptoid
-Ravonna = Terminatrix | Rama-Tut | Scarlet Centurion | Space Phantom | Master of the World | Pink Pearl | Power Broker | Yellow Claw | Hate-Monger | Tyrant
-Morg | Supergiant | Ravenous | Magus | Blackout | J’son | Korath = Korath der Verfolger | Dweller-in-Darkness | Occulus | Quasimodo | Overmind | Awesome Android
-Dragon Man | Nicholas Scratch | Bulldozer | Prowler
-One in a Krillion: The One Below All = TOBA | TOBA Hulk = One Below All Hulk = Breaker of Worlds | Leap-Frog | Big Wheel | Orka | Plantman | Porcupine
-Armadillo | Angar the Screamer | Hypno-Hustler | Gibbon | Kangaroo | Ruby Thursday | White Rabbit | Doctor Bong | Mandrill | Man-Bull | Walrus | Turner D. Century
-Hypnotia | Asbestos Man | Asbestos Lady | Living Eraser | Eel | Mister Doll | Grizzly | Typeface | Mindworm | Commanda | Iguana | Schizoid Man | Bombshell
-Bird-Man | Cat-Man | Ape-Man | Masked Marauder | Copperhead | Missing Link | Chondu the Mystic = Chondu | Nagan = Arthur Nagan | Shrunken Bones | Black Abbott
-Doctor Angst | Tillie the Hun | Sitting Bullseye | Black Hole | MODAM | Bloodaxe | Thog the Nether-Spawn = Thog | D’Ken | Lunatik | Doctor Sun
+## Nenne eine Sportart
+Hinweis: Auch Kampf-, Denk- und Motorsport
+Plankton: Fußball = Soccer | Basketball | Handball | Tennis | Schwimmen | Volleyball
+Too Clever: Tischtennis = Pingpong | Leichtathletik | Turnen | Eishockey | Boxen | Badminton = Federball | Reiten = Reitsport
+Schooler: American Football = Football | Baseball | Golf | Rugby | Judo | Karate | Radfahren = Radsport = Radrennen | Skifahren = Ski Alpin = Ski | Snowboarden = Snowboard
+Klettern | Surfen = Wellenreiten | Tanzen | Laufen = Joggen = Jogging = Rennen | Schach | Darts = Dart | Ringen | Fechten | Rudern | Segeln | Hockey = Feldhockey | Biathlon
+Marathon = Marathonlauf | Bowling | Kegeln | Billard | Formel 1 = Motorsport = Autorennen | Skateboarden = Skaten = Skateboard | Bogenschießen | Eiskunstlauf
+Skispringen | Taekwondo | Bodybuilding = Krafttraining = Fitness | Gewichtheben
+Rare: Gymnastik | Schlittschuhlaufen = Eislaufen | Pilates | Zumba | Brustschwimmen | Kraulen = Kraulschwimmen | Rückenschwimmen | Triathlon | Beachvolleyball | Wasserball = Wasserpolo | Squash | Padel = Padel-Tennis | Kickboxen | MMA = Mixed Martial Arts | Muay Thai = Thaiboxen | Jiu-Jitsu = Ju-Jutsu | Aikido | Kendo
+Kung Fu = Wushu | Wrestling | Sumo = Sumoringen | Cricket | Softball | Lacrosse | Curling | Bobfahren = Bob = Bobsport | Rodeln | Skeleton | Eisschnelllauf
+Skilanglauf = Langlauf | Nordische Kombination | Bouldern | Bergsteigen | Wandern | Tauchen | Turmspringen = Wasserspringen | Synchronschwimmen = Artistic Swimming
+Kanu = Kanufahren = Kanusport | Kajak = Kajakfahren | Rafting = Wildwasserrafting | Windsurfen | Kitesurfen = Kiten | Wasserski | Weitsprung | Hochsprung | Stabhochsprung
+Kugelstoßen | Speerwurf = Speerwerfen | Diskuswurf = Diskuswerfen | Hammerwurf = Hammerwerfen | Dreisprung | Hürdenlauf | Sprint = Sprinten = 100-Meter-Lauf | Staffellauf
+Zehnkampf | Siebenkampf | Moderner Fünfkampf = Fünfkampf | Springreiten | Dressurreiten = Dressur | Vielseitigkeitsreiten = Vielseitigkeit | Pferderennen = Galopprennen
+Polo | Schießen = Sportschießen | Angeln = Sportfischen | Fallschirmspringen | Paragliding = Gleitschirmfliegen | Drachenfliegen | Segelfliegen | Bungeejumping = Bungee
+Parkour | Trampolinspringen = Trampolin | Rhythmische Sportgymnastik | Cheerleading | Yoga | Aerobic | Breakdance = Breaking | Rock ’n’ Roll | Mountainbike = Mountainbiken
+BMX | Bahnradsport = Bahnradfahren | Cyclocross = Querfeldein | Motocross | Rallye = Rallyesport | Kartfahren = Kart = Kartsport | Motorradrennen = MotoGP
+Inlineskaten = Inlineskating | Rollschuhlaufen = Rollschuhfahren | Inlinehockey | Futsal | Ultimate Frisbee = Frisbee = Ultimate | Discgolf = Frisbeegolf | Minigolf = Bahnengolf | Snooker
+Poolbillard = Pool | Boule = Pétanque | Boccia | Crossfit | Powerlifting = Kraftdreikampf | E-Sport = Esports | Tauziehen | Seilspringen = Rope Skipping
+Völkerball | Nordic Walking = Walking | Eisstockschießen | Shorttrack | Skicross | Buckelpiste = Freestyle-Skiing
+Deep Cut: Gehen | Hindernislauf | Orientierungslauf | Crosslauf | Faustball | Prellball | Korfball | Netball | Floorball = Unihockey | Rollhockey | Bandy | Unterwasserrugby
+Unterwasserhockey | Kanupolo | Drachenboot = Drachenbootfahren = Drachenbootrennen | Stand-up-Paddling = SUP = Stehpaddeln | Wakeboarden = Wakeboarding | Bodyboarden
+Freitauchen = Apnoetauchen | Klippenspringen | Canyoning | Slacklinen = Slackline | Freeclimbing | Eisklettern | Skibergsteigen | Telemark = Telemarken
+Skeetschießen = Skeet | Trap = Trapschießen = Tontaubenschießen | Voltigieren | Distanzreiten | Westernreiten = Reining | Trabrennen | Rodeo | Radball | Kunstradfahren = Kunstrad
+Einradfahren = Einrad | Downhill | Krocket = Croquet | Bowls = Lawn Bowls | Tamburello | Pelota = Jai Alai | Racquetball | Pickleball | Speedminton = Crossminton
+Capoeira | Krav Maga | Savate | Sambo | Wing Chun = Wing Tsun | Hapkido | Tai-Chi = Taijiquan | Kyudo | Iaido | Escrima = Kali = Arnis | Brazilian Jiu-Jitsu = BJJ
+Paintball | Lasertag | Airsoft | Poledance | Hallenradsport | Roller Derby | Go | Dame | Bridge | Armdrücken = Armwrestling | Strongman
+Dragster = Drag Racing | Speedway | Driften | Trial | Formel E | Tourenwagen | Skiflug = Skifliegen | Eissegeln | Schlittenhunderennen = Hundeschlittenrennen | Agility
+Rettungsschwimmen | Freiwasserschwimmen | Duathlon | Aquathlon | Ultramarathon | Berglauf | Teqball | Fußballtennis | Fußballgolf = Footgolf | Hurling | Gaelic Football
+Australian Football = Aussie Rules | Flag Football | Rhönrad = Rhönradturnen | Akrobatik = Sportakrobatik
+One in a Krillion: Sepak Takraw | Kabaddi | Buzkashi | Pato | Camogie | Shinty | Kin-Ball | Tchoukball | Jugger | Bossaball | Quidditch = Quadball | Ringtennis
+Indiaca | Schlagball | Pesäpallo | Oina | Lapta | Brännboll | Rounders | Real Tennis = Jeu de Paume | Eton Fives | Rackets | Schwingen = Hosenlupf | Hornussen
+Steinstoßen | Glima | Pankration | Schachboxen | Bo-Taoshi | Käserollen | Baumstammwerfen = Caber Toss | Holzfällen = Timbersports = Sportholzfällen | Klootschießen | Boßeln
+Fierljeppen = Stabweitsprung | Skijöring | Skibob | Naturbahnrodeln | Snowkiting | Zorbing | Wingsuitfliegen = Wingsuit | Extrembügeln | Sackhüpfen
+Mölkky | Kubb = Wikingerschach | Finswimming = Flossenschwimmen | Gymkhana | Mounted Games | Polocrosse | Elefantenpolo | Radpolo
 
 ## Nenne einen Dinosaurier
 Hinweis: Die Gattung zählt
@@ -858,29 +795,25 @@ Matsuge = Eyelash | Tonjit | Shelly = Sherry | Big Pan | Pickles | Chuchun | Gin
 Cindry = Victoria Cindry | Tararan | Kumacy | Inuppe | Spoil | Motobaro | Disco | Saint Charlos = Charlos = Charloss | Saint Roswald = Roswald | Shalria = Saint Shalria
 Mjosgard = Saint Mjosgard | Homing = Donquixote Homing
 
-## Nenne ein Schachprogramm oder einen Schachcomputer
-Hinweis: Engines, Programme und Geräte
-Plankton: Stockfish = Stockfish NNUE | Deep Blue = Deeper Blue | Fritz = Fritz 19 = ChessBase Fritz | AlphaZero
-Too Clever: Leela Chess Zero = Leela = Lc0 | Komodo | Houdini = Houdini 6 | Rybka
-Schooler: Shredder | Chessmaster = Chessmaster 3000 | HIARCS | Junior = Deep Junior | Mephisto = Mephisto Lyon | Deep Thought | GNU Chess | Deep Fritz
-Komodo Dragon = Dragon
-Rare: Crafty | Hydra | Ruffian | Naum | Zappa | Gull | Critter | Fruit | Toga = Toga II | Sargon | Belle | Cray Blitz | Ivanhoe | Fire | Ethereal | Andscacs | Berserk
-Torch | Maia | Genius = Chess Genius | Kaissa | Fidelity = Chess Challenger = Fidelity Chess Challenger | Battle Chess | REBEL | HiTech | The King
-Colossus = Colossus Chess | MuZero | Chess Tiger | Chess Titans | Fritz & Fertig | Millennium = Millennium ChessGenius | DGT Centaur | Chessnut | Pocket Fritz
-PlayMagnus | Kasparov Chessmate | Virtual Chess = Virtua Chess | DroidFish | Caissa | Obsidian | PlentyChess | Clover | Halogen | Alexandria | Black Marlin | Seer | Minic | Weiss
-Marvin | Nemorino | Winter | Wasp | Pedone | Rebel Century | Equinox | Fizbo | Vajolet = Vajolet2 | Stoofvlees | ScorpioNN = Scorpio | Allie | Tal = Chess System Tal
-ProDeo | Nirvana | Chiron | Bobcat | Demolito | Bouquet | Vitruvius | Strelka | Robbolito | SmarThink | Aristarch | Anaconda | Yace | Gandalf | Goliath | Patzer | Gromit
-Pepito | Tao | Ktulu | Delfi | Glaurung | E.T. Chess | Movei | Frenzee | Glass | Alfil | Psion Chess | White Knight = White Knight Mk 11 | Grandmaster Chess
-Chess Player 2150 | USCF Chess | Zarkov | MChess = MChess Pro | Bionic Impakt | Kallisto | Viridithas | Reckless
-Deep Cut: Sjeng = Deep Sjeng | Loop | Spike | Booot | Laser | Koivisto | RubiChess | Igel | Slowchess | Arasan | Nimzo | WChess | Socrates = Star Socrates | Nuchess
-Chess 4.6 = Chess = Chess 4.5 | Sunfish | Giraffe | Xiphos | rofChade | Rodent | Hannibal | Texel | Senpai | Protector | Pandix | Jonny | The Baron | IsiChess | Quark
-ParSOS | Novag | Saitek | Mac Hack = Mac Hack VI | Awit = Wita | Bebe | Blitz = Blitz 6.5 | Boris | Boris Diplomat | CHAOS | Chess Champion MK I = Chess Champion | Coko
-Cyrus | Dappet | Duchess | Excalibur | Fidelity Elite = Elite | Fidelity Voice Chess Challenger | Prestige | SciSys | Novag Savant = Savant
-Novag Constellation = Constellation | Novag Citrine = Citrine | Mephisto Amsterdam | Mephisto Dallas | Mephisto Roma | Mephisto Almeria | Mephisto Portorose
-Mephisto Vancouver | Mephisto Montreux | Mephisto Exclusive | Mephisto Modular | RISC 2500 | Tasc R30 = Tasc | Conchess | CXG Sphinx = Sphinx | Lachex | Plymate
-Schach 3.0 | TECH | Tyro | WayCool | Zugzwang | P.ConNerS | Brutus | XiniX | StarTech | J. Biit = J. Bitt | The Fox | USC CP | Kchess | Parwell
-One in a Krillion: ChipTest | Turochamp | 1K ZX Chess | Ostrich | MicroChess | El Ajedrecista | Phalanx | Diep | Ferret | Pharaon | Kotok-McCarthy
-Bernstein Chess Program | Los Alamos Chess | Ribbit | Cheng
+## Nenne eine Automarke
+Hinweis: Auch Marken, die es nicht mehr gibt
+Plankton: BMW | Mercedes-Benz = Mercedes = Benz = Daimler | Audi | Volkswagen = VW | Opel | Ford | Porsche
+Too Clever: Toyota | Ferrari | Fiat | Tesla | Renault | Lamborghini
+Schooler: Škoda | Seat | Peugeot | Citroën | Volvo | Mazda | Honda | Nissan | Hyundai | Kia | Mini | Smart | Suzuki | Mitsubishi | Subaru | Dacia | Jeep | Land Rover = Range Rover
+Jaguar | Bugatti | Chevrolet = Chevy | Bentley | Rolls-Royce | Maserati | Alfa Romeo | Aston Martin | Trabant = Trabi
+Rare: McLaren | Lexus | Cupra | BYD | Polestar | Dodge | Cadillac | Chrysler | Buick | Pontiac | Hummer | GMC | Lincoln | Lancia | Saab | Daihatsu | Isuzu | Infiniti | Acura
+MG = Morris Garages | Lotus | Lada | Wartburg | Maybach | DS Automobiles = DS | Alpine | Abarth | Rover | Daewoo | Koenigsegg | Pagani | NIO | Lucid = Lucid Motors | Rivian
+SsangYong | Genesis | Tata | RAM | Alpina | AMG | DeLorean = DMC | Firefly | Xpeng | Geely | Great Wall = GWM | Ora | Lynk & Co | Leapmotor | Omoda | Jaecoo | Zeekr | Xiaomi
+Deep Cut: Borgward | NSU | DKW | Horch | Auto Union | Wanderer | Goggomobil = Glas | Messerschmitt | Hanomag | Adler | Simca | Talbot | Matra | Austin | Morris | Triumph | Hillman
+Vauxhall | Morgan | TVR | Caterham | Jensen | Sunbeam | Riley | Wolseley | Singer | Reliant | Oldsmobile | Plymouth | Mercury | Saturn | Studebaker | Packard | Hudson | Nash | Duesenberg
+AMC | Fisker | Shelby | Hennessey | Saleen | Holden | Proton | Perodua | Mahindra | Maruti = Maruti Suzuki | Chery | Haval | Hongqi | Wuling | Roewe | Changan | Aiways | Li Auto
+Vinfast | Karma | Rimac | Wiesmann | Gumpert | Spyker | Donkervoort | Microcar | Ligier | Aixam | Autobianchi | Innocenti | De Tomaso | Iso = Iso Rivolta | Bertone | Dallara
+GAZ = Wolga | UAZ | Moskwitsch | Saporoshez = ZAZ | ZIL | Tatra | Polski Fiat = FSO | Yugo = Zastava | Barkas | IFA | Datsun | Scion | Eagle | Geo | Panhard | Facel Vega | Hispano-Suiza
+Delage | Delahaye | Heinkel | Lloyd | Togg | Ineos | e.GO | Sono Motors = Sono | Baojun | Dongfeng | FAW | BAIC | JAC
+One in a Krillion: Stutz | Pierce-Arrow | Cord | Auburn | Tucker | Kaiser | Crosley | Nash-Healey | Stoewer | Brennabor | Hansa | Maico | Zündapp | Kleinschnittger | Fuldamobil | Gutbrod
+Champion | Melkus | Bitter | Isdera | Artega | Apollo | YES | Melex | Amphicar | Trident | Ginetta | Noble | Ariel | BAC | Marcos | Bristol | Alvis | Armstrong Siddeley | Lagonda | Lea-Francis
+Voisin = Avions Voisin | Salmson | Amilcar | Bizzarrini | Cisitalia | Siata | OSCA | Itala | Isotta Fraschini | Monteverdi | Saurer | Steyr | Gräf & Stift | Austro-Daimler | Praga | Aero | Laurin & Klement
+Gurgel | Puma | Mitsuoka | Prince | Zenvo | W Motors | Arrinera | Rezvani | SSC | Vector | Mosler | Panoz | Bricklin | Checker | International Harvester = Scout
 
 ## Nenne einen Befehl für das Terminal unter Linux oder Unix
 Hinweis: Programme und Shell-Befehle
@@ -1074,49 +1007,32 @@ Blue Marvel = Adam Brashear | Vance Astro = Major Victory | Nikki Gold = Nikki |
 One in a Krillion: Deathcry | Moira Brandon | Whizzer = Robert Frank | Masque | Marrina = Marrina Smallwood | Yondu | Charlie-27 | Martinex | Aleta | Starhawk | Pod
 Rick Jones | Alexis | Doombot
 
-## Nenne eine Figur aus Naruto
-Hinweis: Auch Shippuden
-Plankton: Naruto Uzumaki = Naruto = Siebter Hokage | Sasuke Uchiha = Sasuke | Sakura Haruno = Sakura | Kakashi Hatake = Kakashi = Sechster Hokage = Kopierninja
-Itachi Uchiha = Itachi
-Too Clever: Hinata Hyuga = Hinata | Gaara = Gaara vom Sand = Fünfter Kazekage | Jiraiya = Ero-Sennin | Tsunade = Fünfte Hokage | Orochimaru | Madara Uchiha = Madara
-Schooler: Rock Lee = Rock | Neji Hyuga = Neji | Shikamaru Nara = Shikamaru | Ino Yamanaka = Ino | Choji Akimichi = Choji | Kiba Inuzuka = Kiba | Shino Aburame = Shino
-Might Guy = Guy = Gai = Might Gai = Might | Minato Namikaze = Minato = Vierter Hokage = Gelber Blitz | Pain = Nagato | Obito Uchiha = Obito = Tobi | Tenten | Iruka Umino = Iruka
-Temari | Kankuro | Kurama = Neunschwänziger Fuchs = Kyubi = Neunschwänziger | Kisame Hoshigaki = Kisame | Deidara | Sasori | Konan | Sai = Sai Yamanaka
-Kushina Uzumaki = Kushina | Hiruzen Sarutobi = Hiruzen = Dritter Hokage | Zabuza Momochi = Zabuza | Haku = Haku Yuki | Boruto Uzumaki = Boruto
-Rare: Hashirama Senju = Hashirama = Erster Hokage | Tobirama Senju = Tobirama = Zweiter Hokage | Kaguya Otsutsuki = Kaguya | Danzo Shimura = Danzo | Hidan | Kakuzu
-Zetsu = Weißer Zetsu = Schwarzer Zetsu | Asuma Sarutobi = Asuma | Kurenai Yuhi = Kurenai | Yamato = Tenzo | Kabuto Yakushi = Kabuto | Killer Bee = Killer B | Akamaru
-Konohamaru Sarutobi = Konohamaru | Shizune | Karin = Karin Uzumaki | Suigetsu Hozuki = Suigetsu | Jugo | Kimimaro | Rin Nohara = Rin | Hanabi Hyuga = Hanabi
-Hiashi Hyuga = Hiashi | Shisui Uchiha = Shisui | Fugaku Uchiha = Fugaku | Mikoto Uchiha = Mikoto | Pakkun | Anko Mitarashi = Anko | Ibiki Morino = Ibiki
-Sarada Uchiha = Sarada | Gamabunta | Mizuki | Ebisu | Izuna Uchiha = Izuna | Hagoromo Otsutsuki = Weiser der sechs Pfade = Hagoromo = Rikudo Sennin = Sage of Six Paths
-Yahiko | Juubi = Zehnschwänziger = Jubi | Guren | Hizashi Hyuga = Hizashi | Moegi Kazamatsuri = Moegi | Udon Ise = Udon | Shikadai Nara = Shikadai
-Inojin Yamanaka = Inojin | Chocho Akimichi = Chocho | Metal Lee = Metal | Kawaki | Code | Jigen | Isshiki Otsutsuki = Isshiki | Momoshiki Otsutsuki = Momoshiki
-Kinshiki Otsutsuki = Kinshiki | Toneri Otsutsuki = Toneri | Urashiki Otsutsuki = Urashiki | Amado = Amado Sanzu | Delta | Koji Kashin = Kashin Koji = Koji | Eida = Ada | Daemon
-Katasuke | Sumire Kakei = Sumire | Iwabee = Iwabee Yuino | Denki Kaminarimon = Denki | Wasabi Izuno = Wasabi | Namida Suzumeno = Namida | Log | Shinki | Araya | Yodo
-Kagura Karatachi = Kagura
-Deep Cut: Chiyo = Oma Chiyo | Tayuya | Jirobo | Kidomaru | Sakon | Ukon | Genma Shiranui = Genma | Hayate Gekko = Hayate | Shikaku Nara = Shikaku
-Inoichi Yamanaka = Inoichi | Choza Akimichi = Choza | Teuchi = Ichiraku | Ayame | Tazuna | Inari | Gato | Mei Terumi = Mei = Fünfte Mizukage | Onoki = Dritter Tsuchikage
-Ay = A = Vierter Raikage | Darui | Omoi | Karui | Samui | Mifune | Hanzo | Gamakichi | Gamatatsu | Katsuyu | Manda | Shukaku = Ichibi = Einschwänziger
-Matatabi = Nibi = Zweischwänziger | Isobu = Sanbi = Dreischwänziger | Son Goku = Yonbi = Vierschwänziger = Son = Goku | Kokuo = Gobi = Fünfschwänziger
-Saiken = Rokubi = Sechsschwänziger | Chomei = Nanabi = Siebenschwänziger | Gyuki = Hachibi = Achtschwänziger | Aoba Yamashiro = Aoba | Raido Namiashi = Raido
-Kotetsu Hagane = Kotetsu | Izumo Kamizuki = Izumo | Mitsuki | Himawari Uzumaki = Himawari | Fukasaku = Pa | Shima = Ma | Kurotsuchi | Rasa = Vierter Kazekage
-Hamura Otsutsuki = Hamura | Dosu Kinuta = Dosu | Zaku Abumi = Zaku | Kin Tsuchi = Kin | Yugao Uzuki = Yugao | Dan Kato = Dan | Nawaki | Baki
-Sakumo Hatake = Sakumo = Weißer Reißzahn | Tonton | Indra Otsutsuki = Indra | Ashura Otsutsuki = Asura Otsutsuki = Ashura = Asura | Butsuma Senju = Butsuma
-Tajima Uchiha = Tajima | Itama Senju = Itama | Mito Uzumaki = Mito | Mebuki Haruno = Mebuki | Kizashi Haruno = Kizashi | Yoshino Nara = Yoshino | Biwako Sarutobi = Biwako
-Mirai Sarutobi = Mirai | Karura | Yashamaru | Maki | Matsuri | Yukata | Ittetsu | Sen | Shira | Sari | Temujin | Sasame | Arashi Fuma = Arashi | Kagero
-Raiga Kurosuki = Raiga | Ranmaru | Mangetsu | Kushimaru Kuriarare = Kushimaru | Jinpachi Munashi = Jinpachi | Jinin Akebino = Jinin | Ameyuri Ringo = Ameyuri
-Fuguki Suikazan = Fuguki | Juzo Biwa = Juzo | Gozu | Meizu | Tsunami | Kaiza | Zori | Waraji | Shigure | Baiu | Midare | Oboro | Mubi | Kagari | Yoroi Akado = Yoroi
-Misumi Tsurugi = Misumi | Idate Morino = Idate | Tekka | Yashiro Uchiha = Yashiro | Inabi Uchiha = Inabi | Naka Uchiha = Naka | Setsuna Uchiha = Setsuna | Baru Uchiha = Baru
-Rai Uchiha = Rai | Naori Uchiha = Naori | Izumi Uchiha = Izumi | Kagen Uchiha = Kagen | Santa | Fu Yamanaka | Muta | Tokuma Hyuga = Tokuma | Ko Hyuga = Ko | Natsu Hyuga = Natsu
-Hoheto Hyuga = Hoheto | Iroha Hyuga = Iroha | Shiho | Kosuke Maruboshi = Kosuke | Mabui | Atsui | C = Cee | J | Dodai | Motoi | Blue B = Blue Bee | Toroi | Kinkaku
-Ginkaku | Akatsuchi | Kitsuchi | Ishikawa | Shamon | Nono Yakushi = Nono | Urushi | Tonbo Tobitake = Tonbo | Kaede | Suzumebachi | Kurobachi | Jibachi
-Menma Uzumaki = Menma | Hiruko | Mukade | Muku | Satori | Haido | Yukie Fujikaze = Koyuki Kazahana = Yukie = Koyuki | Dotō Kazahana = Dotō | Shion | Yomi | Sora | Chiriku | Kazuma = Furido | Fuka
-Kitane | Yota | Honoka
-One in a Krillion: Ebizo | Pakura | Ao | Chojuro | Yagura = Yagura Karatachi = Vierter Mizukage | Utakata | Yugito Nii = Yugito | Fu | Roshi | Han | Gari
-Kagami Uchiha = Kagami | Homura Mitokado = Homura | Koharu Utatane = Koharu | Shibi Aburame = Shibi | Tsume Inuzuka = Tsume | Hana Inuzuka = Hana | Enma | Torune | Mu
-Gengetsu Hozuki = Gengetsu | Guruguru = Spiral-Zetsu | Bisuke | Akino | Shiba | Uhei | Guruko | Bull = Buru | Kamatari | Kyodaigumo | Aoda | Garaga | Gamaken
-Gamahiro | Gamatama | Gama-Orakel = Gamamaru = Großer Krötenweiser | Gerotora | Ningame | Garuda | Ibuse | Haimaru-Brüder = Haimaru | Kuromaru | Tora | Zaji
-Iyashi | Tekuno Kanden = Tekuno = Kanden | Kandachi | Mawashi Dokuraku = Mawashi = Dokuraku | Tobio | Emi | Fuki | Kasumi | Tsubaki | Suzume Namida = Suzume | Funeno Daikoku = Daikoku = Funeno | Iwashi Tatami = Iwashi
-Hamaki Mimura = Hamaki | Tatewaki
+## Nenne ein Kleidungsstück
+Hinweis: Auch Kopfbedeckungen, Schuhe und Unterwäsche
+Plankton: Hose | T-Shirt | Pullover = Pulli = Sweater | Jacke | Socken = Socke | Schuhe = Schuh | Unterhose
+Too Clever: Kleid | Rock | Hemd | Mütze | Jeans = Jeanshose | Schal | Handschuhe = Handschuh
+Schooler: Mantel | BH = Büstenhalter | Bluse | Hoodie = Kapuzenpullover = Kapuzenpulli | Weste | Krawatte = Schlips | Hut | Gürtel | Anzug | Jogginghose = Trainingshose
+Unterhemd | Strumpfhose | Strümpfe = Strumpf | Leggings = Leggins | Shorts = Kurze Hose | Bikini | Badehose | Badeanzug | Cap = Basecap = Baseballcap = Kappe | Stiefel | Sandalen = Sandale
+Sneaker = Sneakers = Turnschuhe = Turnschuh | Polohemd = Poloshirt | Schlafanzug = Pyjama | Boxershorts | Fliege | Bademantel | Regenjacke | Winterjacke
+Rare: Uniform | Warnweste | Sicherheitsschuhe = Arbeitsschuhe | Badeschlappen = Badelatschen = Badeschuhe | Sakko = Jackett | Blazer | Smoking | Strickjacke = Cardigan | Sweatshirt | Tanktop | Top | Lederjacke | Jeansjacke | Daunenjacke = Pufferjacke | Softshelljacke | Fleecejacke = Fleece
+Windjacke = Windbreaker | Trenchcoat | Parka | Poncho | Cape = Umhang | Minirock | Hotpants | Overall | Jumpsuit | Latzhose | Lederhose | Dirndl | Abendkleid | Hochzeitskleid = Brautkleid | Sommerkleid
+Nachthemd | Morgenmantel | Slip | String = Tanga = Stringtanga | Body | Korsett | Sport-BH | Cargohose = Cargopants | Chino = Chinohose | Cordhose | Stoffhose | Anzughose | Schlaghose | Radlerhose
+Skihose | Schneehose | Regenhose | Beanie | Zylinder | Strohhut | Cowboyhut | Baskenmütze = Barett | Stirnband | Kopftuch | Halstuch | Hosenträger | Stola | Fäustlinge = Fäustling = Fausthandschuhe
+Ohrenschützer | Hausschuhe = Pantoffeln = Puschen = Hausschuh | Gummistiefel | High Heels = Stöckelschuhe = Pumps | Ballerinas | Flipflops | Halbschuhe | Lackschuhe | Wanderschuhe | Crocs = Clogs
+Rollkragenpullover = Rollkragenpulli = Rolli | Pullunder | Longsleeve = Langarmshirt | Trikot | Bandana | Kimono | Kilt = Schottenrock | Tutu | Sari | Turban | Burka | Hidschab = Hijab
+Thermounterwäsche = Lange Unterhose | Schürze | Kittel | Neoprenanzug | Strampler | Onesie | Kniestrümpfe | Sneakersocken = Füßlinge | Stulpen | Loafer = Slipper
+Deep Cut: Frack | Cut = Cutaway | Bolero | Tunika | Kaftan | Toga | Sarong | Pareo | Wickelrock | Faltenrock | Bleistiftrock | Petticoat | Reifrock | Tüllrock | Hosenrock = Culotte | Etuikleid
+Cocktailkleid | Negligé | Babydoll | Bustier | Bandeau | Mieder | Korsage = Corsage | Strapse = Strumpfhalter = Strumpfband | Unterrock | Caprihose | Bermudas = Bermudashorts | Haremshose = Pluderhose
+Knickerbocker | Reithose = Jodhpurhose | Bundfaltenhose | Marlenehose | Karottenhose | Treggings = Jeggings | Tankini | Burkini | Blouson | Bomberjacke | Anorak | Dufflecoat | Lodenmantel | Janker
+Trachtenjacke | Cabanjacke = Caban = Pea Coat | Steppjacke | Friesennerz = Ostfriesennerz | Pelzmantel | Wachsjacke | Bodywarmer | Kummerbund | Plastron | Einstecktuch | Manschetten | Muff
+Melone = Bowler | Fedora | Trilby | Panamahut | Fez = Fes | Sombrero | Schiebermütze = Schirmmütze | Bommelmütze = Pudelmütze | Uschanka = Fellmütze | Sturmhaube = Balaclava | Südwester | Tirolerhut
+Schleier | Niqab | Tschador | Kippa | Schlauchschal = Loop = Loopschal | Mokassins | Espadrilles | Chelsea Boots | Budapester | Oxford-Schuhe = Oxfords | Overknees | Moonboots | Gamaschen
+Holzschuhe = Klompen | Fußballschuhe | Bustierkleid | Matrosenanzug | Hawaiihemd | Flanellhemd | Holzfällerhemd | Kapuzenjacke = Zip-Hoodie = Sweatjacke | Kochjacke | Talar | Robe
+One in a Krillion: Dhoti | Lungi | Longyi | Salwar Kamiz = Shalwar Kameez | Kurta | Hanbok | Cheongsam = Qipao | Ao Dai | Hakama | Yukata | Haori | Obi | Tabi | Geta | Dschellaba = Djellaba
+Dischdascha = Thawb = Kandura | Boubou | Dashiki | Fustanella | Ruana | Serape | Huipil | Pollera | Chiton | Peplos | Wams | Schecke | Houppelande | Surcot | Bliaut
+Schaube | Heuke | Krinoline | Tournüre | Chemisette | Vatermörder | Jabot | Halskrause = Mühlsteinkragen | Spencer | Redingote | Justaucorps | Gehrock | Pelerine | Inverness-Mantel
+Ulster | Bruche | Beinlinge | Schapel | Hennin | Gugel | Dreispitz | Zweispitz | Tellerhut | Glockenhut = Cloche | Pillbox-Hut = Pillbox | Fascinator | Tam o’ Shanter | Glengarry
+Sporran | Schnabelschuhe | Opanken | Bundschuh | Haferlschuhe | Leibchen | Liberty Bodice
 
 ## Nenne einen Wal oder Delfin
 Hinweis: Artname, auch Schweinswale
@@ -1287,30 +1203,28 @@ Anthas | Arne | Arsippe | Leukippe | Alkithoe = Alkathoe | Karnabon = Carnabon |
 Polyphontes | Syleus | Themisto | Theoklymenos | Zeuxippe | Zeuxippos | Nausithoos | Demodokos | Phemios | Eurypylos | Melanthios | Philoitios
 Peisistratos | Mentor | Althaimenes | Astydameia | Thoas
 
-## Nenne eine Marvel-Serie
-Hinweis: Realserie oder Zeichentrick
-Plankton: WandaVision | Loki | Daredevil = Marvel’s Daredevil | The Punisher = Marvel’s The Punisher | Spider-Man = Spider-Man: The Animated Series | Moon Knight
-Hawkeye
-Too Clever: The Falcon and the Winter Soldier = Falcon and Winter Soldier | She-Hulk: Attorney at Law = She-Hulk = She-Hulk: Die Anwältin | What If…?
-Ms. Marvel = Miss Marvel
-Schooler: Agents of S.H.I.E.L.D. = Marvel’s Agents of S.H.I.E.L.D. | Jessica Jones = Marvel’s Jessica Jones | Luke Cage = Marvel’s Luke Cage
-Iron Fist = Marvel’s Iron Fist | The Defenders = Marvel’s The Defenders | Agatha All Along = Agatha | Echo | Secret Invasion | Daredevil: Born Again = Born Again
-X-Men ’97 | I Am Groot = Ich bin Groot | Ironheart | Agent Carter = Marvel’s Agent Carter | X-Men: The Animated Series = X-Men
-The Incredible Hulk = Der unglaubliche Hulk = Hulk
-Rare: Runaways = Marvel’s Runaways | Cloak & Dagger | Inhumans | Legion | The Gifted | Wonder Man | Marvel Zombies | Eyes of Wakanda
-Your Friendly Neighborhood Spider-Man = Friendly Neighborhood Spider-Man | X-Men: Evolution | The Spectacular Spider-Man | Ultimate Spider-Man = Der ultimative Spider-Man
-Avengers Assemble = Marvel’s Avengers Assemble = Avengers – Gemeinsam unbesiegbar
-The Avengers: Earth’s Mightiest Heroes = Die Avengers – Die mächtigsten Helden der Welt | Guardians of the Galaxy | Fantastic Four | Iron Man | Wolverine and the X-Men
-Spidey and His Amazing Friends = Spidey und seine Super-Freunde | Moon Girl and Devil Dinosaur = Marvels Moon Girl und Devil Dinosaur = Moon Girl
-Silver Surfer | M.O.D.O.K. | Hit-Monkey | Helstrom | Big Hero 6: The Series = Baymax – Robowabohu in Serie | Baymax! | VisionQuest | Spider-Noir | Rocket & Groot
-Deep Cut: Blade: The Series = Blade | Mutant X | Iron Man: Armored Adventures = Iron Man – Die Zukunft beginnt | The Super Hero Squad Show = Super Hero Squad
-Hulk and the Agents of S.M.A.S.H. = Hulk und das Team S.M.A.S.H. | Spider-Man and His Amazing Friends | Spider-Man Unlimited | Spider-Man: The New Animated Series
-Spider-Woman | Fantastic Four: World’s Greatest Heroes | The Avengers: United They Stand | The Amazing Spider-Man | Marvel Future Avengers
-Marvel Disk Wars: The Avengers = Disk Wars: Avengers | Marvel Anime: Blade | Marvel Anime: Iron Man | Marvel Anime: Wolverine | Marvel Anime: X-Men | Powers
-Spider-Man 1967 | Marvel Rising | Slingshot = Agents of S.H.I.E.L.D.: Slingshot | WHIH Newsfront | Marvel Super Hero Adventures
-Marvel Funko Shorts | Black Panther | Men in Black: Die Serie
-One in a Krillion: The Marvel Super Heroes | The New Fantastic Four | Night Man | Ultraforce | Fred and Barney Meet the Thing | Spidey Super Stories
-The Marvel Action Hour | Marvel’s 616 = Marvel 616 | Supaidāman = Japanischer Spider-Man | Marvel’s Hero Project = Hero Project | Astonishing X-Men
+## Nenne ein Gebirge
+Hinweis: Weltweit, auch Mittelgebirge und Teile größerer Gebirge
+Plankton: Alpen | Himalaya | Harz | Anden | Rocky Mountains = Rockies | Schwarzwald
+Too Clever: Pyrenäen | Ural | Erzgebirge | Karpaten | Eifel
+Schooler: Bayerischer Wald | Thüringer Wald | Kaukasus | Dolomiten | Appalachen | Taunus | Rothaargebirge = Sauerland | Schwäbische Alb | Vogesen | Apenninen = Apennin
+Karakorum | Atlas = Atlasgebirge | Hunsrück | Odenwald | Rhön | Sächsische Schweiz = Elbsandsteingebirge | Hohe Tatra = Tatra | Westerwald
+Rare: Spessart | Fichtelgebirge | Riesengebirge | Teutoburger Wald | Weserbergland | Fränkische Alb | Fränkische Schweiz | Vogelsberg | Siebengebirge | Allgäuer Alpen | Berchtesgadener Alpen
+Wettersteingebirge = Wetterstein | Karwendel = Karwendelgebirge | Zillertaler Alpen | Ötztaler Alpen | Stubaier Alpen | Hohe Tauern | Jura = Juragebirge | Böhmerwald | Zentralmassiv
+Hindukusch | Pamir | Altai | Tian Shan | Kunlun = Kunlun Shan | Balkan = Balkangebirge | Taurus = Taurusgebirge | Sierra Nevada | Great Dividing Range | Australische Alpen | Highlands = Schottische Highlands
+Drakensberge | Ardennen | Neuseeländische Alpen = Südalpen | Zagros = Zagrosgebirge | Sudeten | Pfälzer Wald | Skandinavisches Gebirge = Skanden | Kaskaden = Kaskadengebirge = Cascades
+Deep Cut: Solling | Deister | Hils | Süntel | Wiehengebirge | Kyffhäuser | Hainich | Haardt | Kaiserstuhl | Ebbegebirge | Habichtswald | Kellerwald | Steigerwald | Haßberge | Zittauer Gebirge
+Lausitzer Bergland | Isergebirge | Altvatergebirge | Beskiden | Glarner Alpen | Berner Alpen | Walliser Alpen | Dachstein = Dachsteingebirge | Totes Gebirge | Rätikon | Silvretta | Verwall | Kitzbüheler Alpen
+Karawanken | Julische Alpen | Cottische Alpen | Seealpen | Montblanc-Massiv | Dinarisches Gebirge = Dinariden | Rhodopen | Rila = Rila-Gebirge | Pirin = Pirin-Gebirge | Pindos
+Olymp | Kantabrisches Gebirge | Picos de Europa | Sierra Morena | Pennines = Penninen | Cairngorms | Grampian Mountains = Grampians | Snowdonia | Cheviot Hills | Elburs | Pontisches Gebirge | Libanongebirge
+Antilibanon | Hoher Atlas | Rif = Rifgebirge | Ahaggar = Hoggar | Tibesti | Virunga = Virunga-Vulkane | Ruwenzori | Westghats | Ostghats | Transhimalaya | Sajan = Sajangebirge | Werchojansker Gebirge
+Sierra Madre | Ozarks = Ozark-Plateau | Alaskakette = Alaska Range | Brookskette = Brooks Range | Coast Mountains = Küstengebirge | Blue Ridge Mountains = Blue Ridge | Great Smoky Mountains = Smoky Mountains
+Adirondacks | Black Hills | Teton Range = Tetons | Blue Mountains | Transantarktisches Gebirge
+One in a Krillion: Elm | Ith | Dün | Kaufunger Wald | Reinhardswald | Knüllgebirge = Knüll | Seulingswald | Hohe Mark | Arnsberger Wald | Baumberge | Hoher Fläming = Fläming | Dammer Berge
+Tschersker Gebirge | Stanowoigebirge | Jablonowygebirge | Sichote-Alin | Kolymagebirge | Tschukotkagebirge | Nan Shan = Qilian Shan | Qin Ling | Altun Shan | Changbai-Gebirge | Arakan-Gebirge
+Barisangebirge | Owen-Stanley-Kette = Owen Stanley Range | MacDonnell Ranges | Flinders Ranges | Hajar-Gebirge = Hadschar | Asir-Gebirge | Simien-Gebirge | Mitumba-Berge | Aïr | Ennedi
+Serra do Mar | Serra da Mantiqueira | Cordillera Blanca | Cordillera Real | Cordillera Darwin | Ellsworthgebirge | Mackenzie Mountains | Selkirk Mountains | Uinta Mountains | Bitterroot Range
+Sangre de Cristo Mountains | Wind River Range | Olympic Mountains | Fagaraș-Gebirge | Apuseni-Gebirge = Westrumänische Karpaten | Bükk = Bükk-Gebirge | Mátra | Bakony = Bakonywald | Glatzer Schneegebirge
 
 ## Nenne eine Figur aus Dragon Ball
 Hinweis: Alle Serien, deutsche oder japanische Namen
@@ -1356,46 +1270,27 @@ Towa | Demigra | Fu | Mechikabura | Salsa | Putine | Robelu | Chamel | Haru Haru
 Tokitoki | Shallot | Giblet | Zahha | Tekka | Pinich | Kabra | Ultra Pinich | Chilled | Tobi | Berry | Ipana | Kuriza | Tights = Tights Brief | Jaco
 Omori = Tokunoshin Omori | Katayude | Panchy = Bikini = Mrs. Briefs = Bulmas Mutter | Scratch
 
-## Nenne jemanden, der im Schach mindestens 2700 Elo erreicht hat
-Hinweis: Klassische FIDE-Wertung
-Plankton: Magnus Carlsen = Carlsen | Garri Kasparow = Kasparow = Kasparov = Garry Kasparov | Bobby Fischer = Fischer | Hikaru Nakamura = Nakamura = Hikaru
-Too Clever: Viswanathan Anand = Anand = Vishy Anand | Vincent Keymer = Keymer | Hans Niemann = Niemann | Gukesh Dommaraju = Gukesh = Dommaraju | Fabiano Caruana = Caruana
-Schooler: Ding Liren = Ding | Anatoli Karpow = Karpow = Karpov = Anatoly Karpov | Wladimir Kramnik = Kramnik = Vladimir Kramnik | Alireza Firouzja = Firouzja
-Ian Nepomniachtchi = Nepomniachtchi = Nepo = Jan Nepomnjaschtschi = Nepomnjaschtschi | Anish Giri = Giri | Levon Aronian = Aronian | Wesley So = So
-Maxime Vachier-Lagrave = Vachier-Lagrave = MVL | Praggnanandhaa = Rameshbabu Praggnanandhaa = Pragg | Judit Polgár = Polgar | Michail Tal = Tal = Mikhail Tal
-Dschawochir Sindarow = Javokhir Sindarov = Sindarov = Sindarow
-Rare: Wesselin Topalow = Topalow = Topalov = Veselin Topalov | Schachrijar Mamedscharow = Mamedscharow = Mamedyarov = Shakhriyar Mamedyarov
-Alexander Grischtschuk = Grischtschuk = Grischuk = Alexander Grischuk | Arjun Erigaisi = Erigaisi = Arjun | Teimour Radjabov = Radjabov = Radschabow = Teimur Radschabow
-Sergei Karjakin = Karjakin = Sergey Karjakin | Wassyl Iwantschuk = Iwantschuk = Ivanchuk = Vasyl Ivanchuk = Wassili Iwantschuk | Boris Gelfand = Gelfand
-Richárd Rapport = Rapport | Nodirbek Abdusattorov = Abdusattorov = Abdusattorow | Pjotr Swidler = Swidler = Svidler = Peter Svidler
-Leinier Domínguez = Domínguez = Leinier Dominguez Perez = Dominguez Perez | Péter Lékó = Leko | Wei Yi = Wei | Jan-Krzysztof Duda = Duda | Daniil Dubow = Dubow = Dubov = Daniil Dubov
-Nigel Short = Short | Alexei Schirow = Schirow = Shirov = Alexei Shirov | Alexander Morosewitsch = Morosewitsch = Morozevich = Moro = Alexander Morozevich
-Michael Adams = Adams | Arkadij Naiditsch = Naiditsch | Gata Kamsky = Kamsky | Yağız Kaan Erdoğmuş = Erdogmus
-Ruslan Ponomarjow = Ponomarjow = Ponomariov = Ruslan Ponomariov | Jewgeni Tomaschewski = Tomaschewski = Tomashevsky | Dmitri Andreikin = Andreikin
-Wladimir Malachow = Malachow = Malakhov | Iwan Sokolow = Ivan Sokolov = Sokolov = Sokolow
-Deep Cut: Pentala Harikrishna = Harikrishna | Yu Yangyi = Yu | Wang Hao = Hao Wang | Wang Yue = Yue Wang | Bu Xiangzhi = Bu | Ni Hua = Ni | Li Chao = Li
-Vidit Gujrathi = Vidit = Gujrathi = Vidit Santosh Gujrathi | Nihal Sarin = Nihal = Sarin | Lê Quang Liêm = Lê = Liêm = Quang Liêm | Pawel Eljanow = Eljanow = Eljanov = Pavel Eljanov
-Wugar Gaschimow = Gaschimow = Gashimov | Wladislaw Artemjew = Artemjew = Artemiev = Vladislav Artemiev | Dmitri Jakowenko = Jakowenko = Jakovenko
-Sergei Mowsesjan = Mowsesjan = Movsesian | David Navara = Navara | Nikita Witjugow = Witjugow = Vitiugov | Radosław Wojtaszek = Wojtaszek | Étienne Bacrot = Bacrot
-Parham Maghsoodloo = Maghsoodloo | Jorden van Foreest = van Foreest | Samuel Shankland = Shankland | Awonder Liang = Liang | Jeffery Xiong = Xiong
-Loek van Wely = van Wely | David Howell = Howell | Luke McShane = McShane | Gawain Jones = Jones | Laurent Fressinet = Fressinet
-Paco Vallejo = Francisco Vallejo Pons = Vallejo = Vallejo Pons | Iwan Tscheparinow = Tscheparinow = Cheparinov | Bassem Amin = B. Amin
-Andrei Jessipenko = Jessipenko = Esipenko = Andrey Esipenko | Wladimir Fedossejew = Fedossejew = Fedoseev = Vladimir Fedoseev
-Rustam Kasimjanov = Kasimjanov = Kasimdzhanov | Waleri Salow = Salow = Salov | Zoltán Almási = Almasi | Anton Korobow = Korobow = Korobov
-Alexander Beljawski = Beljawski = Beliavsky | Jewgeni Barejew = Barejew = Bareev | Viktor Bologan = Bologan | Baadur Jobava = Jobava | Liviu-Dieter Nisipeanu = Nisipeanu
-Markus Ragger = Ragger | Jon Ludvig Hammer = Hammer | Ray Robson = Robson | Alexander Chalifman = Chalifman = Khalifman | Maxim Matlakow = Matlakow = Matlakov
-Ernesto Inarkiew = Inarkiew = Inarkiev | Alexander Moissejenko = Moissejenko = Moiseenko | Jewgeni Alexejew = Alexejew = Alekseev
-Andrei Wolokitin = Wolokitin = Volokitin | Alexander Rjasanzew = Rjasanzew = Riazantsev | Alexander Areschtschenko = Areschtschenko = Areshchenko
-Jurij Krywurutschko = Krywurutschko = Kryvoruchko | Alexei Sarana = Sarana | Kirill Alexejenko = Alexejenko = Alekseenko | Wladimir Akopjan = Akopjan = Akopian
-Sanan Sjugirow = Sjugirow = Sjugirov | Nodirbek Yakubboev = Yakubboev = Jakubbojew | Alexei Drejew = Drejew = Dreev | Gabriel Sargissjan = Sargissjan = Sargissian
-Alexander Motyljow = Motyljow = Motylev | Maxim Rodshtein = Rodshtein | Rauf Mamedov = Mamedov = Mamedow | Haik Martirosyan = Martirosyan = Haik M. Martirosyan
-Jewgeni Najer = Najer | Sergei Rublewski = Rublewski = Rublevsky | Alexander Onischuk = Onischuk = Onyschtschuk
-One in a Krillion: Lázaro Bruzón = Bruzon | Krishnan Sasikiran = Sasikiran | Emil Sutovsky = Sutovsky | Wadim Milow = Milow = Milov | Ilja Smirin = Smirin
-Michał Krasenkow = Krasenkow | Surab Asmaiparaschwili = Asmaiparaschwili = Azmaiparashvili | Romain Édouard = Édouard | Adhiban Baskaran = Adhiban = Baskaran
-Peter Heine Nielsen = Nielsen | Ferenc Berkes = Berkes | Viktor Láznička = Laznicka | Bogdan-Daniel Deac = Deac = Bogdan Deac | Aravindh Chithambaram = Aravindh = Chithambaram
-Amin Tabatabaei = Tabatabaei | David Antón Guijarro = David Anton = Antón Guijarro = Guijarro | Ivan Šarić = Saric | Samuel Sevian = Sevian | Denis Chismatullin = Chismatullin = Khismatullin
-Sachar Jefimenko = Jefimenko = Efimenko | Boris Gratschow = Gratschow = Grachev | Uladsislau Kawaljou = Vladislav Kovalev = Kovalev = Kowaljow = Kawaljou
-Ihor Kowalenko = Kowalenko = Igor Kovalenko = Kovalenko | Igor Lyssy = Lyssy = Lysyj
+## Nenne ein Gesellschaftsspiel
+Hinweis: Brett-, Karten- und Würfelspiele
+Plankton: Monopoly | Mensch ärgere Dich nicht = Ludo | Schach | UNO | Mühle | Dame
+Too Clever: Kniffel = Yahtzee | Die Siedler von Catan = Catan = Siedler | Risiko | Skat | Poker | Scrabble
+Schooler: Memory | Cluedo | Halma | Activity | Tabu | Phase 10 | Mau-Mau | Doppelkopf | Rommé = Rommee | Das Spiel des Lebens | Trivial Pursuit | Jenga | Vier gewinnt = Vier in einer Reihe | Backgammon
+Schiffe versenken | Carcassonne | Zug um Zug | Domino | Canasta | Werwölfe = Die Werwölfe von Düsterwald = Werwolf | Exploding Kittens | Skip-Bo | Solitär = Solitaire | Mikado | Stadt, Land, Fluss
+Rare: Wer bin ich? | Lotti Karotti | Dungeons & Dragons = D&D = DnD | Scotland Yard | Malefiz | Leiterspiel = Schlangen und Leitern | Das verrückte Labyrinth | Rummikub | Ligretto | Wizard | Bohnanza | 6 nimmt! | Dixit | Codenames | Pandemie | Azul | Qwirkle | Hase und Igel
+Heimlich & Co. | Elfenland | Make ’n’ Break | Twister | Kuhhandel | Bluff = Perudo | Mäxchen = Meiern = Lügenmäxchen | Schwarzer Peter | Quartett = Autoquartett | Schnauz = Schwimmen = Einunddreißig | Präsident = Arschloch
+Bridge | Black Jack = Siebzehn und vier | Schafkopf | Binokel | Watten | Hearts | Patience | Tarock | Go | Mahjong = Mah-Jongg | Reversi = Othello | Abalone | Quarto | Tic-Tac-Toe
+Black Stories | Cards Against Humanity = Kampf gegen das Spießertum | Munchkin | Dominion | 7 Wonders | Agricola | Puerto Rico | Alhambra | Splendor | Kingdomino | Just One | Hanabi | Die Crew = The Crew
+Die Quacksalber von Quedlinburg | Flügelschlag = Wingspan | Terraforming Mars | Arkham Horror | Exit | Unlock | Sagaland | Obstgarten | Looping Louie | Kakerlakak | Halli Galli | Speed | Speed Cups | Dobble | Set
+Obsession | Gänsespiel | Spitz pass auf | Outburst | Therapy | Tick Tack Bumm | Pictionary | Nobody is perfect | Hotel | Mastermind = Superhirn
+Deep Cut: Zooloretto | Stone Age | Tikal | Torres | El Grande | Euphrat & Tigris | Funkenschlag = Power Grid | Thurn und Taxis | Niagara | Keltis | Camel Up | Colt Express | Isle of Skye | Istanbul | Cascadia | Dorfromantik
+Micro Macro = MicroMacro: Crime City | Pictures | Marrakesch = Marrakech | Kahuna | Lost Cities | Jaipur | Patchwork | Carcassonne Jäger und Sammler | Santorini | Hive | Blokus | Ubongo | Einfach genial | Rush Hour
+Gloomhaven | Scythe | Twilight Imperium | Twilight Struggle | Axis & Allies | Zombicide | Descent | Mage Knight | Brass = Brass Birmingham | Arche Nova = Ark Nova | Everdell | Root | Spirit Island | Great Western Trail
+Tzolk’in | Caylus | Concordia | Le Havre | Terra Mystica | Gaia Project | Viticulture | Clank | Betrayal at House on the Hill | Ohne Furcht und Adel = Citadels | Love Letter | Coup | Saboteur | The Resistance = Avalon
+Secret Hitler | Tichu | Haggis | Gin Rummy | Cribbage | Pinochle | Belote | Jass | Schnapsen | Sechsundsechzig | Baccara | Snap | Schlafmützen | Whist | Bauernskat | Offiziersskat
+One in a Krillion: Senet | Königliches Spiel von Ur = Spiel von Ur | Hnefatafl | Mehen | Ludus Latrunculorum | Fanorona | Bagh Chal | Mancala = Kalaha = Bao | Oware = Awari | Pachisi
+Chaupar | Shut the Box = Klappenspiel | Surakarta | Xiangqi | Shogi | Janggi | Koi-Koi = Hanafuda | Yut Nori | Pai Gow | Fan-Tan | Pharo = Faro | Trente et Quarante | Écarté | Piquet | L’Hombre | Boston | Klaberjass
+Cego | Gaigel | Zwicker | Mulatschak | Tippen | Die Macher | Um Reifenbreite | Dampfross | 1830 | Diplomacy | Acquire | Focus | Sleuth | Twixt | Hex | Gipf | Yinsh | Dvonn | Zèrtz | Tzaar | Tak | Pente | Tablut
+Rithmomachie | Glückshaus | Liverpool-Rommé | Kemps | Ganjifa
 
 ## Nenne einen Hai
 Hinweis: Artname, deutsch oder englisch
@@ -1588,26 +1483,23 @@ One in a Krillion: .aq Antarktis = .aq | .tf Französische Südgebiete = .tf | .
 .yt Mayotte = .yt | .pm Saint-Pierre und Miquelon = .pm | .km Komoren = .km | .gw Guinea-Bissau = .gw | .sx Sint Maarten = .sx | .cw Curaçao = .cw | .ax Åland = .ax
 .pf Französisch-Polynesien = .pf | .nc Neukaledonien = .nc | .gu Guam = .gu | .mp Nördliche Marianen = .mp | .as Amerikanisch-Samoa = .as
 
-## Nenne eine Figur aus Attack on Titan
-Hinweis: Manga oder Anime
-Plankton: Eren Jäger = Eren Yeager = Angriffstitan | Mikasa Ackerman = Mikasa | Armin Arlert = Armin | Levi Ackerman = Levi = Captain Levi
-Too Clever: Erwin Smith = Erwin | Hange Zoe = Hange = Hanji = Hanji Zoe | Annie Leonhart = Annie = Weiblicher Titan | Reiner Braun = Reiner = Gepanzerter Titan
-Historia Reiss = Historia = Christa Lenz = Christa = Krista Lenz = Krista
-Schooler: Jean Kirschtein = Jean = Jean Kirstein | Sasha Blouse = Sasha = Sasha Braus | Connie Springer = Connie
-Bertholdt Hoover = Bertholdt = Bertolt Hoover = Bertolt = Kolossaler Titan | Zeke Jäger = Zeke = Zeke Yeager = Tiertitan | Ymir | Grisha Jäger = Grisha = Grisha Yeager
-Gabi Braun = Gabi | Falco Grice = Falco | Carla Jäger = Carla = Carla Yeager | Hannes | Marco Bodt = Marco = Marco Bott | Pieck Finger = Pieck = Karrentitan
-Porco Galliard = Porco | Ymir Fritz = Gründerin Ymir
-Rare: Kenny Ackerman = Kenny | Floch Forster = Floch | Keith Shadis = Shadis = Keith Sadies = Keith | Dot Pixis = Pixis = Dot Pyxis = Dot | Petra Ral = Petra = Petra Rall
-Oluo Bozado = Oluo = Auruo Bossard = Auruo | Eld Jinn = Eld = Eld Gin | Gunther Schultz = Gunther | Mike Zacharias = Mike = Miche Zacharius = Miche
-Moblit Berner = Moblit | Rod Reiss = Rod | Frieda Reiss = Frieda | Uri Reiss = Uri | Marcel Galliard = Marcel | Eren Kruger = Kruger = Eule | Dina Fritz = Dina
-Willy Tybur = Willy | Yelena = Jelena | Onyankopon | Colt Grice = Colt | Theo Magath = Magath = Theo | Kiyomi Azumabito = Kiyomi | Nile Dok = Nile = Nile Dawk
-Hitch Dreyse = Hitch | Marlo Freudenberg = Marlo = Marlowe Freudenberg = Marlowe | Faye Jäger = Faye = Faye Yeager | Kaya | Niccolo | Tom Ksaver = Ksaver = Tom Xaver = Tom
-Deep Cut: Darius Zackly = Zackly = Dhalis Zachary = Zachary = Darius = Dhalis | Nick = Pastor Nick | Dimo Reeves = Dimo | Flegel Reeves = Flegel | Rico Brzenska = Rico | Ian Dietrich = Ian
-Mitabi Jarnach = Mitabi | Nanaba | Gelgar | Lynne | Henning | Thomas Wagner = Thomas | Mina Carolina = Mina | Samuel Linke-Jackson = Samuel | Udo | Zofia
-Lara Tybur = Kriegshammertitan = Lara | Louise | Djel Sannes = Sannes = Djel | Karl Fritz = Karl | Traute Caven = Traute = Caven = Traute Carven | Furlan Church = Furlan | Isabel Magnolia = Isabel
-Kuchel Ackerman = Kuchel | Ilse Langnar = Ilse | Franz Kefka = Franz | Hannah Diament = Hannah | Karina Braun = Karina | Artur Blouse = Artur | Varis | Dita Ness = Ness = Dita
-Daz | Surma | Moses Braun = Moses
-One in a Krillion: Nac Tias = Nack Tius = Nack = Nac | Kitz Weilman = Kitz | Ramzi | Halil | Holger | Wim | Luke Siss = Luke | Sergeant Gross = Gross | Hugo
+## Nenne ein Säugetier, das wild in Deutschland lebt
+Hinweis: Auch eingewanderte Arten und Gäste in Nord- und Ostsee
+Plankton: Reh | Fuchs = Rotfuchs | Wildschwein | Hase = Feldhase | Wolf | Igel = Braunbrustigel | Eichhörnchen
+Too Clever: Dachs = Europäischer Dachs | Maus | Hirsch = Rothirsch = Rotwild | Biber | Ratte = Wanderratte | Waschbär | Kaninchen = Wildkaninchen
+Schooler: Marder = Baummarder | Luchs | Fledermaus | Maulwurf | Wildkatze = Europäische Wildkatze | Fischotter = Otter | Seehund | Kegelrobbe = Robbe | Hamster = Feldhamster | Schweinswal
+Gämse = Gams | Steinbock = Alpensteinbock | Murmeltier = Alpenmurmeltier | Damhirsch = Damwild | Wiesel | Hermelin | Marderhund
+Rare: Steinmarder = Hausmarder | Iltis = Waldiltis | Mauswiesel | Mink = Amerikanischer Nerz | Nutria = Biberratte = Sumpfbiber | Bisamratte = Bisam | Siebenschläfer | Haselmaus | Gartenschläfer
+Baumschläfer | Feldmaus | Wühlmaus | Hausmaus | Waldmaus | Gelbhalsmaus | Rötelmaus | Spitzmaus | Hausratte | Schneehase | Elch | Wisent | Mufflon = Muffelwild | Sikahirsch = Sikawild | Goldschakal
+Braunbär = Bär | Europäischer Nerz = Nerz | Großes Mausohr = Mausohr | Zwergfledermaus | Großer Abendsegler = Abendsegler | Braunes Langohr = Langohrfledermaus | Wasserfledermaus | Schermaus | Zwergmaus
+Kleine Hufeisennase = Hufeisennase | Delfin = Delphin = Großer Tümmler
+Deep Cut: Brandmaus | Erdmaus | Kurzohrmaus | Schneemaus | Sumpfmaus = Nordische Wühlmaus | Birkenmaus = Waldbirkenmaus | Alpenspitzmaus | Hausspitzmaus | Feldspitzmaus | Gartenspitzmaus
+Waldspitzmaus | Zwergspitzmaus | Wasserspitzmaus | Sumpfspitzmaus | Schabrackenspitzmaus | Ährenmaus | Ziesel = Europäischer Ziesel | Große Hufeisennase | Breitflügelfledermaus
+Zweifarbfledermaus | Rauhautfledermaus = Rauhhautfledermaus | Mückenfledermaus | Weißrandfledermaus | Kleiner Abendsegler = Kleinabendsegler | Graues Langohr | Mopsfledermaus | Bechsteinfledermaus
+Fransenfledermaus | Teichfledermaus | Große Bartfledermaus = Brandtfledermaus | Kleine Bartfledermaus = Bartfledermaus | Nymphenfledermaus | Wimperfledermaus | Nordfledermaus | Ringelrobbe
+Weißseitendelfin | Weißschnauzendelfin | Buckelwal | Pottwal | Zwergwal | Finnwal
+One in a Krillion: Bayerische Kleinwühlmaus = Bayerische Kurzohrmaus | Alpenwaldmaus | Alpenfledermaus
+Burunduk = Sibirisches Streifenhörnchen = Streifenhörnchen | Chinesischer Muntjak = Muntjak | Sattelrobbe | Klappmütze | Bartrobbe | Walross
 
 ## Nenne ein chemisches Element
 Hinweis: Name oder Symbol
@@ -1660,20 +1552,20 @@ Konstantin III. = Constantin III. | Jovinus | Pescennius Niger | Clodius Albinus
 Domitius Alexander | Uranius Antoninus | Avidius Cassius | Vaballathus | Aureolus | Silvanus | Flavius Victor | Proculus | Bonosus | Saturninus
 Jotapianus | Pacatianus | Silbannacus
 
-## Nenne eine spielbare Figur aus Super Smash Bros.
-Hinweis: Alle Teile der Reihe, deutsche oder englische Namen
-Plankton: Mario | Link | Pikachu | Donkey Kong = DK | Kirby | Luigi | Yoshi | Bowser
-Too Clever: Zelda | Peach | Sonic | Samus = Samus Aran | Fox = Fox McCloud | Captain Falcon | Pac-Man | Glurak = Charizard
-Schooler: Ness | Pummeluff = Jigglypuff | Mewtu = Mewtwo | Ganondorf = Ganon | Falco | Marth | Roy | Ike | Meta Knight | Pit | Wario | Snake = Solid Snake | Diddy Kong
-Lucario | Cloud = Cloud Strife | Ryu | Mega Man | Bayonetta | Joker | Steve = Alex | Sephiroth | Sora | Inkling | Daisy | Sheik = Shiek | Toon-Link
-Junger Link = Young Link | Mr. Game & Watch | Ice Climbers = Popo = Nana
-Rare: Dr. Mario | Pichu | Lucas | König Dedede = King Dedede | Captain Olimar = Olimar = Alph | R.O.B. | Wolf = Wolf O’Donnell | Bewohner = Villager
-Wii-Fit-Trainerin = Wii Fit Trainer | Rosalina & Luma = Rosalina | Little Mac | Quajutsu = Greninja | Palutena | Robin = Daraen | Shulk | Bowser Jr. = Koopalings
-Ken = Ken Masters | Simon = Simon Belmont | King K. Rool | Melinda = Isabelle | Fuegro = Incineroar | Piranha-Pflanze = Piranha Plant | Held = Hero
-Banjo & Kazooie = Banjo | Terry = Terry Bogard | Pyra | Mythra | Kazuya = Kazuya Mishima | Pokémon-Trainer | Schiggy = Squirtle | Bisaknosp = Ivysaur | Zero Suit Samus
-Ridley | Lucina | Mii-Boxer = Mii Brawler | Mii-Schwertkämpfer = Mii Swordfighter | Mii-Schütze = Mii Gunner
-Deep Cut: Min Min | Chrom | Richter = Richter Belmont | Byleth
-One in a Krillion: Finsterer Pit = Dark Pit | Corrin | Duck Hunt = Duck-Hunt-Duo | Dark Samus
+## Nenne einen Verein, der in der Fußball-Bundesliga der Männer gespielt hat
+Hinweis: Seit 1963, Stand Saison 2026/27
+Plankton: FC Bayern München = Bayern München = Bayern = FC Bayern | Borussia Dortmund = BVB = Dortmund | FC Schalke 04 = Schalke = Schalke 04 = S04 | Werder Bremen = Bremen = Werder = SV Werder Bremen | Hamburger SV = HSV = Hamburg
+Too Clever: 1. FC Köln = Köln = FC Köln = Effzeh | Bayer 04 Leverkusen = Bayer Leverkusen = Leverkusen | Eintracht Frankfurt = Frankfurt = SGE | VfB Stuttgart = Stuttgart = VfB | Borussia Mönchengladbach = Gladbach = Mönchengladbach | RB Leipzig = Leipzig = Rasenballsport Leipzig = RBL
+Schooler: VfL Wolfsburg = Wolfsburg | FC St. Pauli = St. Pauli = Sankt Pauli | Hertha BSC = Hertha = Hertha BSC Berlin = BSC | 1. FC Union Berlin = Union Berlin = Union | SC Freiburg = Freiburg
+Hannover 96 = Hannover = 96 | 1. FSV Mainz 05 = Mainz 05 = Mainz | FC Augsburg = Augsburg = FCA | TSG Hoffenheim = Hoffenheim = TSG 1899 Hoffenheim = 1899 Hoffenheim | 1. FC Kaiserslautern = Kaiserslautern = Lautern = FCK
+1. FC Nürnberg = Nürnberg = Der Club | VfL Bochum = Bochum | Fortuna Düsseldorf = Düsseldorf | Arminia Bielefeld = Bielefeld
+Rare: Karlsruher SC = Karlsruhe = KSC | MSV Duisburg = Duisburg = Meidericher SV | TSV 1860 München = 1860 München = Sechzig = 1860 = TSV 1860 | Hansa Rostock = Rostock = FC Hansa Rostock | Eintracht Braunschweig = Braunschweig = BTSV
+SV Darmstadt 98 = Darmstadt = Darmstadt 98 | 1. FC Heidenheim = Heidenheim | Holstein Kiel = Kiel = KSV Holstein | SpVgg Greuther Fürth = Greuther Fürth = Fürth | SC Paderborn 07 = Paderborn = SC Paderborn
+FC Ingolstadt 04 = Ingolstadt = FC Ingolstadt | Energie Cottbus = Cottbus = FC Energie Cottbus | Dynamo Dresden = Dresden = SG Dynamo Dresden | SV Elversberg = Elversberg = SV 07 Elversberg | Alemannia Aachen = Aachen
+Deep Cut: Rot-Weiss Essen = Essen = RWE | Kickers Offenbach = Offenbach = OFC | KFC Uerdingen 05 = Uerdingen = Bayer 05 Uerdingen = Bayer Uerdingen = KFC Uerdingen | SV Waldhof Mannheim = Waldhof Mannheim = Mannheim = Waldhof
+1. FC Saarbrücken = Saarbrücken | SpVgg Unterhaching = Unterhaching = Haching | SC Preußen Münster = Preußen Münster = Münster | Rot-Weiß Oberhausen = Oberhausen = RWO | SSV Ulm 1846 = Ulm = SSV Ulm | Stuttgarter Kickers
+One in a Krillion: Tasmania 1900 Berlin = Tasmania Berlin = Tasmania | Tennis Borussia Berlin = Tennis Borussia = TeBe | Blau-Weiß 90 Berlin = Blau-Weiß 90 = Blau-Weiß Berlin | SC Fortuna Köln = Fortuna Köln | Wuppertaler SV = Wuppertal
+SG Wattenscheid 09 = Wattenscheid = Wattenscheid 09 | FC 08 Homburg = Homburg = FC Homburg | Borussia Neunkirchen = Neunkirchen | VfB Leipzig = Lok Leipzig = Lokomotive Leipzig
 
 # Satz 9
 
@@ -1798,21 +1690,20 @@ Vatikanstadt = Vatikan = Vatican City | San Marino | Andorra la Vella | Ankara |
 Deep Cut: Podgorica | Chișinău = Kischinau = Kischinew | Nikosia = Nicosia | Tiflis = Tbilissi = Tbilisi | Baku
 One in a Krillion: Eriwan = Jerewan = Yerevan | Astana = Nur-Sultan
 
-## Nenne eine Figur aus Death Note
-Hinweis: Manga, Anime, Romane oder Realverfilmungen
-Plankton: Light Yagami = Light = Kira = Raito Yagami = Yagami Light | L = L Lawliet = Lawliet = Ryuzaki = Hideki Ryuga | Ryuk = Ryuuk | Misa Amane = Misa = Misa-Misa
-Too Clever: Near = Nate River | Mello = Mihael Keehl | Watari = Quillsh Wammy | Rem | Soichiro Yagami = Soichiro
-Schooler: Teru Mikami = Mikami | Touta Matsuda = Matsuda = Tota Matsuda | Sayu Yagami = Sayu | Kiyomi Takada = Takada | Naomi Misora = Misora
-Raye Penber = Ray Penber = Raye Penbar | Matt = Mail Jeevas | Shuichi Aizawa = Shuichi
-Rare: Kanzo Mogi = Mogi | Hirokazu Ukita = Ukita | Sachiko Yagami = Sachiko | Aiber = Thierry Morello | Wedy = Merrie Kenwood | Kyosuke Higuchi = Higuchi
-Stephen Gevanni = Gevanni = Stephen Loud | Anthony Rester = Rester = Anthony Carter | Halle Lidner = Hal Lidner = Lidner = Halle Bullook | Hideki Ide = Ide | Sidoh = Sido
-Gelus = Jealous | Lind L. Tailor | Hitoshi Demegawa = Demegawa | Beyond Birthday
-Deep Cut: Reiji Namikawa = Namikawa | Shingo Mido = Mido | Rod Ross | Roger Ruvie = Roger | Masahiko Kida = Kida | Takeshi Ooi = Ooi | Suguru Shimura = Shimura
-Eiichi Takahashi = Takahashi | Arayoshi Hatori = Hatori | Kiichiro Osoreda = Osoreda | Kurou Otoharada = Otoharada | Takuo Shibuimaru = Shibuimaru
-David Hoope = David Hoopes | George Sairas = Sairas | Steve Mason | Minoru Tanaka = a-Kira | Taro Kagami | Linda | König der Todesgötter = King of Death
-One in a Krillion: Jack Neylon = Kal Snydar | Armonia Justin Beyondormason = Justin = Armonia Justin | Nu | Midora | Daril Ghiroza | Gukku | Zellogi
-Kinddara Guivelostain | Deridovely | Calikarcha | C-Kira | John McEnroe | Koreyoshi Kitamura = Kitamura | Ill Ratt | Eriko Aizawa = Eriko | Yumi Aizawa = Yumi
-Matsushiro Nakaokaji = Matsushiro | Kanichi Takimura | Arma | Bepo
+## Nenne einen Knochen des Menschen
+Hinweis: Deutsch oder mit Fachnamen, auch Gruppen wie die Rippen
+Plankton: Schädel = Schädelknochen | Rippen = Rippe | Oberschenkelknochen = Femur = Oberschenkel | Schulterblatt = Scapula | Schienbein = Tibia | Elle = Ulna | Speiche = Radius
+Too Clever: Schlüsselbein = Clavicula | Wadenbein = Fibula | Kniescheibe = Patella | Oberarmknochen = Humerus = Oberarm | Becken = Beckenknochen | Unterkiefer = Mandibula = Kiefer = Kieferknochen
+Schooler: Brustbein = Sternum | Steißbein = Os coccygis | Wirbel = Wirbelsäule | Kreuzbein = Os sacrum = Sacrum | Fersenbein = Calcaneus = Ferse | Oberkiefer = Maxilla
+Jochbein = Os zygomaticum = Wangenknochen = Wangenbein | Nasenbein = Os nasale | Hüftbein = Hüftknochen = Os coxae | Fingerknochen = Phalanx = Fingerglied = Finger | Zehenknochen = Zehenglied = Zehen
+Stirnbein = Os frontale | Halswirbel | Lendenwirbel | Brustwirbel
+Rare: Hammer = Malleus | Amboss = Incus | Steigbügel = Stapes | Mittelhandknochen = Mittelhand = Metacarpus | Mittelfußknochen = Mittelfuß = Metatarsus | Handwurzelknochen = Handwurzel = Carpus
+Fußwurzelknochen = Fußwurzel = Tarsus | Sprungbein = Talus | Darmbein = Os ilium | Sitzbein = Os ischii | Schambein = Os pubis | Scheitelbein = Os parietale | Schläfenbein = Os temporale
+Hinterhauptbein = Hinterhauptsbein = Os occipitale | Atlas = Erster Halswirbel | Axis = Zweiter Halswirbel | Zungenbein = Os hyoideum | Kahnbein = Os scaphoideum = Os naviculare
+Deep Cut: Keilbein = Os sphenoidale | Siebbein = Os ethmoidale | Gaumenbein = Os palatinum | Tränenbein = Os lacrimale | Pflugscharbein = Vomer | Mondbein = Os lunatum | Dreiecksbein = Os triquetrum
+Erbsenbein = Os pisiforme | Kopfbein = Os capitatum | Hakenbein = Os hamatum | Würfelbein = Os cuboideum | Sesambein = Os sesamoideum
+One in a Krillion: Untere Nasenmuschel = Nasenmuschel = Concha nasalis inferior | Großes Vieleckbein = Os trapezium | Kleines Vieleckbein = Os trapezoideum | Inneres Keilbein = Os cuneiforme mediale
+Mittleres Keilbein = Os cuneiforme intermedium | Äußeres Keilbein = Os cuneiforme laterale | Siebter Halswirbel = Vertebra prominens | Fabella
 
 # Satz 10
 
@@ -1835,16 +1726,27 @@ One in a Krillion: Surgito | Aberto | Alarte Ascendare | Aqua Eructo | Baubillio
 Entomorphis | Epoximise | Flintifors | Fulgari | Harmonia Nectere Passus | Herbifors | Inanimatus Conjurus | Multicorfors | Mutatio Skullus | Papyrus Reparo
 Redactum Skullus | Reparifarge | Reparifors | Slugulus Eructo | Appare Vestigium | Amato Animo Animato Animagus | Oscausi | Pullus | Magicus Extremos | Finestra
 
-## Nenne eine Figur aus Frieren
-Hinweis: Manga oder Anime „Frieren – Nach dem Ende der Reise“
-Plankton: Frieren | Fern | Stark | Himmel
-Too Clever: Heiter | Eisen | Aura = Aura die Guillotine | Serie | Flamme
-Schooler: Sein | Übel | Denken | Kanne | Lawine | Dämonenkönig = Demon King | Land | Qual | Methode | Wirbel | Macht = Macht aus El Dorado | Sense | Genau
-Rare: Lügner | Linie | Draht | Graf Granat = Granat | Kraft | Ehre | Scharf | Richter | Laufen | Edel | Blei | Dünste | Ton | Lernen | Falsch | Revolte | Solitär
-Held des Südens = Hero of the South | Göttin der Schöpfung = Göttin = Goddess of Creation | Lektüre | Glück
-Deep Cut: Länge | Kreis = Gorilla | Schlacht | Böse | Grausam | Tot | Voll | Rivale | Milliarde | Iris | Wolf | Löwe | Kanone | Neu | Weg | Graf Dach = Dach | Minus
-One in a Krillion: Lager | Grau | Fräse | Lehrer | Schritt | Routine | Clematis | Lore | Wehrlos = Walross | Gazelle | Radaal = Radar | Ewig = Ewig der Weise | Zart | Stoltz | Orden
-Gabel | Fass | Lineal | Kiesel | Wahrheit
+## Nenne einen Fluss in Deutschland
+Hinweis: Auch Flüsse, die nur ein Stück durch Deutschland fließen
+Plankton: Rhein = Rhine | Elbe | Donau = Danube | Main | Weser | Spree
+Too Clever: Mosel | Oder | Isar | Neckar | Ems | Havel
+Schooler: Ruhr | Saale | Inn | Lahn | Fulda | Werra | Lech | Neiße = Lausitzer Neiße | Saar | Aller | Leine | Lippe | Sieg | Ahr | Wupper | Mulde | Iller | Altmühl | Regen | Tauber | Nahe | Trave | Eider
+Rare: Unstrut | Oker | Innerste | Hunte | Hase | Peene | Warnow | Schwarze Elster = Elster | Weiße Elster | Naab | Salzach | Erft | Rur | Niers | Eder | Diemel | Kocher | Jagst | Enz | Murg | Kinzig | Dreisam
+Pegnitz | Regnitz | Rednitz | Wörnitz | Isen | Amper | Würm | Loisach | Mangfall | Ilz | Vils | Ilm | Bode | Ilmenau | Alster | Bille | Stör | Oste | Wümme | Lesum | Jade | Leda | Jümme | Vechte | Schlei | Uecker
+Dahme | Panke | Nidda | Nidder | Wied | Sauer = Sûre | Our | Kyll | Lenne | Volme | Möhne | Agger | Emscher | Nuthe | Schwentine | Recknitz | Zschopau | Pleiße | Blau | Brenz | Rems | Fils | Murr | Wiese
+Deep Cut: Rezat = Fränkische Rezat | Schwäbische Rezat | Fränkische Saale | Sinn | Itz | Rodach | Aisch | Wiesent | Aurach | Schwabach | Zenn | Zusam | Paar | Mindel | Günz | Schmutter | Wertach | Ammer | Abens | Laber
+Große Laber = Große Laaber | Rott | Alz | Traun | Tiroler Achen | Saalach | Weißer Regen | Schwarzer Regen | Chamb | Schwarzach | Fichtelnaab | Waldnaab | Haidenaab | Radolfzeller Aach = Aach | Schussen | Argen | Wutach
+Elz | Schutter | Rench | Acher | Alb | Pfinz | Queich | Lauter = Wieslauter | Glan | Alsenz | Selz | Nied | Blies | Prims | Ruwer | Lieser | Salm | Nette | Schwalm | Ohm | Dill | Aar | Weil | Wetter | Usa | Haune
+Ulster | Felda | Hörsel | Nesse | Gera | Apfelstädt | Helme | Wipper | Zorge | Selke | Holtemme | Ecker | Radau | Sieber | Rhume | Söse | Ilme | Schwülme | Bever | Nethe | Emmer | Humme | Werre | Else | Große Aue
+Örtze | Böhme | Lachte | Fuhse | Schunter | Wietze | Luhe | Seeve | Este | Schwinge | Medem | Geeste | Delme | Ochtum | Soeste | Haaren | Dinkel | Berkel | Issel | Bocholter Aa = Aa | Stever | Werse
+Alme | Röhr | Bigge | Hönne | Ennepe | Dhünn | Sülz | Bröl | Heller | Nister | Inde | Vichtbach | Urft | Olef | Kall | Swist | Dosse | Rhin | Löcknitz | Stepenitz | Elde | Sude | Jeetzel | Milde = Biese
+Aland | Tanger | Ohre | Ihle | Plane | Buckau | Nieplitz | Finow | Welse | Randow | Tollense | Trebel | Barthe | Ryck | Nebel | Mildenitz | Wakenitz | Stecknitz | Treene | Sorge | Miele | Krückau | Pinnau
+Große Röder = Röder | Pulsnitz | Kleine Spree | Malxe | Wesenitz | Weißeritz | Triebisch | Müglitz | Gottleuba | Flöha | Chemnitz | Freiberger Mulde | Zwickauer Mulde | Schwarzwasser | Göltzsch | Parthe | Wyhra | Luppe
+One in a Krillion: Harle | Lauchert | Schmeie | Große Lauter | Bära | Prim | Eschach | Glatt | Nagold | Eyach | Starzel | Steinlach | Echaz | Erms | Aich | Körsch | Zaber | Lein | Elsenz | Bottwar | Bühler | Ohrn | Brettach | Sall | Eger
+Kessel | Egau | Kammel | Roth | Biber | Leibi | Zwiefalter Aach | Friedberger Ach | Glonn | Maisach | Sempt | Attel | Leitzach | Prien | Sur | Götzinger Achen | Kollbach | Bina | Wolfach | Gaißa | Erlau
+Ortenburger Wolfach | Schlichem | Oos | Sulm | Schefflenz | Mud | Mümling | Gersprenz | Modau | Weschnitz | Speyerbach | Isenach | Pfrimm | Wiesbach | Appelbach | Hahnenbach | Dhron | Elzbach | Brohlbach | Vinxtbach
+Gelbach | Dörsbach | Mühlbach | Perf | Wohra | Twiste | Warme | Efze | Orke | Itter | Nuhne | Schlitz | Lüder | Fliede | Streu | Brend | Lauer | Thulba | Schondra | Milz | Steinach | Schleuse | Hasel | Schwarza | Loquitz | Orla | Roda
+Wethau | Rippach | Fuhne | Taube | Rossel | Schweinitzer Fließ | Kremitz | Berste | Wudritz | Schlaube | Oelse | Erpe | Wuhle | Tegeler Fließ | Briese
 
 ## Nenne eine Trägerrakete
 Hinweis: Rakete, die ins All fliegt oder dafür gebaut wurde, auch historische und geplante
@@ -1900,31 +1802,31 @@ One in a Krillion: Oca = Knolliger Sauerklee | Ulluco = Ulluku | Mashua = Knolli
 Rapunzel-Glockenblume | Straucherbse | Helmbohne | Goabohne = Flügelbohne | Mönchsbart = Barba di Frate = Agretti | Kaktusblätter = Nopales
 Ägyptische Zwiebel = Etagenzwiebel | Urdbohne | Tepary-Bohne | Schlangenhaargurke | Mexikanische Minigurke = Melothria | Inkagurke = Korila
 
-## Nenne eine Schachvariante
-Hinweis: Eigene Regeln, Bretter oder Bedenkzeiten, auch historische und asiatische Formen
-Plankton: Chess960 = Fischer-Random = Fischer-Schach = Freestyle-Schach = Freestyle Chess | Blitzschach = Blitz | Tandemschach = Tandem = Bughouse = Bughouse Chess
-Räuberschach = Schlagschach = Antichess = Fressschach
-Too Clever: Dreierschach = Schach zu dritt = Drei-Personen-Schach | Vierschach = Viererschach = 4-Spieler-Schach | Atomschach = Atomic Chess = Atomic | King of the Hill
-Bulletschach = Bullet | Blindschach
-Schooler: Shōgi = Japanisches Schach | Xiangqi = Chinesisches Schach | Crazyhouse = Einsetzschach | 3D-Schach = Dreidimensionales Schach = Raumschach
-Schnellschach = Rapid | Duck Chess = Entenschach | Dreimal-Schach = Three-Check = Drei-Schach | Horde = Horde Chess | Fog of War = Dark Chess = Nebel des Krieges
-Schachboxen | Kriegsspiel = Kriegspiel | Hexagonales Schach = Hexagonalschach = Sechseckschach
-Rare: Chaturanga | Schatrandsch = Shatranj | Racing Kings | Janggi = Koreanisches Schach | Makruk = Thai-Schach = Thailändisches Schach
-Capablanca-Schach = Capablanca Chess | Zylinderschach | Marseiller Schach = Doppelzugschach = Marseillais Chess | Alice-Schach = Alice Chess | Circe = Circe-Schach
-5D Chess With Multiverse Time Travel = 5D-Schach = 5D Chess | Torpedo-Schach = Torpedo Chess | Schach ohne Rochade = No-Castling Chess | Fernschach | Simultanschach
-Hand and Brain = Hand und Hirn | Bauernschach | Quantenschach = Quantum Chess | Paco Ŝako | Fußballschach | Koalitionsschach = Bündnisschach | Würfelschach
-Deep Cut: Sittuyin = Birmanisches Schach | Chu-Shōgi | Courierschach = Kurierschach | Tamerlan-Schach = Timur-Schach = Tamerlane Chess | Chaturaji
-Grand Chess | Das Große Schach = Großes Schach | Gothic Chess | Janus-Schach | Seirawan-Schach = Seirawan Chess = S-Chess | Avalanche Chess = Lawinenschach | Berolina-Schach
-Minischach = Minichess | Los-Alamos-Schach = Los Alamos Chess | Knightmate | Extinction Chess | Dunsanys Schach = Dunsany’s Chess | Baroque Chess = Ultima
-Chess with Different Armies | Placement Chess = Benkö-Schach = Pre-Chess | Monster Chess = Monsterschach | Madrasi = Madrasi-Schach | Andernach-Schach
-Wildebeest Chess | Dai-Shōgi | Tori-Shōgi | Minishogi | Omega Chess | Almost Chess | Embassy Chess | Maharadscha | Prestoschach | Beuteschach
-Setzschach | Superschach | Toroidales Schach = Torusschach | Trojanisches Schach | Türkischschach | Vetoschach = Protestschach = Refusal Chess | Zählschach | Rundlauf | Grande Acedrex
-Wehrschach | Kreisschach | Carrera-Schach | Reform-Schach
-One in a Krillion: Tai-Shōgi | Taikyoku-Shōgi | Hiashatar | Shatar = Mongolisches Schach | Senterej = Äthiopisches Schach | Sho-Shōgi | Annan-Shōgi | Dōbutsu-Shōgi
-Kyoto-Shōgi | Tridimensional Chess = Star-Trek-Schach | Jetan = Mars-Schach | Forchess | Beirut Chess | Checkless Chess | Hostage Chess | Rifle Chess
-Kung-Fu Chess | Masonic Chess | Triangular Chess | Cubic Chess | Millennium 3D Chess | Parallel Worlds Chess | Congo | Apocalypse | Dragonchess | Arimaa
-Müllschach = Wühlschach | Münzenschach = Pfennigschach | Taschenspringerschach | Rautenschach = Diamond Chess | Konsul-Schach | Libellenschach | Oktagonalschach
-Russisches Festungsschach | Schach dem Schlaukopf | Schach-80 | Massenschach | Gerlinger Reformationsschach
+## Nenne eine Blume
+Hinweis: Auch Wildblumen, Zimmerpflanzen und blühende Sträucher
+Plankton: Rose | Tulpe | Sonnenblume | Gänseblümchen | Nelke | Lilie | Löwenzahn = Pusteblume
+Too Clever: Orchidee | Narzisse = Osterglocke | Krokus | Schneeglöckchen | Veilchen | Mohn = Mohnblume = Klatschmohn
+Schooler: Lavendel | Vergissmeinnicht | Hyazinthe | Primel = Schlüsselblume | Stiefmütterchen | Chrysantheme | Geranie = Pelargonie | Dahlie | Gerbera | Hortensie | Pfingstrose = Päonie | Margerite
+Kornblume | Maiglöckchen | Aster | Seerose | Petunie | Iris = Schwertlilie | Edelweiß | Enzian | Klee = Kleeblüte | Distel | Alpenveilchen | Amaryllis = Ritterstern | Glockenblume | Butterblume = Hahnenfuß
+Rare: Kaktus = Kaktusblüte | Raps | Anemone = Buschwindröschen | Freesie | Gladiole | Ranunkel | Ringelblume = Calendula | Kamille | Hibiskus = Eibisch | Magnolie | Flieder | Oleander | Azalee | Rhododendron | Fuchsie | Begonie
+Fleißiges Lieschen | Tagetes = Studentenblume | Zinnie | Cosmea = Schmuckkörbchen | Rittersporn | Eisenhut | Fingerhut | Stockrose | Malve | Löwenmäulchen | Akelei | Phlox = Flammenblume | Lupine | Sonnenhut = Echinacea
+Christrose = Schneerose = Nieswurz | Weihnachtsstern | Usambaraveilchen | Lotus = Lotusblume | Calla | Anthurie = Flamingoblume | Strelitzie = Paradiesvogelblume | Kapuzinerkresse | Hornveilchen | Traubenhyazinthe
+Märzenbecher | Winterling | Blaustern = Scilla | Schachbrettblume | Kaiserkrone | Allium = Zierlauch | Herbstzeitlose | Montbretie | Taglilie | Einblatt | Jasmin | Clematis = Waldrebe | Forsythie
+Glyzinie = Blauregen | Bougainvillea | Passionsblume | Wicke = Duftwicke | Bartnelke | Schleierkraut | Heidekraut = Erika = Heide = Besenheide | Alpenrose | Arnika | Johanniskraut | Schafgarbe | Sumpfdotterblume
+Trollblume | Leberblümchen | Lerchensporn | Wiesenschaumkraut | Springkraut | Tränendes Herz = Herzblume | Elfenspiegel | Männertreu = Lobelie | Verbene = Eisenkraut | Portulakröschen | Mittagsblume | Hauswurz
+Deep Cut: Alstroemerie = Inkalilie | Nerine | Eustoma = Prärieenzian = Lisianthus | Protea | Kängurupfote | Zistrose | Ballonblume | Kokardenblume | Mädchenauge = Coreopsis | Sonnenbraut | Astilbe = Prachtspiere
+Bergenie | Purpurglöckchen = Heuchera | Funkie = Hosta | Storchschnabel | Nelkenwurz | Frauenmantel | Elfenblume | Fetthenne = Sedum | Steinbrech | Blaukissen | Gänsekresse | Schleifenblume | Mondviole = Silberblatt = Judaspfennig
+Nachtviole | Goldlack | Levkoje | Reseda | Bechermalve | Sommeraster | Strohblume | Kugelamarant | Celosie = Brandschopf | Salbei = Ziersalbei | Indianernessel = Monarde | Katzenminze | Ehrenpreis | Königskerze | Bartfaden
+Gauklerblume | Spinnenblume | Jungfer im Grünen | Adonisröschen | Küchenschelle = Kuhschelle | Diptam | Türkenbund = Türkenbundlilie | Fackellilie | Steppenkerze | Schmucklilie = Agapanthus | Prunkwinde | Trichterwinde
+Schwarzäugige Susanne | Engelstrompete | Wandelröschen | Vanilleblume = Heliotrop | Kapkörbchen | Mittagsgold = Gazanie | Husarenknopf | Zauberglöckchen | Dipladenia = Mandevilla | Frauenschuh | Knabenkraut
+Ragwurz = Bienen-Ragwurz | Phalaenopsis | Cymbidium | Vanda | Klivie | Kamelie | Gardenie | Gloxinie | Drehfrucht | Medinilla | Kalanchoe = Flammendes Käthchen | Sumpfschwertlilie | Wasserhyazinthe | Schwanenblume
+Fieberklee | Wollgras | Kratzdistel | Kugeldistel | Edeldistel = Mannstreu | Karthäusernelke | Lichtnelke = Kuckucks-Lichtnelke | Seifenkraut | Teufelskralle | Acker-Witwenblume = Witwenblume | Skabiose | Wegwarte = Zichorie
+Huflattich | Rainfarn | Beinwell | Lungenkraut | Natternkopf | Borretsch | Taubnessel | Günsel | Gundermann | Augentrost
+One in a Krillion: Titanenwurz | Rafflesie = Rafflesia | Königin der Nacht | Himalaya-Scheinmohn = Blauer Scheinmohn | Tigerblume | Schopflilie | Ruhmeskrone = Gloriosa | Klebschwertel | Zephirblume
+Jakobslilie | Hundszahn = Hundszahnlilie | Dreiblatt = Trillium | Schaublatt = Rodgersie | Krötenlilie | Wachsglocke | Silberkerze | Götterblume | Prachtscharte | Präriekerze | Prachtkerze | Spornblume | Sterndolde
+Schlangenknöterich | Wiesenknopf | Schaumblüte | Moosglöckchen | Siebenstern | Wintergrün | Sonnentau | Fettkraut | Wasserschlauch | Krebsschere | Froschbiss | Igelkolben | Drachenwurz = Schlangenwurz
+Haselwurz | Aronstab | Einbeere | Salomonssiegel | Spargelerbse | Kronwicke | Esparsette | Hauhechel | Ochsenzunge | Hundszunge | Bilsenkraut | Tollkirsche | Stechapfel | Edelgamander | Soldanelle = Alpenglöckchen
+Mannsschild | Himmelsherold | Silberwurz | Aurikel | Bitterwurz = Lewisie | Nemophila = Hainblume | Leinkraut | Lein = Flachs | Sauerklee | Roseneibisch | Puschkinie | Schneestolz = Sternhyazinthe | Milchstern | Affodill | Junkerlilie | Graslilie
 
 ## Nenne ein HTML-Element
 Hinweis: Auch veraltete, ohne spitze Klammern genügt
@@ -1953,22 +1855,30 @@ One in a Krillion: Chester A. Arthur = Arthur | James Buchanan = Buchanan | Fran
 
 # Satz 11
 
-## Nenne einen Ort oder ein Land aus dem Marvel-Universum
-Hinweis: Erfundene Orte, Planeten, Reiche und Dimensionen, Comics oder Filme
-Plankton: Wakanda | Asgard | Avengers Tower = Stark Tower = Avengers-Turm | Titan | Sokovia
-Too Clever: Knowhere = Nirgendwo | Sakaar | Latveria | Xandar | Kamar-Taj | Quantenreich = Quantum Realm | Vormir | Sanctum Sanctorum = New York Sanctum
-Schooler: Genosha | Jotunheim | X-Mansion = Xavier-Institut = Xavier Institute | Krakoa | Savage Land = Wildes Land | K’un-Lun | Madripoor
-Dunkle Dimension = Dark Dimension | Morag | Ego | Hala | Midgard | Baxter Building | Raft = Das Floß | Negative Zone = Negativzone | Atlantis | Westview
-Rare: Nidavellir | Svartalfheim | Vanaheim | Alfheim | Muspelheim | Niflheim | Hel | Spiegeldimension = Mirror Dimension | Astralebene = Astral Plane | Attilan
-Battleworld | Counter-Earth = Gegenerde | Symkaria | Transia | Wundagore = Wundagore Mountain = Mount Wundagore | Contraxia | Zen-Whoberi | Halfworld | Berhert | Talokan
-Ta Lo | Avengers Mansion | Triskelion | Limbo | Muir Island = Muir Isle | Asteroid M | Murderworld | Skrullos | Zenn-La | Shi’ar-Imperium = Shi’ar Empire
-Lamentis-1 = Lamentis | Warrior Falls | Birnin Zana = Goldene Stadt = Golden City | Kyln | Bifröst | New Asgard = Neu-Asgard | Omnipotence City
-Ravencroft = Ravencroft Institute | Mojoworld = Mojoverse
-Deep Cut: Chandilar | Spartax | Utopia | Arakko | Klyntar | Subterranea | Monster Island = Monster Isle | Djalia | Jabari-Land | Otherworld | Weirdworld | Microverse
-Nexus of All Realities = Nexus der Realitäten | Vault | Soul World = Seelenwelt | Lemuria | Olympia | Blue Area of the Moon = Blue Area | Taa II | Avalon | Alkali Lake
-Aladna | Tarnax IV | Nova Roma | Santo Marco | Slorenia | Doomstadt | Seagate Prison = Seagate | Harlem’s Paradise | Azania | Canaan | Niganda | Narobia
-One in a Krillion: Costa Verde | Delvadia | Bodavia | Carnelia | Polemachus | Birnin Azzaria | Birnin T’Chaka | Birnin Djata | Sanctuary II | Aakon | Kymellia
-Bagalia | Boca Caliente
+## Nenne einen Fisch
+Hinweis: Süß- und Salzwasser, auch Aquarienfische, ohne Haie
+Plankton: Lachs | Forelle | Karpfen | Hering = Matjes | Thunfisch | Goldfisch
+Too Clever: Hecht | Aal | Barsch = Flussbarsch | Kabeljau = Dorsch | Makrele | Clownfisch | Piranha
+Schooler: Zander | Wels = Waller | Scholle | Sardine | Sardelle = Anchovis | Seelachs = Köhler | Rotbarsch | Rochen | Seepferdchen | Kugelfisch | Schwertfisch | Heilbutt | Seezunge | Steinbutt | Pangasius | Tilapia
+Dorade = Goldbrasse | Guppy | Koi | Stör | Regenbogenforelle | Bachforelle | Stichling | Wolfsbarsch = Loup de Mer
+Rare: Schleie | Brasse = Brachse = Brachsen | Rotauge = Plötze | Rotfeder | Döbel | Barbe | Karausche | Giebel | Quappe = Rutte | Saibling = Seesaibling | Bachsaibling | Äsche | Huchen | Felchen = Renke = Maräne
+Schellfisch | Seehecht | Flunder | Kliesche | Sprotte | Seeteufel | Rotzunge | Viktoriabarsch = Nilbarsch | Mondfisch | Fliegender Fisch | Drachenfisch | Muräne | Feuerfisch = Rotfeuerfisch | Steinfisch | Doktorfisch
+Kaiserfisch | Falterfisch | Papageifisch | Skalar | Diskus = Diskusfisch | Neon = Neontetra | Kampffisch = Siamesischer Kampffisch | Platy | Schwertträger | Molly = Black Molly | Zitteraal | Lungenfisch
+Quastenflosser | Neunauge | Meeräsche | Seewolf = Steinbeißer | Hornhecht | Aalmutter | Marlin = Blauer Marlin | Barrakuda | Zackenbarsch | Mahi-Mahi = Goldmakrele | Red Snapper = Schnapper | Teufelsrochen = Manta = Mantarochen
+Stechrochen | Zitterrochen | Anglerfisch = Tiefsee-Anglerfisch | Petersfisch | Blauflossen-Thunfisch = Roter Thun | Meerbarbe = Rotbarbe | Meerforelle | Graskarpfen | Silberkarpfen | Zebrafisch = Zebrabärbling
+Deep Cut: Aland = Orfe | Nase | Rapfen = Schied | Ukelei = Laube | Gründling | Elritze | Hasel | Schmerle = Bachschmerle | Schlammpeitzger | Groppe = Mühlkoppe | Moderlieschen | Bitterling | Güster | Zährte | Zope
+Kaulbarsch | Streber | Zingel | Schrätzer | Sonnenbarsch | Forellenbarsch | Schwarzbarsch | Katzenwels = Zwergwels | Marmorkarpfen | Blaubandbärbling | Stint | Finte | Maifisch | Schnäpel | Meerneunauge | Flussneunauge | Bachneunauge
+Sterlet | Hausen = Beluga-Stör | Leng = Lengfisch | Lumb = Brosme | Wittling | Pollack = Steinköhler | Blauer Wittling | Franzosendorsch | Lodde | Sandaal = Tobiasfisch | Glattbutt | Knurrhahn = Roter Knurrhahn | Seehase | Seeskorpion
+Butterfisch | Scheibenbauch | Grundel = Schwarzmundgrundel | Petermännchen | Himmelsgucker | Lippfisch | Putzerlippfisch = Putzerfisch | Schiffshalter | Drückerfisch = Picassodrückerfisch | Feilenfisch | Kofferfisch | Igelfisch
+Fetzenfisch | Seenadel | Schützenfisch | Schlammspringer | Fledermausfisch | Soldatenfisch | Süßlippe | Wimpelfisch | Halfterfisch | Mandarinfisch | Paletten-Doktorfisch | Antennenwels = Ancistrus | Panzerwels | Prachtschmerle
+Fadenfisch | Gurami | Oskar = Pfauenaugenbuntbarsch | Buntbarsch | Schmetterlingsbuntbarsch | Malawibuntbarsch | Roter Neon = Kardinalfisch | Keilfleckbärbling | Sumatrabarbe | Killifisch | Fächerfisch | Bonito | Wahoo | Cobia | Königsmakrele
+Adlerfisch | Umberfisch | Zahnbrasse | Meerbrasse = Rotbrasse | Tarpun = Tarpon | Arapaima | Arowana = Gabelbart | Knochenhecht = Alligatorhecht | Schlammfisch = Kahlhecht | Löffelstör | Viperfisch | Beilfisch = Silberbeilfisch
+Laternenfisch | Pelikanaal | Riemenfisch | Schwarzer Heilbutt | Conger = Meeraal | Sägerochen = Sägefisch | Nagelrochen | Seeratte = Chimäre = Seekatze | Schleimaal = Inger | Messerfisch
+One in a Krillion: Blobfisch | Fangzahnfisch | Schwarzer Schlinger | Dreibeinfisch | Gespensterfisch | Schwarzer Drachenfisch | Sackmaul | Eisfisch = Krokodileisfisch | Antarktisdorsch | Schwarzer Seehecht
+Granatbarsch = Kaiserbarsch | Hoki = Blauer Seehecht | Degenfisch = Schwarzer Degenfisch | Strumpfbandfisch | Opah = Gotteslachs | Louvar | Schlangenmakrele | Ölfisch | Buttermakrele | Flösselhecht | Flösselaal
+Elefantenrüsselfisch | Elefantenfisch | Nilhecht | Zitterwels | Glaswels | Candiru | Tigersalmler | Payara | Pacu | Tambaqui | Blinder Höhlensalmler | Vieraugenfisch | Mosquitofisch = Koboldkärpfling | Schlangenkopffisch
+Kletterfisch | Hechtling | Hundsfisch | Perlfisch | Mairenke = Seelaube | Strömer | Steingreßling | Frauennerfling | Sichling = Ziege | Seedrachen = Kleiner Fetzenfisch | Geisterpfeifenfisch | Trompetenfisch
+Flötenfisch | Schnepfenfisch | Rasiermesserfisch | Krokodilfisch | Schaukelfisch | Krötenfisch | Leierfisch | Stachelmakrele | Lotsenfisch | Riffbarsch | Fahnenbarsch | Büschelbarsch | Totoaba | Milchfisch
 
 ## Nenne ein Kind des Zeus
 Hinweis: Göttlich oder sterblich, eine antike Überlieferung genügt
@@ -2029,36 +1939,21 @@ Pfostenstecker = Wannenstecker | OCuLink | DIN 41612 | LSA = LSA-Plus = LSA-Leis
 One in a Krillion: VHDCI | 13W3 | EVC = Enhanced Video Connector | Plug and Display = P&D | HDI-45 | AAUI | GeoPort | ADAT | LEMO | DIN 56905 | SMP | F-SMA = SMA 905
 LX.5 | VF-45 = Volition | MU-Stecker | ExpressCard | PC Card = PCMCIA | VESA Local Bus = VLB | Micro Channel = MCA | NuBus
 
-## Nenne ein Reptil der Urzeit, das kein Dinosaurier war
-Hinweis: Flugsaurier, Meeressaurier, Krokodilverwandte und andere, die Gattung zählt
-Plankton: Pteranodon | Mosasaurus = Mosasaurier | Pterodactylus = Pterodaktylus = Pterodactyl | Plesiosaurus = Plesiosaurier
-Ichthyosaurus = Ichthyosaurier = Fischsaurier
-Too Clever: Quetzalcoatlus | Titanoboa | Liopleurodon | Elasmosaurus | Sarcosuchus
-Schooler: Dimorphodon | Rhamphorhynchus | Deinosuchus | Kronosaurus | Archelon | Tylosaurus | Postosuchus | Megalania = Varanus priscus | Nothosaurus | Tanystropheus
-Shonisaurus | Placodus
-Rare: Ophthalmosaurus | Tapejara | Tropeognathus | Dsungaripterus | Ornithocheirus | Hatzegopteryx | Nyctosaurus | Eudimorphodon | Pterodaustro | Anhanguera | Pliosaurus
-Cymbospondylus | Temnodontosaurus | Stenopterygius | Mixosaurus | Ichthyotitan | Henodus | Mesosaurus | Euparkeria | Longisquama | Sharovipteryx | Coelurosauravus
-Desmatosuchus | Ornithosuchus | Rutiodon | Prestosuchus | Saurosuchus | Protosuchus | Purussaurus | Kaprosuchus | Platecarpus | Clidastes | Globidens | Plotosaurus
-Hainosaurus | Proganochelys | Protostega | Carbonemys | Scutosaurus | Pareiasaurus | Hylonomus | Proterosuchus | Erythrosuchus | Hyperodapedon | Champsosaurus
-Dakosaurus | Metriorhynchus | Trinacromerum | Rhomaleosaurus | Stupendemys | Meiolania | Pachyrhachis | Najash
-Deep Cut: Arambourgiania | Germanodactylus | Ctenochasma | Gnathosaurus | Scaphognathus | Sordes | Anurognathus | Jeholopterus | Batrachognathus | Preondactylus
-Peteinosaurus | Caviramus | Darwinopterus | Dorygnathus | Campylognathoides | Tupandactylus | Tupuxuara | Thalassodromeus | Zhejiangopterus | Istiodactylus
-Coloborhynchus | Ludodactylus | Cearadactylus | Nemicolopterus | Cycnorhamphus | Dolichorhynchops | Polycotylus | Cryptoclidus | Muraenosaurus | Thalassomedon
-Styxosaurus | Albertonectes | Attenborosaurus | Brachauchenius | Megacephalosaurus | Peloneustes | Simolestes | Macroplata | Hydrotherosaurus | Futabasaurus | Pistosaurus
-Lariosaurus | Neusticosaurus | Pachypleurosaurus | Ceresiosaurus | Cyamodus | Psephoderma | Atopodentatus | Askeptosaurus | Thalattosaurus | Hupehsuchus | Grippia
-Utatsusaurus | Californosaurus | Eurhinosaurus | Excalibosaurus | Leptonectes | Platypterygius | Shastasaurus | Guizhouichthyosaurus | Himalayasaurus | Besanosaurus
-Prognathodon | Halisaurus | Plioplatecarpus | Dallasaurus | Aigialosaurus | Dolichosaurus | Geosaurus | Cricosaurus | Steneosaurus | Teleosaurus | Araripesuchus
-Simosuchus | Baurusuchus | Sebecus | Anatosuchus | Laganosuchus | Terrestrisuchus | Hesperosuchus | Ticinosuchus | Rauisuchus | Batrachotomus | Poposaurus | Effigia
-Shuvosaurus | Arizonasaurus | Aetosaurus | Stagonolepis | Typothorax | Parasuchus | Phytosaurus | Smilosuchus | Lagosuchus | Marasuchus | Scleromochlus | Lagerpeton
-Trilophosaurus | Drepanosaurus | Megalancosaurus | Hypuronector | Protorosaurus | Dinocephalosaurus | Petrolacosaurus | Araeoscelis | Captorhinus | Procolophon
-Bradysaurus | Elginia | Milleretta | Youngina | Hovasaurus | Icarosaurus | Kuehneosaurus | Odontochelys | Madtsoia | Gigantophis | Wonambi | Dinilysia | Eupodophis
-Haasiophis | Mystriosuchus
-One in a Krillion: Kryptodrakon | Wukongopterus | Kunpengopterus | Moganopterus | Lonchodectes | Aerodactylus | Alanqa | Balaenognathus | Skiphosoura | Ferrodraco
-Mythunga | Iberodactylus | Barbaridactylus | Cryodrakon | Thanatosdrakon | Dearc | Aristonectes | Morturneria | Kaiwhekea | Umoonasaurus | Nichollssaura | Edgarosaurus
-Luskhan | Stenorhynchosaurus | Monquirasaurus | Sachicasaurus | Acostasaurus | Cartorhynchus | Sclerocormus | Eretmorhipis | Chaohusaurus | Nannopterygius | Mollesaurus
-Arthropterygius | Pannoniasaurus | Xenodens | Khinjaria | Thalattoarchon | Vancleavea | Doswellia | Qianosuchus | Mandasuchus | Decuriasuchus | Fasolasuchus | Lotosaurus
-Sillosuchus | Revueltosaurus | Erpetosuchus | Gracilisuchus | Teraterpeton | Shringasaurus | Azendohsaurus | Pappochelys | Eunotosaurus | Eorhynchochelys | Weigeltisaurus
-Mecistotrachelos | Xianglong | Sanajeh | Yurlunggur | Barinasuchus | Mourasuchus | Gryposuchus | Rhamphosuchus | Quinkana | Mekosuchus
+## Nenne eine Hauptstadt außerhalb Europas
+Hinweis: Unabhängige Staaten, Stand 2026, Grenzfälle zu Asien zählen mit
+Plankton: Washington = Washington, D.C. | Tokio = Tokyo | Peking = Beijing | Kairo = Cairo | Bangkok | Buenos Aires
+Too Clever: Ottawa | Canberra | Neu-Delhi = New Delhi = Delhi | Ankara | Mexiko-Stadt = Mexico City | Havanna = Havana | Seoul | Jerusalem
+Schooler: Brasília | Teheran = Tehran | Bagdad = Baghdad | Kabul | Hanoi | Singapur = Singapore | Jakarta | Manila | Kuala Lumpur | Pjöngjang = Pyongyang | Wellington | Nairobi | Tunis | Lima | Bogotá
+Santiago de Chile = Santiago | Caracas | Damaskus = Damascus | Beirut | Abu Dhabi | Doha | Riad = Riyadh | Pretoria = Tshwane | Kapstadt = Cape Town | Rabat | Montevideo | Kathmandu
+Rare: Algier = Algiers | Tripolis = Tripoli | Dakar | Addis Abeba = Addis Ababa | Accra | Abuja | Khartum = Khartoum | Mogadischu = Mogadishu | Quito | La Paz | Sucre | Asunción | Panama-Stadt = Panama City = Panama
+San José | Guatemala-Stadt = Guatemala City | Managua | Tegucigalpa | San Salvador | Kingston | Port-au-Prince | Santo Domingo | Islamabad | Dhaka = Dakka | Colombo | Phnom Penh | Vientiane | Taipeh = Taipei
+Ulaanbaatar = Ulan Bator | Amman | Sanaa | Maskat = Muscat | Kuwait-Stadt = Kuwait City = Kuwait | Manama | Astana = Nur-Sultan | Taschkent = Tashkent | Tiflis = Tbilissi = Tbilisi | Baku | Eriwan = Jerewan = Yerevan
+Nikosia = Nicosia | Windhoek | Harare | Lusaka | Kampala | Kigali | Kinshasa | Luanda | Maputo | Antananarivo | Bamako | Malé | Nassau | Bridgetown
+Deep Cut: Sri Jayawardenepura Kotte = Kotte | Naypyidaw = Naypyitaw | Thimphu | Dili | Bandar Seri Begawan | Bischkek | Duschanbe | Aschgabat = Aşgabat | Ramallah | Port Moresby | Suva | Apia | Port Vila | Honiara
+Yamoussoukro | Ouagadougou | Niamey | N’Djamena | Conakry | Freetown | Monrovia | Bissau | Banjul | Nouakchott | Lomé | Porto-Novo | Libreville | Brazzaville | Bangui | Yaoundé = Jaunde | Gaborone | Lilongwe
+Dodoma | Asmara | Dschibuti = Djibouti | Juba | Maseru | Mbabane | Lobamba | Port Louis | Victoria | Praia | Moroni | Bloemfontein | Georgetown | Paramaribo | Belmopan | Port of Spain | Castries | Roseau
+St. George’s = Saint George’s | St. John’s = Saint John’s
+One in a Krillion: Gitega | Ciudad de la Paz = Oyala | São Tomé | Kingstown | Basseterre | Nuku’alofa | Funafuti | Yaren | Majuro | Palikir | Ngerulmud = Melekeok | South Tarawa = Tarawa = Süd-Tarawa
 
 ## Nenne eine Spielkonsole
 Hinweis: Heimkonsolen und Handhelds, auch Varianten und eingestellte
@@ -2166,70 +2061,42 @@ Mittelmeer-Steinschmätzer = Balkansteinschmätzer | Nonnensteinschmätzer | Ber
 Hakengimpel | Wüstengimpel | Polarbirkenzeisig | Bindenkreuzschnabel | Fichtenammer | Steinortolan | Grauortolan | Zwergammer | Waldammer
 Weidenammer | Kappenammer | Maskenammer | Meisenwaldsänger
 
-## Nenne eine Teufelsfrucht aus One Piece
-Hinweis: Japanischer oder englischer Name, auch ohne „no Mi“, bei Tierfrüchten das Modell
-Plankton: Gomu Gomu no Mi = Gomu Gomu = Gum-Gum = Gum-Gum-Frucht = Gum-Gum Fruit = Hito Hito no Mi, Modell Nika = Nika = Gummifrucht
-Mera Mera no Mi = Mera Mera = Flame-Flame Fruit = Flame-Flame = Feuerfrucht | Bara Bara no Mi = Bara Bara = Chop-Chop Fruit = Chop-Chop
-Hito Hito no Mi = Hito Hito = Human-Human Fruit = Human-Human = Mensch-Mensch-Frucht
-Too Clever: Hana Hana no Mi = Hana Hana = Flower-Flower Fruit | Ope Ope no Mi = Ope Ope = Op-Op Fruit = Op-Op
-Gura Gura no Mi = Gura Gura = Tremor-Tremor Fruit = Tremor-Tremor = Bebenfrucht | Yami Yami no Mi = Yami Yami = Dark-Dark Fruit = Dark-Dark = Finsterfrucht
-Schooler: Hie Hie no Mi = Hie Hie = Ice-Ice Fruit = Ice-Ice = Eisfrucht | Pika Pika no Mi = Pika Pika = Glint-Glint Fruit = Glint-Glint = Lichtfrucht
-Magu Magu no Mi = Magu Magu = Magma-Magma Fruit = Magma-Magma = Magmafrucht | Goro Goro no Mi = Goro Goro = Rumble-Rumble Fruit = Donnerfrucht
-Suna Suna no Mi = Suna Suna = Sand-Sand Fruit = Sand-Sand = Sandfrucht | Moku Moku no Mi = Moku Moku = Smoke-Smoke Fruit = Rauchfrucht
-Yomi Yomi no Mi = Yomi Yomi = Revive-Revive Fruit | Ito Ito no Mi = Ito Ito = String-String Fruit = Fadenfrucht | Mero Mero no Mi = Mero Mero = Love-Love Fruit
-Nikyu Nikyu no Mi = Nikyu Nikyu = Paw-Paw Fruit | Tori Tori no Mi, Modell Phönix = Phönix = Bird-Bird Fruit, Model Phoenix
-Kage Kage no Mi = Kage Kage = Shadow-Shadow Fruit = Schattenfrucht | Uo Uo no Mi, Modell Seiryu = Uo Uo no Mi = Uo Uo = Fish-Fish Fruit
-Soru Soru no Mi = Soru Soru = Soul-Soul Fruit = Seelenfrucht | Mochi Mochi no Mi = Mochi Mochi = Mochi-Mochi Fruit
-Bari Bari no Mi = Bari Bari = Barrier-Barrier Fruit = Barrierenfrucht
-Rare: Bomu Bomu no Mi = Bomu Bomu = Bomb-Bomb Fruit = Bombenfrucht | Sube Sube no Mi = Sube Sube = Slip-Slip Fruit | Kiro Kiro no Mi = Kiro Kiro = Kilo-Kilo Fruit
-Supa Supa no Mi = Supa Supa = Dice-Dice Fruit | Doru Doru no Mi = Doru Doru = Wax-Wax Fruit = Wachsfrucht | Mane Mane no Mi = Mane Mane = Clone-Clone Fruit
-Baku Baku no Mi = Baku Baku = Munch-Munch Fruit | Bane Bane no Mi = Bane Bane = Boing-Boing Fruit = Spring-Spring Fruit | Noro Noro no Mi = Noro Noro = Slow-Slow Fruit
-Doa Doa no Mi = Doa Doa = Door-Door Fruit = Türfrucht | Horo Horo no Mi = Horo Horo = Hollow-Hollow Fruit | Suke Suke no Mi = Suke Suke = Clear-Clear Fruit
-Doku Doku no Mi = Doku Doku = Venom-Venom Fruit = Giftfrucht | Horu Horu no Mi = Horu Horu = Horm-Horm Fruit | Gasu Gasu no Mi = Gasu Gasu = Gas-Gas Fruit = Gasfrucht
-Yuki Yuki no Mi = Yuki Yuki = Snow-Snow Fruit = Schneefrucht | Hobi Hobi no Mi = Hobi Hobi = Hobby-Hobby Fruit | Mori Mori no Mi = Mori Mori = Woods-Woods Fruit
-Zushi Zushi no Mi = Zushi Zushi = Press-Press Fruit | Nagi Nagi no Mi = Nagi Nagi = Calm-Calm Fruit | Toki Toki no Mi = Toki Toki = Time-Time Fruit = Zeitfrucht
-Jiki Jiki no Mi = Jiki Jiki = Magnet-Magnet Fruit = Magnetfrucht | Fuwa Fuwa no Mi = Fuwa Fuwa = Float-Float Fruit | Numa Numa no Mi = Numa Numa = Swamp-Swamp Fruit
-Uta Uta no Mi = Uta Uta = Sing-Sing Fruit | Hito Hito no Mi, Modell Daibutsu = Daibutsu | Neko Neko no Mi, Modell Leopard = Leopard = Neko Neko no Mi = Neko Neko
-Inu Inu no Mi, Modell Okuchi no Makami = Okuchi no Makami | Goru Goru no Mi = Goru Goru = Gold-Gold Fruit = Goldfrucht | Ushi Ushi no Mi, Modell Giraffe = Giraffe
-Beta Beta no Mi = Beta Beta = Stick-Stick Fruit
-Deep Cut: Toge Toge no Mi = Toge Toge = Spike-Spike Fruit | Ori Ori no Mi = Ori Ori = Bind-Bind Fruit | Awa Awa no Mi = Awa Awa = Bubble-Bubble Fruit
-Beri Beri no Mi = Beri Beri = Berry-Berry Fruit | Sabi Sabi no Mi = Sabi Sabi = Rust-Rust Fruit | Shari Shari no Mi = Shari Shari = Wheel-Wheel Fruit
-Choki Choki no Mi = Choki Choki = Snip-Snip Fruit | Buki Buki no Mi = Buki Buki = Arms-Arms Fruit | Hira Hira no Mi = Hira Hira = Ripple-Ripple Fruit
-Nui Nui no Mi = Nui Nui = Stitch-Stitch Fruit | Ishi Ishi no Mi = Ishi Ishi = Stone-Stone Fruit | Ton Ton no Mi = Ton Ton = Ton-Ton Fruit
-Sui Sui no Mi = Sui Sui = Swim-Swim Fruit | Bisu Bisu no Mi = Bisu Bisu = Biscuit-Biscuit Fruit | Pero Pero no Mi = Pero Pero = Lick-Lick Fruit
-Buku Buku no Mi = Buku Buku = Book-Book Fruit | Mira Mira no Mi = Mira Mira = Mirror-Mirror Fruit | Memo Memo no Mi = Memo Memo = Memo-Memo Fruit
-Shiro Shiro no Mi = Shiro Shiro = Castle-Castle Fruit | Kira Kira no Mi = Kira Kira = Glitter-Glitter Fruit | Oto Oto no Mi = Oto Oto = Tone-Tone Fruit
-Juku Juku no Mi = Juku Juku = Ripe-Ripe Fruit | Toshi Toshi no Mi = Toshi Toshi = Age-Age Fruit | Wara Wara no Mi = Wara Wara = Straw-Straw Fruit
-Guru Guru no Mi = Guru Guru = Spin-Spin Fruit | Chiyu Chiyu no Mi = Chiyu Chiyu = Heal-Heal Fruit | Tori Tori no Mi, Modell Falke = Tori Tori no Mi, Model Falcon = Falke
-Inu Inu no Mi, Modell Schakal = Inu Inu no Mi, Model Jackal = Schakal | Inu Inu no Mi, Modell Wolf = Wolf
-Inu Inu no Mi, Modell Dackel = Inu Inu no Mi, Model Dachshund = Dackel | Mogu Mogu no Mi = Mogu Mogu = Mole-Mole Fruit | Uma Uma no Mi = Uma Uma = Horse-Horse Fruit
-Zou Zou no Mi = Zou Zou = Elefant = Elephant-Elephant Fruit | Zou Zou no Mi, Modell Mammut = Zou Zou no Mi, Model Mammoth = Mammut | Ushi Ushi no Mi, Modell Bison = Bison
-Hebi Hebi no Mi, Modell Anakonda = Hebi Hebi no Mi, Model Anaconda = Anakonda | Hebi Hebi no Mi, Modell Königskobra = Hebi Hebi no Mi, Model King Cobra = Königskobra
-Hebi Hebi no Mi, Modell Yamata no Orochi = Yamata no Orochi | Ryu Ryu no Mi, Modell Spinosaurus = Spinosaurus | Ryu Ryu no Mi, Modell Allosaurus = Allosaurus
-Ryu Ryu no Mi, Modell Pteranodon = Pteranodon | Ryu Ryu no Mi, Modell Triceratops = Triceratops | Ryu Ryu no Mi, Modell Brachiosaurus = Brachiosaurus
-Ryu Ryu no Mi, Modell Pachycephalosaurus = Pachycephalosaurus | Inu Inu no Mi, Modell Kyubi no Kitsune = Kyubi no Kitsune | Uma Uma no Mi, Modell Pegasus = Pegasus
-Kumo Kumo no Mi, Modell Rosamygale Grauvogeli = Kumo Kumo no Mi = Kumo Kumo = Rosamygale Grauvogeli
-Kibi Kibi no Mi = Kibi Kibi = Millet-Millet Fruit | Hoya Hoya no Mi = Hoya Hoya = Puff-Puff Fruit | Susu Susu no Mi = Susu Susu = Soot-Soot Fruit
-Aro Aro no Mi = Aro Aro = Arrow-Arrow Fruit | Tori Tori no Mi, Modell Albatros = Albatros = Albatross
-One in a Krillion: Kame Kame no Mi = Kame Kame = Turtle-Turtle Fruit | Batto Batto no Mi, Modell Vampir = Batto Batto no Mi, Model Vampire = Batto Batto no Mi = Vampir
-Sara Sara no Mi, Modell Axolotl = Sara Sara no Mi = Axolotl | Mushi Mushi no Mi, Modell Kabutomushi = Kabutomushi | Mushi Mushi no Mi, Modell Suzumebachi = Suzumebachi
-Tama Tama no Mi = Tama Tama = Egg-Egg Fruit | Neko Neko no Mi, Modell Säbelzahntiger = Neko Neko no Mi, Model Saber Tiger = Säbelzahntiger
-Hito Hito no Mi, Modell Onyudo = Onyudo | Ryu Ryu no Mi, Modell Kirin = Kirin | Inu Inu no Mi, Modell Bake-danuki = Bake-danuki
-Risu Risu no Mi, Modell Ratatoskr = Ratatoskr | Ryu Ryu no Mi, Modell Nidhöggr = Nidhöggr | Kuri Kuri no Mi = Kuri Kuri = Cream-Cream Fruit
-Bata Bata no Mi = Bata Bata = Butter-Butter Fruit | Kuku Kuku no Mi = Kuku Kuku = Cook-Cook Fruit | Netsu Netsu no Mi = Netsu Netsu = Heat-Heat Fruit
-Kobu Kobu no Mi = Kobu Kobu | Fude Fude no Mi = Fude Fude = Brush-Brush Fruit | Shibo Shibo no Mi = Shibo Shibo = Wring-Wring Fruit
-Maki Maki no Mi = Maki Maki = Scroll-Scroll Fruit | Woshu Woshu no Mi = Woshu Woshu = Wash-Wash Fruit | Poke Poke no Mi = Poke Poke = Pocket-Pocket Fruit
-Deka Deka no Mi = Deka Deka | Fuku Fuku no Mi = Fuku Fuku = Garb-Garb Fruit | Giro Giro no Mi = Giro Giro = Glare-Glare Fruit | Ato Ato no Mi = Ato Ato = Art-Art Fruit
-Pamu Pamu no Mi = Pamu Pamu | Oshi Oshi no Mi = Oshi Oshi = Push-Push Fruit | Gocha Gocha no Mi = Gocha Gocha | Shiku Shiku no Mi = Shiku Shiku = Sick-Sick Fruit
-Wapu Wapu no Mi = Wapu Wapu = Warp-Warp Fruit | Riki Riki no Mi = Riki Riki | Nomi Nomi no Mi = Nomi Nomi | Shima Shima no Mi = Shima Shima | Gabu Gabu no Mi = Gabu Gabu
-Muchi Muchi no Mi = Muchi Muchi | Mato Mato no Mi = Mato Mato | Iba Iba no Mi = Iba Iba = Thorn-Thorn Fruit
-Iku Iku no Mi = Iku Iku = Grow-Grow Fruit | Jake Jake no Mi = Jake Jake = Jacket-Jacket Fruit | Nori Nori no Mi = Nori Nori = Ride-Ride Fruit
-Rako Rako no Mi = Rako Rako | Tsutsu Tsutsu no Mi = Tsutsu Tsutsu = Barrel-Barrel Fruit | Inu Inu no Mi, Modell Tanuki = Tanuki
-Tori Tori no Mi, Modell Adler = Adler | Tori Tori no Mi, Modell Nue = Nue | Neko Neko no Mi, Modell Nekomata = Nekomata
-Ame Ame no Mi = Ame Ame = Candy-Candy Fruit | Toro Toro no Mi = Toro Toro = Liquid-Liquid Fruit | Moa Moa no Mi = Moa Moa = More-More Fruit
-Modo Modo no Mi = Modo Modo | Kachi Kachi no Mi = Kachi Kachi | Mosa Mosa no Mi = Mosa Mosa | Gasha Gasha no Mi = Gasha Gasha = Clank-Clank Fruit
-Raki Raki no Mi = Raki Raki | Nuke Nuke no Mi = Nuke Nuke | Koro Koro no Mi = Koro Koro = Roll-Roll Fruit | Kama Kama no Mi = Kama Kama
-Mini Mini no Mi = Mini Mini = Mini-Mini Fruit | Noko Noko no Mi = Noko Noko | Peto Peto no Mi = Peto Peto | Hiso Hiso no Mi = Hiso Hiso
+## Nenne einen deutschsprachigen Schriftsteller oder eine deutschsprachige Schriftstellerin
+Hinweis: Aus allen Epochen, auch Lyrik, Theater und Kinderbuch
+Plankton: Johann Wolfgang von Goethe = Goethe | Friedrich Schiller = Schiller | Brüder Grimm = Jacob Grimm = Wilhelm Grimm = Grimm = Gebrüder Grimm | Thomas Mann | Franz Kafka = Kafka
+Too Clever: Bertolt Brecht = Brecht | Erich Kästner = Kästner | Hermann Hesse = Hesse | Michael Ende = Ende | Cornelia Funke = Funke | Karl May = May
+Schooler: Heinrich Heine = Heine | Theodor Fontane = Fontane | Theodor Storm = Storm | Günter Grass = Grass | Heinrich Böll = Böll | Max Frisch = Frisch | Friedrich Dürrenmatt = Dürrenmatt | Wilhelm Busch = Busch
+Gotthold Ephraim Lessing = Lessing | E. T. A. Hoffmann | Rainer Maria Rilke = Rilke | Stefan Zweig | Erich Maria Remarque = Remarque | Otfried Preußler = Preußler | Sebastian Fitzek = Fitzek | Georg Büchner = Büchner
+Heinrich von Kleist = Kleist | Johanna Spyri = Spyri | Frank Schätzing = Schätzing | Patrick Süskind = Süskind | Joseph von Eichendorff = Eichendorff
+Rare: Martin Luther = Luther | Friedrich Nietzsche = Nietzsche | Heinrich Mann | Klaus Mann | Annette von Droste-Hülshoff = Droste-Hülshoff | Gerhart Hauptmann = Hauptmann | Arthur Schnitzler = Schnitzler | Joseph Roth = Roth | Robert Musil = Musil | Alfred Döblin = Döblin | Hans Fallada = Fallada
+Kurt Tucholsky = Tucholsky | Joachim Ringelnatz = Ringelnatz | Christian Morgenstern = Morgenstern | Anna Seghers = Seghers | Christa Wolf | Ingeborg Bachmann = Bachmann | Paul Celan = Celan | Ernst Jandl = Jandl | Elfriede Jelinek = Jelinek
+Herta Müller | Peter Handke = Handke | Thomas Bernhard = Bernhard | Siegfried Lenz | Martin Walser | Uwe Johnson = Johnson | Bernhard Schlink = Schlink | Daniel Kehlmann = Kehlmann | Juli Zeh = Zeh | Wolfgang Borchert = Borchert
+Friedrich Hölderlin = Hölderlin | Novalis = Friedrich von Hardenberg | Gottfried Keller = Keller | Conrad Ferdinand Meyer | Adalbert Stifter = Stifter | Eduard Mörike = Mörike | Wilhelm Hauff = Hauff | Heinrich Hoffmann | Frank Wedekind = Wedekind
+Ödön von Horváth = Horváth | Carl Zuckmayer = Zuckmayer | Ernst Jünger = Jünger | Mascha Kaléko = Kaléko | Else Lasker-Schüler = Lasker-Schüler | Nelly Sachs = Sachs | Max von der Grün = von der Grün | Peter Härtling = Härtling
+Christine Nöstlinger = Nöstlinger | Janosch | James Krüss = Krüss | Paul Maar = Maar | Walter Moers = Moers | Kerstin Gier = Gier | Kirsten Boie = Boie | Gudrun Pausewang = Pausewang | Marc-Uwe Kling = Kling | Wolfgang Herrndorf = Herrndorf
+Charlotte Link = Link | Nele Neuhaus = Neuhaus | Ferdinand von Schirach = Schirach | Volker Klüpfel = Klüpfel | Tommy Jaud = Jaud | Jan Weiler = Weiler | Loriot = Vicco von Bülow | Heinz Erhardt = Erhardt | Walther von der Vogelweide
+Wolfram von Eschenbach | Andreas Eschbach = Eschbach | Markus Heitz = Heitz | Wolfgang Hohlbein = Hohlbein | Benedict Wells = Wells | Saša Stanišić = Stanišić | Martin Suter = Suter | Dörte Hansen = Hansen
+Deep Cut: Hartmann von Aue | Gottfried von Straßburg | Hans Sachs | Sebastian Brant = Brant | Hans Jakob Christoffel von Grimmelshausen = Grimmelshausen | Andreas Gryphius = Gryphius | Martin Opitz = Opitz | Friedrich Gottlieb Klopstock = Klopstock
+Christoph Martin Wieland = Wieland | Johann Gottfried Herder = Herder | Jakob Michael Reinhold Lenz | Matthias Claudius = Claudius | Gottfried August Bürger = Bürger | Jean Paul | Ludwig Tieck = Tieck | Clemens Brentano = Brentano
+Bettina von Arnim | Achim von Arnim | Friedrich de la Motte Fouqué = Fouqué | Adelbert von Chamisso = Chamisso | Christian Dietrich Grabbe = Grabbe | Johann Nestroy = Nestroy | Franz Grillparzer = Grillparzer | Friedrich Hebbel = Hebbel
+Jeremias Gotthelf = Gotthelf | Wilhelm Raabe = Raabe | Gustav Freytag = Freytag | Marie von Ebner-Eschenbach = Ebner-Eschenbach | Paul Heyse = Heyse | Ferdinand Raimund = Raimund | Johann Peter Hebel = Hebel | Ludwig Uhland = Uhland
+Ferdinand Freiligrath = Freiligrath | Georg Herwegh = Herwegh | Stefan George = George | Hugo von Hofmannsthal = Hofmannsthal | Georg Trakl = Trakl | Georg Heym | Gottfried Benn = Benn | Ernst Toller = Toller | Karl Kraus = Kraus
+Hermann Broch = Broch | Elias Canetti = Canetti | Franz Werfel = Werfel | Lion Feuchtwanger = Feuchtwanger | Arnold Zweig | Irmgard Keun = Keun | Vicki Baum = Baum | Marieluise Fleißer = Fleißer | Robert Walser | Hans Carossa = Carossa
+Ludwig Thoma = Thoma | Oskar Maria Graf = Graf | Ernst Wiechert = Wiechert | Bruno Apitz = Apitz | Günter Eich = Eich | Ilse Aichinger = Aichinger | Wolfgang Koeppen = Koeppen | Arno Schmidt | Peter Weiss = Weiss
+Hans Magnus Enzensberger = Enzensberger | Heiner Müller | Peter Hacks = Hacks | Stefan Heym | Jurek Becker = Becker | Ulrich Plenzdorf = Plenzdorf | Christoph Hein = Hein | Erwin Strittmatter = Strittmatter | Brigitte Reimann = Reimann
+Sarah Kirsch = Kirsch | Reiner Kunze = Kunze | Volker Braun = Braun | Rolf Hochhuth = Hochhuth | Botho Strauß = Strauß | Rainald Goetz = Goetz | Christoph Ransmayr = Ransmayr | Robert Schneider = Schneider | Christian Kracht = Kracht
+Uwe Timm = Timm | Walter Kempowski = Kempowski | Judith Hermann = Hermann | Jenny Erpenbeck = Erpenbeck | Lutz Seiler = Seiler | Uwe Tellkamp = Tellkamp | Clemens Meyer | Terézia Mora = Mora | Feridun Zaimoglu = Zaimoglu
+Navid Kermani = Kermani | Rafik Schami = Schami | Wladimir Kaminer = Kaminer | Sibylle Berg = Berg | Kathrin Schmidt | Arno Geiger = Geiger | Robert Menasse | Eva Menasse | Wolf Haas = Haas | Thomas Glavinic = Glavinic | Adolf Muschg = Muschg
+Peter Bichsel = Bichsel | Urs Widmer = Widmer | Peter Stamm = Stamm | Melinda Nadj Abonji | Zoë Jenny = Jenny | Hans Bender = Bender | Josef Guggenmos = Guggenmos | Ali Mitgutsch | Isabel Abedi = Abedi | Ursula Poznanski = Poznanski
+One in a Krillion: Oswald von Wolkenstein | Neidhart von Reuental = Neidhart | Heinrich von Veldeke | Hrotsvit von Gandersheim = Roswitha von Gandersheim | Johannes von Tepl | Johann Fischart = Fischart | Daniel Casper von Lohenstein = Lohenstein
+Christian Hofmann von Hofmannswaldau = Hofmannswaldau | Paul Fleming = Fleming | Friedrich von Logau = Logau | Angelus Silesius | Christian Reuter | Johann Christian Günther = Günther | Barthold Heinrich Brockes = Brockes
+Johann Christoph Gottsched = Gottsched | Christian Fürchtegott Gellert = Gellert | Albrecht von Haller = Haller | Salomon Gessner = Gessner | Sophie von La Roche = La Roche
+Karl Philipp Moritz = Moritz | Friedrich Maximilian Klinger = Klinger | Karoline von Günderrode = Günderrode | Nikolaus Lenau = Lenau | August von Platen = Platen | Friedrich Rückert = Rückert | Karl Immermann = Immermann | Charles Sealsfield = Sealsfield
+Karl Gutzkow = Gutzkow | Fritz Reuter | Klaus Groth = Groth | Ferdinand von Saar | Detlev von Liliencron = Liliencron | Arno Holz = Holz | Johannes Schlaf = Schlaf | Peter Altenberg = Altenberg | Carl Spitteler = Spitteler | Rudolf Eucken = Eucken
+August Stramm = Stramm | Jakob van Hoddis = van Hoddis = Hoddis | Carl Einstein = Einstein | Hugo Ball = Ball | Kurt Schwitters = Schwitters | Hans Henny Jahnn = Jahnn | Leo Perutz = Perutz | Gustav Meyrink = Meyrink | Paul Scheerbart = Scheerbart
+B. Traven = Traven | Gertrud Kolmar = Kolmar | Rose Ausländer = Ausländer | Hilde Domin = Domin | Marlen Haushofer = Haushofer | Heimito von Doderer = Doderer | H. C. Artmann = Artmann | Friederike Mayröcker = Mayröcker | Friedrich Glauser = Glauser
+Unica Zürn = Zürn | Gisela Elsner = Elsner | Rolf Dieter Brinkmann = Brinkmann | Hubert Fichte = Fichte | Nicolas Born = Born | Wolfgang Hilbig = Hilbig | Irmtraud Morgner = Morgner | Maxie Wander = Wander | Johannes Bobrowski = Bobrowski
+Peter Huchel = Huchel | W. G. Sebald = Sebald | Brigitte Kronauer = Kronauer | Wilhelm Genazino = Genazino | Durs Grünbein = Grünbein | Jan Wagner = Wagner | Marion Poschmann = Poschmann | Yoko Tawada = Tawada | Emine Sevgi Özdamar = Özdamar
 
 ## Nenne einen Film von Walt Disney Animation Studios
 Hinweis: Nur die langen Kinofilme der Hauptreihe, deutscher oder englischer Titel, Stand Ende 2026
@@ -2374,26 +2241,15 @@ Clarabella | I’ll Be on My Way | Teddy Boy | Junk | Cayenne | Mailman, Bring M
 
 # Satz 13
 
-## Nenne ein Wesen aus der nordischen Mythologie, das keine Gottheit ist
-Hinweis: Eigenname oder Gattung, auch Tiere
-Plankton: Fenriswolf = Fenrir = Hrodvitnir | Midgardschlange = Jörmungandr = Jormungand | Sleipnir | Zwerg = Zwerge | Riese = Riesen = Jötunn = Jötnar = Joten
-Walküre = Walküren = Valkyrie | Hugin | Munin
-Too Clever: Elf = Elfen = Alben = Alb = Elben | Troll = Trolle | Nidhöggr = Nidhögg | Fafnir = Fafner | Surt = Surtr = Surtur | Ratatöskr = Ratatosk = Ratatöskur
-Schooler: Ymir = Aurgelmir | Norne = Nornen | Geri | Freki | Garm = Garmr | Skuld | Urd = Urðr = Urda | Verdandi | Brynhild = Brünhild = Brynhildr = Sigrdrifa | Kraken
-Einherjer = Einherjar | Lichtelf = Lichtelfen = Lichtalben | Dunkelelf = Dunkelelfen = Schwarzalben = Dunkelalben | Draugr = Draug = Wiedergänger | Andvari
-Rare: Audhumla = Audhumbla | Heidrun | Eikthyrnir | Gullinbursti | Hildisvini | Tanngrisnir | Tanngnjostr | Sköll | Hati | Thrym = Thrymr | Angrboda
-Utgardloki = Utgarda-Loki = Skrymir | Hrungnir | Thiazi = Thjazi = Thiassi | Gullinkambi | Eitri = Sindri | Brokk = Brokkr | Dvalin = Dvalinn | Alwis = Alvis | Regin
-Swadilfari = Svadilfari | Hyrrokkin | Suttung = Suttungr | Gunnlöd | Hymir | Geirröd = Geirrödr | Hrym = Hrymr | Wieland der Schmied = Wieland = Völund = Wölund
-Durin = Durinn | Eldthurs = Feuerriese = Muspelsöhne | Reifriese = Hrimthursen = Eisriese = Frostriese | Lindwurm | Fylgja | Göndul | Hild = Hildr
-Deep Cut: Sährimnir | Vedrfölnir = Vedfolnir | Dain = Dainn | Duneyr | Durathror | Hrimfaxi | Skinfaxi | Arvakr = Arwakr | Alsvidr = Alswidr | Gulltoppr | Grani | Fjalar
-Galar | Baugi | Bestla | Bergelmir | Mökkurkalfi | Gjalp | Greip | Jarnsaxa | Hräswelg = Hräsvelgr | Mögthrasir | Vafthrudnir = Wafthrudnir | Farbauti | Laufey = Nal
-Narfi = Nari | Modgud = Modgudr | Gymir | Beli | Aurboda | Nori | Sudri | Nordri | Austri | Westri = Vestri | Thökk | Sigrun | Svava | Gudr = Gunnr | Skögul | Geirskögul
-Mist | Hrist | Otr | Lit = Litr | Elli | Hugi | Logi | Hafgufa | Lyngbakr | Fornjot | Kari | Eggther | Gandalf = Gandalfr | Thorin = Thorinn | Bömburr = Bömbur
-Bifur
-One in a Krillion: Goin | Moin | Grabakr | Grafvölludr | Ofnir | Svafnir | Managarm = Managarmr | Hofvarpnir | Blodughofi | Falhofnir | Gisl | Lettfeti
-Gyllir | Glad = Gladr | Glenr | Himinglæva | Blodughadda | Hefring | Kolga | Dufa | Udr | Bylgja | Bara | Hrönn | Göll | Herfjötur | Randgrid | Radgrid | Reginleif
-Hlökk | Olrun | Hervör | Hladgud | Leikn | Thrivaldi | Thrudgelmir | Mundilfari | Vindsval = Vindsvalr | Alfrigg | Berling | Grer | Ivaldi | Hreidmar
-Billing | Vidofnir
+## Nenne ein Land in Nord-, Mittel- oder Südamerika
+Hinweis: Unabhängige Staaten, auch in der Karibik
+Plankton: USA = Vereinigte Staaten = Amerika = United States | Kanada = Canada | Mexiko = Mexico | Brasilien = Brazil | Argentinien = Argentina
+Too Clever: Kuba = Cuba | Chile | Kolumbien = Colombia | Peru
+Schooler: Jamaika = Jamaica | Venezuela | Ecuador | Bolivien = Bolivia | Uruguay | Paraguay | Costa Rica | Panama | Dominikanische Republik = Dominican Republic = Dom Rep | Haiti | Bahamas
+Rare: Guatemala | Honduras | Nicaragua | El Salvador | Barbados | Trinidad und Tobago = Trinidad
+Deep Cut: Belize | Guyana | Suriname = Surinam | Grenada | Dominica | St. Lucia = Saint Lucia = Sankt Lucia | Antigua und Barbuda = Antigua
+One in a Krillion: St. Kitts und Nevis = Saint Kitts and Nevis = St. Kitts = Sankt Kitts und Nevis
+St. Vincent und die Grenadinen = Saint Vincent and the Grenadines = St. Vincent = Sankt Vincent und die Grenadinen
 
 ## Nenne eine Kreatur aus Minecraft
 Hinweis: Mobs aus Java oder Bedrock, deutsche oder englische Namen
@@ -2675,23 +2531,26 @@ Crash Crew | Busy Bee Starski | T La Rock | Just-Ice | Mantronix | Divine Styler
 Paris | Saafir | Casual | cLOUDDEAD | Dose One | Sole | Cunninlynguists | Binary Star | One Be Lo | Blackalicious | Lateef the Truthspeaker | Lyrics Born | Latyrx
 Lord Finesse | Showbiz and A.G. | O.C. | Diamond D | InI | Group Home | Ras Kass
 
-## Nenne eine erfundene Sprache
-Hinweis: Plansprachen und Sprachen aus Büchern, Filmen und Spielen
-Plankton: Klingonisch = Klingon | Esperanto | Elbisch = Elvish | Dothraki
-Too Clever: Quenya | Sindarin | Na’vi | Hochvalyrisch = Valyrisch = High Valyrian | Minionisch = Minionese = Banana Language = Minionesisch
-Schooler: Parsel = Parseltongue | Huttisch | Simlisch = Simlish | Volapük | Interlingua | Newspeak = Neusprech | Schwarze Sprache = Black Speech | Ido | Toki Pona
-Vulkanisch | Mando’a = Mandalorianisch | Drachensprache = Dovahzul = Thu’um = Dovah | Nadsat
-Rare: Lojban | Basic English | Khuzdul = Zwergisch | Entisch | Westron | Adûnaisch = Adunaic | Rohirrisch = Rohirric
-Galaktische Standardsprache = Galactic Basic = Basic | Lingua Ignota | Blissymbolik = Blissymbols = Bliss | Solresol | Interslawisch = Medžuslovjansky | Ithkuil | Láadan
-Loglan | Interglossa | Occidental = Interlingue | Novial | Europanto | Kryptonisch | Al Bhed | Slovio | Trigedasleng | Belter Creole = Belter = Lang Belta
-Fremen = Chakobsa | Talossan | Kēlen | Atlantisch = Atlantean | Darnassisch | Old Tongue = Alte Sprache | Shyriiwook
-Ewokisch = Ewokese | Barsoomisch = Marsianisch = Barsoomian
-Deep Cut: Glosa | Ro | Idiom Neutral | Latino sine flexione | Universalglot | Lingwa de planeta = Lidepla | Lingua Franca Nova = Elefen | Sambahsa | Mundolinco | Bolak
-Langue nouvelle | Neo | Mondial | Uropi | Folkspraak | Romanova | Slovianski | Brithenig | Wenedyk | Verdurisch = Verdurian | Teonaht | Dritok | Kotava | Eurolengo
-Afrihili | Guosa | Sona | aUI | Tsolyáni | Telerin | Nandorin | Avarin | Valarin | Goa’uld | Ferengi | D’ni | Gargisch = Gargish | Marain | Pakuni | Pravisch = Pravic
-Starckdeutsch | Lapine | Balaibalan | Damin | Eskayanisch = Eskayan | Medefaidrin | Enochisch = Henochisch
-One in a Krillion: Poliespo | Ygyde | Unish | Ilaksh | Zaum | Esperantido | Arcaicam Esperantom | Universalsprache | Weltdeutsch | Kolonial-Deutsch | Wede | Pasilingua
-Nal Bino | Tutonish | Anglo-Franca | Nordien | Babm
+## Nenne ein Möbelstück
+Hinweis: Für drinnen und draußen, auch alte Möbel
+Plankton: Tisch | Stuhl | Schrank | Bett | Sofa = Couch | Sessel | Regal
+Too Clever: Kommode | Schreibtisch | Kleiderschrank | Hocker | Nachttisch = Nachtschrank = Nachtkästchen | Bank = Sitzbank
+Schooler: Bücherregal | Esstisch | Couchtisch = Wohnzimmertisch | Bürostuhl = Schreibtischstuhl = Drehstuhl | Schlafsofa = Schlafcouch | Barhocker | Hochbett | Etagenbett = Stockbett = Doppelstockbett | Vitrine | Garderobe
+Schuhschrank | Spiegelschrank | Küchenschrank | Fernsehtisch = TV-Tisch = Fernsehschrank = TV-Bank = Lowboard | Truhe | Matratze | Sitzsack | Liege | Gartenstuhl | Gartenbank | Schaukelstuhl | Doppelbett | Hängematte
+Rare: Sideboard | Highboard | Anrichte | Buffet | Beistelltisch | Ecksofa = Eckcouch = Wohnlandschaft | Boxspringbett | Himmelbett | Futon = Futonbett | Kinderbett = Gitterbett | Wickelkommode = Wickeltisch
+Ohrensessel | Fernsehsessel = Relaxsessel | Klappstuhl | Klapptisch | Liegestuhl | Sonnenliege | Strandkorb | Gartentisch | Biertisch | Bierbank | Einbauschrank | Wandschrank | Hängeschrank | Schwebetürenschrank
+Eckschrank | Eckbank | Fußhocker = Fußbank | Hochstuhl | Kinderstuhl | Wandregal = Hängeregal | Schuhregal | Weinregal | Küchentisch | Küchenstuhl | Frisiertisch = Schminktisch | Sekretär | Stehtisch | Barschrank = Hausbar
+Medizinschrank | Waschtisch | Badschrank = Badezimmerschrank | Aktenschrank | Rollcontainer = Bürocontainer | Schließfach = Spind | Gästebett = Klappbett | Wasserbett | Polsterbett | Paravent = Raumteiler | Kleiderständer
+Hollywoodschaukel | Zweisitzer | Dreisitzer | Apothekerschrank | Schubladenschrank | Gaming-Stuhl | Freischwinger | Tresen = Theke = Bar | Kücheninsel | Servierwagen | Safe = Tresor | Vertiko
+Deep Cut: Chaiselongue | Récamière | Ottomane | Diwan | Chesterfield-Sofa = Chesterfield | Kanapee | Pouf | Sitzwürfel | Lounge Chair = Eames Lounge Chair | Barcelona-Sessel | Clubsessel | Cocktailsessel | Thonet-Stuhl = Kaffeehausstuhl
+Schemel | Melkschemel | Dreibein | Tagesbett = Daybed | Schrankbett = Wandbett | Bettkasten | Beistellbett | Wiege = Babywiege | Stubenwagen | Laufstall | Konsole = Konsolentisch | Nierentisch | Satztische = Satztisch
+Ausziehtisch | Sekretärschrank | Stehpult | Schreibpult = Pult | Rollschrank | Kabinettschrank | Bauernschrank | Hochschrank | Unterschrank | Oberschrank | Phonomöbel = Musiktruhe | Standuhr | Nähtisch | Spieltisch
+Billardtisch | Kartentisch | Konferenztisch | Campingstuhl | Campingtisch | Regiestuhl | Deckchair | Hängesessel | Eierstuhl = Egg Chair | Schaukelbank | Kaminbank | Bettbank | Truhenbank | Zeitungsständer | Notenständer
+Schirmständer | Stummer Diener = Herrendiener | Hutablage | Blumenständer | Blumenhocker | Bettgestell | Lattenrost | Topper | Stapelstuhl | Kniestuhl | Armlehnstuhl = Armstuhl | Kirchenbank
+One in a Krillion: Thron | Bergère | Fauteuil | Causeuse | Méridienne | Tête-à-Tête = Confident | Chiffonnière = Chiffonier | Bonheur du Jour | Bureau plat | Tabernakelsekretär | Aufsatzschreibtisch | Zylinderbureau
+Guéridon | Tabouret | Faldistorium | Scherenstuhl | Savonarola-Stuhl | Kurulischer Stuhl = Sella curulis | Klismos | Kline | Stollenschrank | Frankfurter Schrank | Wellenschrank | Schapp | Almer = Almerei
+Kredenz | Cassone | Kassapanka = Cassapanca | Etagere | Jardiniere | Psyche | Trumeau | Adirondack Chair | Butzenbett = Alkoven | Ofenbank | Prie-Dieu = Betstuhl | Beichtstuhl | Kotatsu | Tansu
+Davenport | Windsor-Stuhl | Wassily-Stuhl | Ulmer Hocker | Panton-Stuhl = Panton Chair | Zig-Zag-Stuhl | Trip Trap = Tripp Trapp
 
 ## Nenne einen Vulkan
 Hinweis: Aktiv oder erloschen, auf der Erde oder anderen Himmelskörpern
@@ -2729,16 +2588,31 @@ Ulysses Tholus | Sapas Mons | Sif Mons | Gula Mons | Ozza Mons | Theia Mons | Ah
 One in a Krillion: Pago | Puyehue-Cordón Caulle = Puyehue | Cordón del Azufre | Tristan da Cunha = Queen Mary’s Peak | Mount Michael | Bouvetinsel
 Zavodovski | Wudalianchi | Barren Island | Popa = Mount Popa | Amirani | Surt | Dazhbog Patera | Ra Patera | Culann Patera | Idunn Mons
 
-## Nenne einen Symbionten aus dem Marvel-Universum
-Hinweis: Die Wesen oder ihre Verkörperungen, Comics und Filme
-Plankton: Venom | Carnage | Riot | Toxin | Scream
-Too Clever: Anti-Venom | Agony | Agent Venom
-Schooler: Lasher | Phage | Red Goblin | Mania | Hybrid | Venompool | Gwenom | All-Black = Necrosword | Sleeper
-Rare: Grendel | Scorn | Raze | Payback | Zzzxx | Silence | Misery | Anti-Carnage | Rascal | Extrembiote | Hive
-Deep Cut: Symbiote Supreme | Exolon | Dreadface | Poison | Venom the Duck | Venomouse | Pork Grind | Madness | Plague | Krobaa | Tendril | Warstar | Black Fang | Kage
-One in a Krillion: Carnom | Bile | Animal | Clinter | Evulsion | Trukulent | Noxxxious | Bellikose | Putrefyy | Synoptic | Exsanguin8 | World-Killer | V-Star | Syphonator
-Teoi-Hebi | Flexo | Symbie | Kerfuffle | Nightcarnage | Atrocity | Arachniote | Big Mother | Bizarnage | Black Skull | Bloodbath
-Flicker | Freedom | Lava | Mister E | Passenger | Princess | Serpent | Sliver
+## Nenne ein Märchen der Brüder Grimm
+Hinweis: Aus den Kinder- und Hausmärchen
+Plankton: Schneewittchen | Rotkäppchen | Hänsel und Gretel | Dornröschen | Aschenputtel = Aschenbrödel = Cinderella | Rapunzel | Rumpelstilzchen
+Too Clever: Der Froschkönig = Der Froschkönig oder der eiserne Heinrich | Die Bremer Stadtmusikanten | Frau Holle | Der Wolf und die sieben jungen Geißlein = Der Wolf und die sieben Geißlein = Der Wolf und die 7 Geißlein
+Schooler: Das tapfere Schneiderlein | Hans im Glück | Tischlein deck dich = Tischchen deck dich, Goldesel und Knüppel aus dem Sack = Tischlein deck dich, Goldesel und Knüppel aus dem Sack
+Die Sterntaler | Der Hase und der Igel = Hase und Igel | König Drosselbart | Der gestiefelte Kater
+Rare: Schneeweißchen und Rosenrot | Der Teufel mit den drei goldenen Haaren | Brüderchen und Schwesterchen | Die sieben Raben | Die Gänsemagd | Von dem Fischer und seiner Frau = Der Fischer und seine Frau
+Die zertanzten Schuhe | Die goldene Gans | Jorinde und Joringel | Daumesdick | Die kluge Bauerntochter | Der süße Brei | Die kluge Else | Allerleirauh | Sechse kommen durch die ganze Welt | Die zwölf Brüder
+Die sechs Schwäne | Das Wasser des Lebens | Fundevogel | Von einem, der auszog, das Fürchten zu lernen = Märchen von einem, der auszog, das Fürchten zu lernen | Blaubart
+Die Wichtelmänner | Daumerlings Wanderschaft = Däumling | Der Bärenhäuter | Der Eisenhans | Das blaue Licht | Das Rätsel | Der Räuberbräutigam | Der Gevatter Tod
+Deep Cut: Die drei Spinnerinnen | Die drei Männlein im Walde | Die drei Schlangenblätter | Die weiße Schlange | Der Wolf und der Fuchs | Strohhalm, Kohle und Bohne | Der Fuchs und die Gänse | Läuschen und Flöhchen | Das Lumpengesindel
+Der treue Johannes | Die Hochzeit der Frau Füchsin | Der Zaunkönig | Der Zaunkönig und der Bär | Die drei Sprachen | Der singende Knochen | Der Fuchs und das Pferd | Der alte Sultan | Der Machandelboom = Von dem Machandelboom
+Der arme Junge im Grab | Fitchers Vogel | Der goldene Vogel | Die beiden Wanderer | Die zwei Brüder | Der Hund und der Sperling | Katze und Maus in Gesellschaft | Der gute Handel | Der wunderliche Spielmann | Marienkind
+Das Mädchen ohne Hände | Der Gaudieb und sein Meister | Die drei Federn | Die Bienenkönigin | Das Waldhaus | Die Nixe im Teich | Die Wassernixe | Der Krautesel | Das Eselein | Das singende springende Löweneckerchen
+Die Alte im Wald | Doktor Allwissend | Der Geist im Glas | Der gelernte Jäger | Einäuglein, Zweiäuglein und Dreiäuglein | Simeliberg | Die Rabe | Der junge Riese | Dat Erdmänneken | Der König vom goldenen Berg
+Der Trommler | Der Königssohn, der sich vor nichts fürchtet | Die vier kunstreichen Brüder | Der Meisterdieb | Bruder Lustig | Der Spielhansel | Die Gänsehirtin am Brunnen | Die wahre Braut | Der Riese und der Schneider
+Der gläserne Sarg | Der starke Hans | Das Bürle | Die sieben Schwaben | Der faule Heinz | Der arme Müllerbursch und das Kätzchen | Spindel, Weberschiffchen und Nadel | Der Bauer und der Teufel | Hans mein Igel | Das kluge Gretel | Der Teufel und seine Großmutter | Der alte Großvater und der Enkel | Frau Trude
+Der Frieder und das Katherlieschen | Das Meerhäschen | Das Märchen vom Schlauraffenland = Schlaraffenland | Die alte Bettelfrau
+One in a Krillion: Das Totenhemdchen | Das eigensinnige Kind | Der Nagel | Das Hirtenbüblein | Die Schlickerlinge | Der goldene Schlüssel | Des Teufels rußiger Bruder | Die Rübe | Der Ranzen, das Hütlein und das Hörnlein
+Ferenand getrü und Ferenand ungetrü | Die Lebenszeit | Die Boten des Todes | Meister Pfriem | Die Eule | Die Kornähre | Der Grabhügel | Oll Rinkrank | Die Kristallkugel | Jungfrau Maleen | Der Stiefel von Büffelleder
+Die ungleichen Kinder Evas | Die hagere Liese | Märchen von der Unke | Das alte Mütterchen | Der Mond | Der Vogel Greif | Die klare Sonne bringt’s an den Tag | Der undankbare Sohn | Das junggeglühte Männlein | Rätselmärchen
+Die Brautschau | Die Haselrute | Knoist und seine drei Söhne | Das Mädchen von Brakel | Das Hausgesinde | Das Lämmchen und Fischchen | De beiden Künigeskinner | Vom klugen Schneiderlein | Hans heiratet
+Der heilige Joseph im Walde | Die zwölf Apostel | Die Rose | Gottes Speise | Die himmlische Hochzeit | Die drei grünen Zweige | Muttergottesgläschen | Armut und Demut führen zum Himmel | Herr Korbes | Der Herr Gevatter
+Die schöne Katrinelje und Pif Paf Poltrie | Der alte Hildebrand | Rohrdommel und Wiedehopf | Die Scholle | Up Reisen gohn | Der Dreschflegel vom Himmel
+Des Herrn und des Teufels Getier
 
 # Satz 15
 
@@ -2796,46 +2670,39 @@ Wahkare Cheti | Sobekhotep III. | Sobekhotep IV. | Neferhotep I. | Chendjer | We
 Herihor | Pinudjem I. | Petubastis I. = Petubastis | Iuput II. | Osorkon IV. | Pami | Necho I. | Psammuthis | Nepherites II. | Ptolemaios XI. | Ptolemaios XIV.
 Berenike III. | Arsinoë IV. | Ptolemaios VII.
 
-## Nenne eine Figur aus Demon Slayer
-Hinweis: Manga oder Anime „Kimetsu no Yaiba“
-Plankton: Tanjiro Kamado = Tanjiro = Tanjirou | Nezuko Kamado = Nezuko | Zenitsu Agatsuma = Zenitsu | Inosuke Hashibira = Inosuke
-Too Clever: Kyojuro Rengoku = Kyojuro = Flammensäule | Giyu Tomioka = Giyu = Giyuu = Wassersäule | Muzan Kibutsuji = Muzan
-Shinobu Kocho = Shinobu = Insektensäule | Tengen Uzui = Tengen = Klangsäule = Tonsäule
-Schooler: Mitsuri Kanroji = Mitsuri = Liebessäule | Muichiro Tokito = Muichiro = Nebelsäule | Sanemi Shinazugawa = Sanemi = Windsäule
-Obanai Iguro = Obanai = Iguro = Schlangensäule | Gyomei Himejima = Gyomei = Steinsäule = Felssäule | Akaza | Kokushibo | Doma = Douma | Daki | Gyutaro
-Kanao Tsuyuri = Kanao | Rui | Genya Shinazugawa = Genya | Enmu
-Rare: Sakonji Urokodaki = Urokodaki = Sakonji | Sabito | Makomo | Tamayo | Yushiro | Kagaya Ubuyashiki = Kagaya = Oyakata-sama | Yoriichi Tsugikuni = Yoriichi | Hantengu | Gyokko
-Kaigaku | Nakime | Kanae Kocho = Kanae | Aoi Kanzaki = Aoi | Hotaru Haganezuka = Haganezuka = Hotaru | Murata | Shinjuro Rengoku = Shinjuro | Senjuro Rengoku = Senjuro
-Jigoro Kuwajima = Jigoro | Kie Kamado = Kie | Tanjuro Kamado = Tanjuro | Susamaru | Yahaba | Kyogai | Kotetsu | Chuntaro | Hinatsuru | Makio | Suma
-Yoriichi Typ Null = Yoriichi Type Zero | Amane Ubuyashiki = Amane
-Deep Cut: Takeo Kamado = Takeo | Hanako Kamado = Hanako | Shigeru Kamado = Shigeru | Rokuta Kamado = Rokuta | Saburo | Sumi Nakahara = Sumi | Kiyo Terauchi = Kiyo
-Naho Takada = Naho | Goto | Tecchin Tecchikawahara = Tecchin | Kozo Kanamori = Kanamori = Kozo | Kiriya Ubuyashiki = Kiriya | Kanata Ubuyashiki | Hinaki Ubuyashiki = Hinaki
-Nichika Ubuyashiki = Nichika | Kuina Ubuyashiki = Kuina | Yuichiro Tokito = Yuichiro | Koyuki | Keizo | Kotoha Hashibira = Kotoha | Uta | Sumiyoshi Kamado = Sumiyoshi
-Koinatsu | Ozaki | Masachika Kumeno = Masachika | Kaburamaru | Ruka Rengoku = Ruka | Shizu Shinazugawa = Shizu | Rokuro | Wakuraba | Mukago | Kamanue | Hairo
-Tsutako Tomioka = Tsutako | Tetsuido | Teruko | Kiyoshi | Shoichi | Chachamaru
-One in a Krillion: Matazo | Tokie | Hisa | Fuku | Toko Agatsuma = Toko | Yoshiteru Agatsuma = Yoshiteru | Sumihiko Kamado = Sumihiko | Kanata Kamado
-Tojuro Rengoku = Tojuro | Aoba Hashibira = Aoba | Tenma Uzui = Tenma | Giichi Tomioka = Giichi | Akeno Tsugikuni = Akeno | Tetsutani | Tetsumotonaka | Masao Maeda = Maeda = Masao
-Kazumi | Satoko | Nagakura | Shimamoto | Takeuchi | Noguchi | Kyogo Shinazugawa = Kyogo | Omitsu | Rei | Sayo | Senri Ubuyashiki = Senri
-Akito Ubuyashiki = Akito | Sumire Kamado = Sumire | Suyako Kamado = Suyako | Takaharu | Taro | Tatsu | Tetsudoji | Tomi | Toyo | Yae | Yatsu
-Yoshioka | Hiroshi Shinazugawa = Hiroshi | Koto Shinazugawa = Koto | Sanehiro Shinazugawa = Sanehiro | Shuya Shinazugawa = Shuya
-Teiko Shinazugawa = Teiko
+## Nenne eine Sprache
+Hinweis: Auch ausgestorbene Sprachen, keine Dialekte und keine erfundenen
+Plankton: Deutsch = German | Englisch = English | Spanisch = Spanish | Französisch = French | Italienisch = Italian | Russisch = Russian | Türkisch = Turkish
+Too Clever: Chinesisch = Mandarin = Hochchinesisch | Japanisch = Japanese | Arabisch = Arabic | Latein = Lateinisch = Latin | Polnisch = Polish | Portugiesisch = Portuguese | Niederländisch = Holländisch = Dutch = Flämisch
+Schooler: Griechisch = Greek | Schwedisch = Swedish | Norwegisch = Norwegian | Dänisch = Danish | Finnisch = Finnish | Koreanisch = Korean | Tschechisch = Czech | Ungarisch = Hungarian | Rumänisch = Romanian | Kroatisch = Croatian
+Ukrainisch = Ukrainian | Hindi | Hebräisch = Hebrew = Iwrit | Persisch = Farsi = Persian | Vietnamesisch = Vietnamese | Thailändisch = Thai | Isländisch = Icelandic | Bulgarisch = Bulgarian | Serbisch = Serbian | Albanisch = Albanian
+Irisch = Irish = Gälisch = Irisch-Gälisch | Plattdeutsch = Niederdeutsch = Platt | Kurdisch = Kurdish | Gebärdensprache = Deutsche Gebärdensprache = DGS
+Rare: Slowakisch = Slovak | Slowenisch = Slovenian | Bosnisch = Bosnian | Mazedonisch = Macedonian | Litauisch = Lithuanian | Lettisch = Latvian | Estnisch = Estonian | Belarussisch = Weißrussisch | Maltesisch = Maltese
+Katalanisch = Catalan | Baskisch = Basque | Walisisch = Welsh | Schottisch-Gälisch | Friesisch = Nordfriesisch | Saterfriesisch = Saterländisch | Sorbisch = Obersorbisch | Luxemburgisch | Rätoromanisch = Bündnerromanisch
+Jiddisch = Yiddish | Afrikaans | Suaheli = Swahili = Kisuaheli | Zulu = isiZulu | Xhosa = isiXhosa | Amharisch | Somali | Armenisch = Armenian | Georgisch = Georgian | Aserbaidschanisch | Kasachisch | Usbekisch | Mongolisch
+Urdu | Bengalisch = Bengali | Punjabi = Pandschabi | Tamil = Tamilisch | Nepali = Nepalesisch | Sanskrit | Paschtu = Paschtunisch | Indonesisch = Bahasa Indonesia | Malaiisch | Filipino = Tagalog | Kantonesisch = Cantonese
+Birmanisch = Burmesisch | Khmer = Kambodschanisch | Laotisch = Lao | Tibetisch | Altgriechisch | Ägyptisch = Altägyptisch | Aramäisch | Bretonisch | Korsisch | Sardisch | Galicisch = Galizisch | Romani = Romanes
+Hawaiisch | Maori | Quechua | Samisch = Nordsamisch | Dari | Althochdeutsch | Altnordisch
+Deep Cut: Mittelhochdeutsch | Altenglisch = Angelsächsisch | Gotisch | Altkirchenslawisch | Akkadisch = Babylonisch | Sumerisch | Hethitisch | Phönizisch | Etruskisch | Koptisch | Okzitanisch = Provenzalisch | Ladinisch | Friaulisch
+Sizilianisch | Neapolitanisch | Asturisch | Aragonesisch | Wallonisch | Färöisch | Grönländisch = Kalaallisut | Inuktitut | Kornisch | Manx | Scots = Schottisch | Westfriesisch | Niedersorbisch | Kaschubisch | Ruthenisch = Russinisch
+Montenegrinisch | Moldauisch | Tatarisch | Baschkirisch | Tschuwaschisch | Tschetschenisch | Ossetisch | Abchasisch | Turkmenisch | Kirgisisch | Tadschikisch | Uigurisch | Belutschisch | Sindhi | Gujarati | Marathi | Telugu
+Kannada | Malayalam | Oriya = Odia | Assamesisch | Singhalesisch = Sinhala | Kaschmiri | Dzongkha | Javanisch | Sundanesisch | Balinesisch | Cebuano | Malagasy = Madagassisch | Fidschi = Fidschianisch | Samoanisch | Tongaisch | Tahitianisch
+Tok Pisin | Hausa | Yoruba | Igbo | Fulfulde = Ful | Wolof | Bambara | Twi = Akan | Ewe | Lingala | Kikongo = Kongo | Kinyarwanda | Kirundi | Luganda = Ganda | Kikuyu | Oromo | Tigrinya | Shona | Setswana = Tswana | Sesotho = Sotho
+Berberisch = Tamazight | Guaraní | Aymara | Nahuatl | Maya = Yucatec = Mayathan | Navajo | Cherokee | Cree | Papiamento | Haitianisch = Haitianisches Kreol = Kreolisch | Karelisch | Wu = Shanghaiisch | Hakka
+One in a Krillion: Livisch | Wotisch | Wepsisch | Ingrisch | Mordwinisch = Ersja | Mari | Udmurtisch | Komi | Chantisch | Mansisch | Nenzisch | Jakutisch = Sacha | Burjatisch | Kalmückisch | Ewenkisch | Mandschurisch | Ket = Ketisch | Niwchisch
+Tschuktschisch | Itelmenisch | Ainu | Awarisch | Lesgisch | Inguschisch | Ubychisch | Lasisch | Mingrelisch | Swanisch | Tocharisch | Sogdisch | Avestisch | Elamitisch | Hurritisch | Urartäisch | Ugaritisch | Luwisch | Lykisch | Lydisch | Phrygisch
+Oskisch | Umbrisch | Venetisch | Gallisch | Keltiberisch | Altpreußisch = Prußisch | Polabisch | Tigre | Ge’ez = Altäthiopisch | Nama = Khoekhoegowab | !Xóõ = Taa | Sandawe | Hadza | Sango | Dinka | Nuer | Luo | Maasai = Massai
+Rapanui | Pirahã | Tupi | Mapudungun = Mapuche | Yaghan = Yámana | Mohawk | Lakota = Sioux | Ojibwe | Hopi | Tlingit | Haida | Aleutisch | Zhuang | Yi | Hmong | Karen | Mon | Cham | Santali | Brahui | Burushaski | Rohingya | Silbo Gomero = El Silbo
+Michif | Sranan Tongo = Sranan | Bislama | Pitjantjatjara | Warlpiri | Guugu Yimidhirr | Vallader | Aromunisch | Istrorumänisch | Dalmatisch | Ladino = Judenspanisch = Sephardisch | Zimbrisch
 
-## Nenne eine Schachfigur, auch aus dem Märchenschach
-Hinweis: Normales Schach, Problemschach und Schachvarianten
-Plankton: König = King | Dame = Königin = Queen | Turm = Rook | Springer = Pferd = Knight | Läufer = Bishop | Bauer = Pawn
-Too Clever: Kanzler = Chancellor = Marschall | Erzbischof = Archbishop = Kardinal = Prinzessin = Janus | Amazone = Amazon | Kanone = Cannon = Pao
-Schooler: Kamel = Camel | Elefant = Elephant | Nachtreiter = Nightrider | Grashüpfer = Grasshopper | Einhorn = Unicorn | Giraffe | Drache = Dragon | Zebra | Ente = Duck
-Rare: Wesir = Wazir | Fers = Ferz | Alfil | Gnu | Löwe = Lion | Känguru = Kangaroo | Zentaur = Centaur | Mann = Commoner = Guard = Leibwächter | Berolina-Bauer | Heuschrecke = Locust
-Goldgeneral = Goldener General | Silbergeneral = Silberner General = Silver General | Lanze = Lance | Eichhörnchen = Squirrel | Antilope = Antelope
-Falke = Hawk = Falcon | Greif = Griffon = Gryphon | Kriegsmaschine = Dabbaba = Dabbabah = Kampfmaschine | Rose | Superbauer | Dummy | Zero | Joker
-Hofnarr = Jester = Narr | Nashorn = Rhinoceros
-Deep Cut: Mao | Moa | Leo | Vao | Kamelreiter = Camelrider | Zebrareiter = Zebrarider | Pfadfinder = Boyscout | Quintessenz = Quintessence | Kirin | Phönix
-Freier König = Free King | Betrunkener Elefant = Drunk Elephant | Kupfergeneral = Copper General | Fliegender Ochse = Flying Ox | Fliegender Hirsch = Flying Stag
-Drachenkönig = Dragon King | Drachenpferd = Dragon Horse | Wilder Leopard = Ferocious Leopard | Blinder Tiger = Blind Tiger | Gehörnter Falke = Horned Falcon | Go-between
-Sirene | Triton | Nereide | Bison | Büffel = Buffalo | Alibaba | Krokodil = Crocodile | Schlange = Snake | Schiff = Ship
-Coordinator = Koordinator | Withdrawer | Immobilizer | Chamäleon = Chameleon | Edgehog = Kantenigel | Spatz = Sparrow | Bär = Bear | Affe = Monkey
-One in a Krillion: Tripper | Okapi | Stag | Orphan = Waise | Equihopper | Fibnif | Alibabarider | Alfilrider | Dabbabarider | Rookhopper | Bishopper | Ubi-Ubi | Imitator
-Bede | Forfer | Frog = Frosch | Yaksha | Sissa | Waffle = Waffel | Half-Duck | FAD | Woody Rook = Hölzerner Turm | Charging Rook | Senora
+## Nenne ein Mitgliedsland der Europäischen Union
+Hinweis: Stand 2026
+Plankton: Deutschland = Germany | Frankreich = France | Italien = Italy | Spanien = Spain | Polen = Poland | Österreich = Austria
+Too Clever: Niederlande = Holland = Netherlands | Belgien = Belgium | Griechenland = Greece | Portugal | Schweden = Sweden
+Schooler: Dänemark = Denmark | Finnland = Finland | Irland = Ireland | Tschechien = Tschechische Republik = Czechia | Ungarn = Hungary | Kroatien = Croatia | Rumänien = Romania | Luxemburg = Luxembourg
+Rare: Bulgarien = Bulgaria | Slowakei = Slovakia | Slowenien = Slovenia | Estland = Estonia | Lettland = Latvia | Litauen = Lithuania
+Deep Cut: Zypern = Cyprus
+One in a Krillion: Malta
 
 ## Nenne einen Asteroiden oder Zwergplaneten mit Namen
 Hinweis: Auch Zentauren, Trojaner, Asteroidenmonde und Objekte jenseits des Neptun
